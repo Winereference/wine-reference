@@ -45,6 +45,8 @@ async function loadData(){
   await b.close();return d}
 
 let NL={},ASID='',CF='',HUB={};
+// Extra sections written by the daily tasks to make short pages fuller: "xs":[[heading, paragraph], ...] on WL, DP and CK items.
+const XS=o=>o&&Array.isArray(o.xs)?o.xs.filter(a=>Array.isArray(a)&&a[0]&&a[1]).map(a=>`<h2>${esc(a[0])}</h2><p>${esc(a[1])}</p>`).join('\n'):'';
 // AdSense / quality (28 Nov 2026): item pages with under 250 words of their own text are kept out of Google
 // (noindex, still linked and visible) until the daily tasks make them longer. Hubs are always indexed.
 const THIN_DIRS=/^(wine-library|food-pairing|grapes|regions|cocktails|spirits|glossary)\/[^/]+\/$/;
@@ -339,7 +341,7 @@ ${cats.map(t=>`<h2>${esc(t)}</h2><div class="grid">${SPR.filter(x=>x.t==t).map(x
     const cd=splitS(c.d);
     const desc=DS(cd.length?`${c.n} – ${cd[0]}`:`${c.n} cocktail recipe`,...cd.slice(1),[`How to make ${an(c.n)} ${c.n}: ingredients in ml, method, glass and garnish, plus a little history`,`How to make ${an(c.n)} ${c.n}: ingredients in ml, method and garnish`,`How to make ${an(c.n)} ${c.n}`,'Full recipe']);
     const kw=uniq([`${c.n} recipe`,`${c.n} cocktail`,`how to make a ${c.n}`,c.n,`${c.s} cocktails`,'classic cocktails','cocktail recipe']);
-    const body=`<p class="meta">${esc(c.t)} · ${esc(c.m)}</p><p class="lead">${esc(c.d)}</p>
+    let body=`<p class="meta">${esc(c.t)} · ${esc(c.m)}</p><p class="lead">${esc(c.d)}</p>
 <div class="facts"><div><b>Base</b>${esc(c.s)}</div><div><b>Method</b>${esc(c.m)}</div><div><b>Glass</b>${esc(c.g)}</div>${c.gn?`<div><b>Garnish</b>${esc(c.gn)}</div>`:''}</div>
 <h2>Ingredients</h2><ul class="list">${c.i.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
 <h2>How to make it</h2><p>${esc(c.st)}</p>
@@ -348,6 +350,7 @@ ${c.r&&SN[c.r]?`<p>Learn about the spirit: <a href="${up}spirits/${slug(c.r)}/">
 ${same.length?`<h2>More ${esc(c.t.toLowerCase())} cocktails</h2><div class="chips">${same.map(y=>`<a class="chip" href="${up}cocktails/${slug(y.n)}/">${esc(y.n)}</a>`).join('')}</div>`:''}
 <p class="muted" style="font-size:14px">Measures in millilitres; sugar syrup means equal parts sugar and water. Please drink responsibly.</p>
 <p><a class="btn" href="${up}cocktails/">All cocktails</a></p>`;
+    body+=XS(c);
     pages.push([rel,page({rel,title,desc,keywords:kw,h1:`${c.n}`,crumbs:[['Cocktails','cocktails/'],[c.n,rel]],body,
       jsonld:{"@type":"Recipe","name":c.n,"description":c.d,"recipeCategory":"Cocktail","keywords":kw.join(', '),"recipeIngredient":c.i,"recipeInstructions":[{"@type":"HowToStep","text":c.st}],"recipeYield":"1 drink","author":{"@type":"Person","name":"Diego Muntoni"},"mainEntityOfPage":SITE+rel}})]);
    }
@@ -392,7 +395,7 @@ ${cs.map(c=>`<h2 id="${slug(c)}">${esc(c)}</h2>${wineList(WL.filter(w=>w.c==c),u
     const wr=w.r.toLowerCase().includes(w.c.toLowerCase())?w.r:`${w.r}, ${w.c}`;
     const title=TT(`${nm}: ${w.s} Wine from ${wr}`,`${nm}: ${w.s} Wine from ${w.r}`,`${nm}: ${w.r} ${w.s}`,`${nm}, ${w.r}`,`${nm}: ${w.s} Wine`,nm);
     const desc=DS([`${nm}: ${w.s.toLowerCase()} wine from ${wr}, made from ${w.g.join(', ')}`,`${nm}: ${w.s.toLowerCase()} wine from ${wr}`,`${nm}, ${w.r}`],...splitS(w.n),w.f?`Food match: ${w.f}`:'',['Tasting notes and food pairing','Tasting notes']);
-    const body=`<p class="meta">${esc(w.s)} · ${esc(w.c)}${ds?` · <span class="ds"><img src="${up}assets/icon.svg" alt="" width="18" height="18" style="vertical-align:-4px;margin-right:4px">Diego's Selection</span>`:''}</p>
+    let body=`<p class="meta">${esc(w.s)} · ${esc(w.c)}${ds?` · <span class="ds"><img src="${up}assets/icon.svg" alt="" width="18" height="18" style="vertical-align:-4px;margin-right:4px">Diego's Selection</span>`:''}</p>
 <p class="lead">${esc(w.n)}</p>
 <div class="facts"><div><b>Producer</b>${esc(w.p)}</div><div><b>Region</b>${rlink(w.r,up)}</div>${w.a&&w.a!=w.r?`<div><b>Appellation</b>${esc(w.a)}</div>`:''}<div><b>Country</b>${esc(w.c)}</div><div><b>Style</b>${esc(w.s)}</div><div><b>Grapes</b>${gr}</div>${w.f?`<div><b>Food match</b>${esc(w.f)}</div>`:''}</div>
 ${ds?`<p class="muted">Diego's Selection: a wine Diego Muntoni pours as head of bars and beverage.</p>`:''}
@@ -403,6 +406,7 @@ ${(()=>{const g0=gfind((w.g||[])[0]||'');if(!g0)return '';const o=WL.filter(x=>x
 <h2>Where to buy</h2><div class="chips"><a class="chip" href="https://www.wine-searcher.com/find/${slug(nm).replace(/-/g,'+')}/1/uk" target="_blank" rel="noopener">Compare UK prices (Wine-Searcher)</a><a class="chip" href="https://www.google.com/search?tbm=shop&q=${q}" target="_blank" rel="noopener">Google Shopping</a><a class="chip" href="https://www.vivino.com/search/wines?q=${q}" target="_blank" rel="noopener">Vivino</a></div>
 ${more.length?`<h2>More wines from ${esc(w.r)}</h2>${wineList(more,up)}`:''}
 <p><a class="btn" href="${up}#library/w/${q}">Open in the interactive Wine Library</a></p>`;
+    body+=XS(w);
     pages.push([rel,page({rel,title,desc,keywords:uniq([nm,`${w.p} wine`,`${w.w}`,`${w.r} wine`,`${w.g[0]} wine`,`${w.c} wine`,'wine recommendation']),h1:nm,crumbs:[['Wine Library','wine-library/'],[nm,rel]],body,img:PHf(w.r)?'img/p/'+PHf(w.r)[0]:null,
       jsonld:{"@type":"Article","headline":nm,"description":desc,"author":{"@type":"Person","name":"Diego Muntoni","jobTitle":"Head of Bars and Beverage"},"about":{"@type":"Thing","name":nm,"description":`${w.s} wine by ${w.p}, ${w.r}, ${w.c}`},"mainEntityOfPage":SITE+rel,"url":SITE+rel,...(PHf(w.r)?{"image":SITE+'img/p/'+PHf(w.r)[0]}:{})}})]);
   }
@@ -419,7 +423,7 @@ ${more.length?`<h2>More wines from ${esc(w.r)}</h2>${wineList(more,up)}`:''}
     const tc=String(x.d).replace(/(^|[\s(-])([a-zà-ÿ])/g,(m,a,b)=>a+b.toUpperCase()).replace(/\b(And|With|Of|In|On|The|A|Au|Al|Alla|à|La|Le|De|Di)\b/g,(m,w,o)=>o?w.toLowerCase():w);const title=TT(`What Wine Goes With ${tc}? Best Pairings`,`What Wine Goes With ${tc}?`,`Wine With ${tc}: Best Pairings`,`Wine With ${tc}`,`${tc}: Wine Pairing`,tc);
     const desc=DS(gnames.length?[`What wine to drink with ${x.d}: ${gnames.join(', ')}`,`What wine to drink with ${x.d}: ${gnames.slice(0,3).join(', ')}`,`Wine with ${x.d}: ${gnames[0]}`]:`What wine to drink with ${x.d}`,...splitS(x.n),['Bottles to try and a recipe, from a wine professional','Bottles to try and a recipe','Bottles to try']);
     const kw=uniq([`what wine goes with ${x.d.toLowerCase()}`,`wine with ${x.d.toLowerCase()}`,`${x.d.toLowerCase()} wine pairing`,`best wine for ${x.d.toLowerCase()}`,...gnames.map(g=>`${g} food pairing`),'food and wine pairing']);
-    const body=`<p class="meta">${esc(x.c)}</p>
+    let body=`<p class="meta">${esc(x.c)}</p>
 <p class="lead"><b>Best wines for ${esc(x.d.toLowerCase())}:</b> ${gnames.map(g=>glink(g,up)).join(', ')}.${x.n?` ${esc(x.n)}`:''}</p>
 ${gs.length?`<h2>Why these grapes work</h2><ul class="list">${gs.map(g=>grapeLine(g,up)).join('')}</ul>`:''}
 ${bottles?`<h2>Bottles to try with ${esc(x.d.toLowerCase())}</h2><ul class="list">${bottles}</ul>`:''}
@@ -427,6 +431,7 @@ ${x.r?`<h2>Recipe</h2><p><a href="${esc(x.r[1])}" target="_blank" rel="noopener"
 ${lib.length?`<h2>More wines from The Wine Library that suit it</h2>${wineList(lib,up)}`:''}
 ${sameCat.length?`<h2>More ${esc(x.c.toLowerCase())} pairings</h2><div class="chips">${sameCat.map(y=>`<a class="chip" href="${up}food-pairing/${DSL.get(y)}/">${esc(y.d)}</a>`).join('')}</div>`:''}
 <p><a class="btn" href="${up}#pairing">Use the interactive food and wine matcher</a></p>`;
+    body+=XS(x);
     pages.push([rel,page({rel,title,desc,keywords:kw,h1:`What wine goes with ${x.d.toLowerCase()}?`,crumbs:[['Food pairing','food-pairing/'],[x.d,rel]],body,
       jsonld:{"@type":"Article","headline":`What wine goes with ${x.d}?`,"description":desc,"author":{"@type":"Person","name":"Diego Muntoni","jobTitle":"Head of Bars and Beverage"},"about":{"@type":"Thing","name":x.d},"mainEntityOfPage":SITE+rel}})]);
   }
