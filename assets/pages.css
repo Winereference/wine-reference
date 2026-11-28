@@ -139,7 +139,7 @@ video.clip{display:block;width:100%;height:auto;border-radius:16px;background:va
 .wsi h3{font-size:24px;margin:0 0 4px;line-height:1.15}
 .wsg{font-size:15px;margin:0 0 12px;color:var(--muted)}
 .wsg a{color:var(--accent);text-decoration:none}.wsg a:hover{text-decoration:underline}
-.wsi h4{font:600 11.5px Inter,sans-serif;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);margin:10px 0 7px}
+.wsi h4,.wsi .wsh{font:600 11.5px Inter,sans-serif;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);margin:10px 0 7px}
 .wsf{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:4px;text-align:center}
 .wsf li{font-size:11px;hyphens:manual;line-height:1.25;color:var(--muted)}
 .wsf span{display:block;font-size:24px;line-height:1.2;margin-bottom:3px}
@@ -172,6 +172,6 @@ video.clip{display:block;width:100%;height:auto;border-radius:16px;background:va
 @media (min-width:700px){.gsc .wsb{flex-basis:72px;width:72px}}
 .gsc>p{position:relative;font-size:16px;margin:10px 0 0}
 .gsc .pron{margin:0 0 4px}
-.gsc{margin:18px 0 10px}.gsc .wsi h4{margin-top:4px}
+.gsc{margin:18px 0 10px}.gsc .wsi h4,.wsi .wsh{margin-top:4px}
 .gsc{max-width:680px}
 .hubi{margin:0 0 26px}.hubi p{max-width:72ch}

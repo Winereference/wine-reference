@@ -71,7 +71,10 @@ if m and 'id="wotdh"' in body:
 if files:
     loader = ('<script>(function(){var f=' + json.dumps(files) + ';function go(){f.forEach(function(u){'
               'var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})}'
-              'if(window.requestAnimationFrame)requestAnimationFrame(function(){setTimeout(go,0)});else setTimeout(go,0)})()</script>')
+              'function start(){if(window.requestAnimationFrame)requestAnimationFrame(function(){setTimeout(go,0)});else setTimeout(go,0)}'
+              # On the home page, let the hero photo (the largest paint) appear before the big data scripts run.
+              'var im=document.querySelector(".hero img.hbg");if(!location.hash.replace("#","")&&im&&!im.complete){var d=0,o=function(){if(!d){d=1;start()}};'
+              'im.addEventListener("load",o);im.addEventListener("error",o);setTimeout(o,3000)}else start()})()</script>')
     k = body.rfind('</body>')
     body = body[:k] + loader + body[k:]
 
