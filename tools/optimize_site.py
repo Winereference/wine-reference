@@ -11,7 +11,7 @@ What it does to the published copy of index.html:
 Small inline scripts before the first large one (and all <head> scripts: consent, analytics, AdSense) stay as
 they are.
 Usage: python3 tools/optimize_site.py <src_dir> <out_dir>"""
-import sys, os, re, shutil, hashlib, json, datetime
+import html, sys, os, re, shutil, hashlib, json, datetime
 
 src, out = sys.argv[1], sys.argv[2]
 if os.path.exists(out):
@@ -28,6 +28,25 @@ LARGE = 2000
 files, moved = [], 0
 started = False
 
+# Big data blocks (const WL=[ ... ]; one entry per line) parse about twice as fast as JSON.parse('...') than as
+# JavaScript literals. Convert every block of 8 KB or more that is valid JSON (after dropping trailing commas);
+# anything else is left exactly as it was.
+DATA_RE = re.compile(r'^(const|let|var) ([A-Za-z_$][\w$]*)=([\[{])\n(.*?)\n([\]}]);', re.S | re.M)
+JSON_CONVERTED = []
+def jsonify(code):
+    def one(m):
+        kw, name, op, inner, cl = m.groups()
+        if len(inner) < 8000 or (op == '[') != (cl == ']'):
+            return m.group(0)
+        txt = op + re.sub(r',\s*$', '', inner.strip()) + cl
+        try:
+            data = json.loads(txt)
+        except Exception:
+            return m.group(0)
+        JSON_CONVERTED.append((name, len(inner)))
+        return f"{kw} {name}=JSON.parse(" + json.dumps(json.dumps(data, ensure_ascii=False, separators=(',', ':')), ensure_ascii=False) + ");"
+    return DATA_RE.sub(one, code)
+
 def rep(m):
     global started, moved
     attrs, code = m.group(1), m.group(2)
@@ -36,6 +55,20 @@ def rep(m):
     if not started and len(code) < LARGE:
         return m.group(0)          # small script before the data: keep inline, it runs during parsing as before
     started = True
+    code = jsonify(code)
+    # Give each converted data block its own file (loaded just before the rest of the script, in order), so the
+    # browser works through the data in short tasks instead of one long one. Only whole top-level
+    # "const X=JSON.parse(...);" lines are moved; JSON.parse has no side effects, so running it earlier is safe.
+    keep = []
+    for line in code.split('\n'):
+        if re.match(r'^(const|let|var) [A-Za-z_$][\w$]*=JSON\.parse\(".*"\);$', line) and len(line) > 30000:
+            hh = hashlib.sha1(line.encode()).hexdigest()[:10]
+            nm = f'assets/js/data-{len(files)+1:02d}-{hh}.js'
+            open(os.path.join(out, nm), 'w', encoding='utf-8').write(line + '\n')
+            files.append(nm)
+        else:
+            keep.append(line)
+    code = '\n'.join(keep)
     h = hashlib.sha1(code.encode()).hexdigest()[:10]
     name = f'assets/js/app-{len(files)+1:02d}-{h}.js'
     open(os.path.join(out, name), 'w', encoding='utf-8').write(code)
@@ -44,6 +77,39 @@ def rep(m):
     return ''
 
 body = re.sub(r'<script([^>]*)>(.*?)</script>', rep, body, flags=re.S)
+
+# Start with every guide section hidden (the router shows the right one once the scripts run), so the browser does
+# not lay out the whole 100,000-pixel guide on first paint. A tiny script after the last section shows the section
+# a deep link points to straight away (same aliases as the router).
+def _off(m):
+    tag = m.group(0)
+    return tag.replace('<section ', '<section class="off" ', 1) if 'class=' not in tag else re.sub(r'class="', 'class="off ', tag, count=1)
+body = re.sub(r'<section id="[a-z-]+"[^>]*>', _off, body)
+_last = body.rfind('</section>')
+if _last > 0:
+    _last += len('</section>')
+    body = body[:_last] + ('<script>(function(){var h=decodeURIComponent(location.hash.slice(1)).split("/")[0],a={winemap:"regions",serving:"pairing",trips:"about",cocktails:"spirits"};'
+        'h=a[h]||h;var e=h&&document.getElementById(h);if(!e||e.tagName!="SECTION")return;e.classList.remove("off");'
+        '["home","back"].forEach(function(i){var x=document.getElementById(i);if(x)x.classList.toggle("off",i=="home")});'
+        'var hd=document.querySelector("header.hero");if(hd)hd.classList.add("off")})()</script>') + body[_last:]
+
+# Fill the home "This week" story card in the HTML, so it shows before the data scripts load.
+mst = re.search(r'const ST=\[\n(.*?)\n\];', s, re.S)
+if mst and 'id="storyh"' in body:
+    today = datetime.date.today().isoformat(); best = None
+    for line in mst.group(1).split('\n'):
+        line = line.strip().rstrip(',')
+        if not line.startswith('{'): continue
+        try: o = json.loads(line)
+        except Exception: continue
+        if o.get('d', '') <= today and (best is None or o.get('d', '') > best.get('d', '')): best = o
+    if best:
+        E = lambda x: html.escape(str(x), quote=True)
+        im = best.get('img') or []
+        card = (f'<a class="hc wk sty" id="storyh" href="#stories/{E(best["id"])}">' +
+                (f'<img class="hi" src="img/s/{E(im[0])}" alt="{E(im[3] if len(im) > 3 else "")}" loading="lazy" decoding="async" width="600" height="400">' if im else '') +
+                f'<small>Wine story · {E(best.get("c", ""))}</small><b>{E(best["t"])}</b><span>{E(best.get("s", ""))}</span></a>')
+        body = re.sub(r'<a class="hc wk sty" id="storyh" href="#stories">.*?</a>', lambda m: card, body, count=1, flags=re.S)
 
 # Fill the home "Wine of the Day" card straight away (largest element on phones).
 m = re.search(r'const WD=\{(.*?)\n\};', s, re.S)
@@ -70,14 +136,25 @@ if m and 'id="wotdh"' in body:
 
 if files:
     loader = ('<script>(function(){var f=' + json.dumps(files) + ';function go(){f.forEach(function(u){'
-              'var s=document.createElement("script");s.src=u;s.async=false;document.body.appendChild(s)})}'
+              'var s=document.createElement("script");s.src=u;s.async=false;if(u==f[f.length-1])s.onload=function(){if(window.__wrReady)__wrReady()};document.body.appendChild(s)})}'
               'function start(){if(window.requestAnimationFrame)requestAnimationFrame(function(){setTimeout(go,0)});else setTimeout(go,0)}'
               # On the home page, let the hero photo (the largest paint) appear before the big data scripts run.
-              'var im=document.querySelector(".hero img.hbg");if(!location.hash.replace("#","")&&im&&!im.complete){var d=0,o=function(){if(!d){d=1;start()}};'
-              'im.addEventListener("load",o);im.addEventListener("error",o);setTimeout(o,3000)}else start()})()</script>')
+              # Home page: the first screen is plain HTML, so load the guide's data on the first tap, key, scroll or
+              # hash change, or when the browser is idle a moment after load. Deep links (#grapes...) load at once.
+              'if(location.hash.replace("#","")){start();return}'
+              # A tap on a button before the scripts have loaded has no handler yet: remember it and replay it once.
+              'var pend=null,ready=0;function cap(e){if(!ready&&e.target&&e.target.closest){var t=e.target.closest("button,[role=button]");if(t)pend=t}}'
+              'addEventListener("click",cap,true);window.__wrReady=function(){ready=1;removeEventListener("click",cap,true);if(pend&&pend.isConnected){var t=pend;pend=null;setTimeout(function(){t.click()},30)}};'
+              'var on=0,E=["pointerdown","keydown","touchstart","wheel","scroll"];'
+              'function fire(){if(on)return;on=1;'
+              'E.forEach(function(n){removeEventListener(n,fire,{passive:true})});removeEventListener("hashchange",fire);start()}'
+              'E.forEach(function(n){addEventListener(n,fire,{passive:true})});addEventListener("hashchange",fire);'
+              'var idle=function(){setTimeout(function(){(window.requestIdleCallback||function(f){setTimeout(f,1)})(function(){fire()},{timeout:2500})},1200)};'
+              'if(document.readyState=="complete")idle();else addEventListener("load",idle)})()</script>')
     k = body.rfind('</body>')
     body = body[:k] + loader + body[k:]
 
 s = head + body
 open(p, 'w', encoding='utf-8').write(s)
 print(f'index.html: {len(s.encode())//1024} KB; {len(files)} scripts moved to assets/js ({moved//1024} KB)')
+print('JSON.parse blocks:', ', '.join(f'{n} {k//1024}KB' for n,k in JSON_CONVERTED))

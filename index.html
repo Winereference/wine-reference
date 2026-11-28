@@ -459,6 +459,8 @@ footer .fpop{max-width:1100px;margin:0 auto 20px;text-align:left;font-size:14px;
 #about.abjs .abv{display:none}#about.abjs .abv.on{display:block}
 #abtab{margin:0 0 18px}#abtab a.chip,#sttab a.chip,.stnav a{text-decoration:none}
 .abcv{max-width:720px;margin:0 auto}.abcv>div{max-width:none!important}
+/* render lower home blocks only when near the screen */
+#home>.hc.feat,#home>.qz,#home>.nlh,#home>.pband,#home>.wsw,footer{content-visibility:auto;contain-intrinsic-size:auto 520px}
 footer .fcols{display:grid;grid-template-columns:1fr;gap:22px;text-align:left;max-width:1100px;margin:0 auto 22px}
 @media (min-width:700px){footer .fcols{grid-template-columns:1.4fr 1fr 1fr 1fr}}
 footer .fab b{font-family:var(--serif,Georgia,serif);font-size:19px}footer .fab p{margin:6px 0 0;max-width:34ch}
@@ -1613,7 +1615,7 @@ const GD={
 };
 const xq=x=>String(x).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const xsp=t=>String(t||"").split(/,\s*(?![^()]*\))/).map(x=>x.trim()).filter(Boolean);
-function gfind(n){const l=String(n).toLowerCase().trim();if(!l)return null;for(const g of G){const a=[g[0],...g[0].split(" / "),g[0].replace(/\s*\(.*\)$/,"")];if(a.some(x=>x.toLowerCase().trim()==l))return g[0]}return null}
+let GFM=null;function gfind(n){const l=String(n).toLowerCase().trim();if(!l)return null;if(!GFM||GFM.n!==G.length){GFM=new Map();GFM.n=G.length;for(const g of G)for(const x of [g[0],...g[0].split(" / "),g[0].replace(/\s*\(.*\)$/,"")]){const k=x.toLowerCase().trim();if(!GFM.has(k))GFM.set(k,g[0])}}return GFM.get(l)||null}
 function rfind(n){const l=String(n).toLowerCase().trim();if(!l)return null;const e=R.find(r=>r[0].toLowerCase()==l);if(e)return e[0];const m=R.filter(r=>r[0].toLowerCase().startsWith(l+" "));return m.length==1?m[0][0]:null}
 function lkg(t){return xsp(t).map(n=>{const m=gfind(n);return m?`<button type="button" class="xl" data-xg="${xq(m)}" title="Open ${xq(m)} in Grape Varieties">${n}</button>`:n}).join(", ")}
 function lkr(g){const own=xsp(g[5]),seen=new Set(),h=own.map(n=>{const m=rfind(n);if(m){seen.add(m);return `<button type="button" class="xl" data-xr="${xq(m)}" title="Open ${xq(m)} in Wine Regions">${n}</button>`}return n}).join(", ");
@@ -5243,6 +5245,7 @@ const ali=[];dts.forEach((d,i)=>{const id=slug(d.textContent);d.id="az-t-"+id;d.
 ali.sort((x,y)=>y.a.length-x.a.length);
 const rx=s=>s.replace(/[.*+?^${}()|[\]\\]/g,"\\$&");
 const B="(?<![\\p{L}\\p{N}])",E="(?:s|es)?(?![\\p{L}\\p{N}])";
+let xlDone=false;function xlink(){if(xlDone)return;xlDone=true;
 const RI=new RegExp(B+"("+ali.filter(x=>!x.cs).map(x=>rx(x.a)).join("|")+")"+E,"giu"),RC=new RegExp(B+"("+ali.filter(x=>x.cs).map(x=>rx(x.a)).join("|")+")(?![\\p{L}\\p{N}])","gu");
 const find=(m,cs)=>ali.find(x=>x.cs===cs&&(cs?x.a===m:n(x.a)===n(m)));
 dts.forEach((d,i)=>{const dd=d.nextElementSibling;if(!dd||dd.querySelector("a"))return;const txt=dd.textContent,hits=[],used=new Set([i]);
@@ -5250,6 +5253,9 @@ dts.forEach((d,i)=>{const dd=d.nextElementSibling;if(!dd||dd.querySelector("a"))
  if(!hits.length)return;hits.sort((a,b)=>a.s-b.s);const keep=hits.slice(0,4);let o="",p=0;
  keep.forEach(h=>{o+=esc0(txt.slice(p,h.s))+'<a class="gl" href="#az/'+dts[h.i].dataset.s+'" title="'+esc0(dts[h.i].textContent)+'">'+esc0(txt.slice(h.s,h.e))+"</a>";p=h.e});
  dd.innerHTML=o+esc0(txt.slice(p))});
+}
+/* run the cross-link pass only when the glossary is opened, or when the browser is idle (28 Nov 2026, speed) */
+if(/^#az/.test(location.hash))xlink();else{addEventListener("hashchange",()=>{if(/^#az/.test(location.hash))xlink()});(window.requestIdleCallback||(f=>setTimeout(f,4000)))(xlink,{timeout:15000})}
 function esc0(x){return x.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;")}
 function goT(){const h=decodeURIComponent(location.hash.slice(1));if(!h.startsWith("az/"))return;const d=document.getElementById("az-t-"+h.slice(3));if(!d)return;
  const a=document.getElementById("aq");if(a&&a.value){a.value="";a.dispatchEvent(new Event("input"))}
