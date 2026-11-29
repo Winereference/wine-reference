@@ -1,6 +1,6 @@
 {
 "about/": [
-"bcb8db4b4adbf364",
+"e38429ea69a49524",
 "2026-11-29"
 ],
 "careers/": [
@@ -1536,7 +1536,7 @@
 "2026-11-29"
 ],
 "grapes/chambourcin/": [
-"9eecb5b7851bf821",
+"9a47b939d0abb4d7",
 "2026-11-29"
 ],
 "grapes/champagne-chardonnay-pinot-noir-meunier/": [
@@ -1544,7 +1544,7 @@
 "2026-11-29"
 ],
 "grapes/chardonnay/": [
-"53b52daab562c721",
+"666a95bee42f8809",
 "2026-11-29"
 ],
 "grapes/chasselas/": [
@@ -1784,7 +1784,7 @@
 "2026-11-29"
 ],
 "grapes/madeleine-angevine/": [
-"337ce92e296878f3",
+"0badedf85a263329",
 "2026-11-29"
 ],
 "grapes/malagousia/": [
@@ -1991,8 +1991,12 @@
 "2a3572ab4dd39c22",
 "2026-11-29"
 ],
+"grapes/pinot-noir-precoce/": [
+"4b30f20a4cb04ae4",
+"2026-11-29"
+],
 "grapes/pinot-noir/": [
-"6e30442f74b753a9",
+"ce120a7e0832c13e",
 "2026-11-29"
 ],
 "grapes/pinotage/": [
@@ -2032,7 +2036,7 @@
 "2026-11-29"
 ],
 "grapes/regent/": [
-"ecb486b9304c2f5e",
+"7d17181ded89e492",
 "2026-11-29"
 ],
 "grapes/reichensteiner/": [
@@ -2064,11 +2068,11 @@
 "2026-11-29"
 ],
 "grapes/rondinella/": [
-"e25e11c7dae8bbbd",
+"1e86ce94ea2f67f9",
 "2026-11-29"
 ],
 "grapes/rondo/": [
-"312fbf9987a81e90",
+"f9b65a7940d876fc",
 "2026-11-29"
 ],
 "grapes/roter-veltliner/": [
@@ -2140,7 +2144,7 @@
 "2026-11-29"
 ],
 "grapes/seyval-blanc/": [
-"e1a0aa9c5e1be692",
+"3bc9531173e6fe0c",
 "2026-11-29"
 ],
 "grapes/silvaner/": [
@@ -2148,7 +2152,7 @@
 "2026-11-29"
 ],
 "grapes/solaris/": [
-"262efe45ff475bc0",
+"c8df8789f206316b",
 "2026-11-29"
 ],
 "grapes/sparkling-shiraz/": [
@@ -2320,7 +2324,7 @@
 "2026-11-23"
 ],
 "regions/": [
-"27751f75a103b655",
+"2d0af11d2a241754",
 "2026-11-29"
 ],
 "regions/abona/": [
@@ -3125,6 +3129,10 @@
 ],
 "regions/wachau/": [
 "92ede5a6463ea03b",
+"2026-11-29"
+],
+"regions/wales/": [
+"58e27e055f948251",
 "2026-11-29"
 ],
 "regions/washington-state/": [
