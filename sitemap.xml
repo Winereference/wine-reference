@@ -3092,6 +3092,12 @@
     <image:image><image:loc>https://thewinereference.co.uk/img/p/loureiro-braga-bom-jesus-staircase-minho-portugal.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://thewinereference.co.uk/grapes/madeleine-angevine/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://thewinereference.co.uk/grapes/malagousia/</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
@@ -3508,6 +3514,18 @@
     <image:image><image:loc>https://thewinereference.co.uk/img/p/refosco-abbazia-di-rosazzo-vineyards-aerial-friuli.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://thewinereference.co.uk/grapes/regent/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://thewinereference.co.uk/grapes/reichensteiner/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://thewinereference.co.uk/grapes/ribolla-gialla/</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
@@ -3549,6 +3567,12 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/rondinella/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://thewinereference.co.uk/grapes/rondo/</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -3680,6 +3704,12 @@
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/silvaner-franken-vineyards-main-river-germany.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://thewinereference.co.uk/grapes/solaris/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/sparkling-shiraz/</loc>
