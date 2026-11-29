@@ -306,7 +306,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/careers/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -318,9 +318,16 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/contact/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewinereference.co.uk/english-wine/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/sussex-seven-sisters-chalk-cliffs-england.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/</loc>
@@ -342,13 +349,13 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/newsletter/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/privacy/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>

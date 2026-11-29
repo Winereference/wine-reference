@@ -111,7 +111,7 @@ ${/^https:\/\//.test(NL.action||'')?`<div class="support nl"><h2>The Wine Refere
 <div class="support"><h2>Support The Wine Reference</h2><p>This guide is free, with no paywall. If it helped you choose a bottle, you can buy me a glass and keep it growing.</p><a class="btn" href="https://ko-fi.com/winereference" target="_blank" rel="noopener">🍷 Buy me a glass</a></div>
 </main>
 <footer><div class="in"><div class="cols"><div><b>The Wine Reference</b><p>A free wine guide by Diego Muntoni, head of bars and beverage, WSET Diploma, Graham's Port Ambassador.</p><p><a href="${up}">Open the interactive guide →</a></p></div>
-<nav aria-label="Learn"><h4>Learn</h4><a href="${up}grapes/">Grape varieties</a><a href="${up}regions/">Wine regions</a><a href="${up}glossary/">Wine glossary</a><a href="${up}careers/">Sommelier careers</a></nav>
+<nav aria-label="Learn"><h4>Learn</h4><a href="${up}grapes/">Grape varieties</a><a href="${up}regions/">Wine regions</a><a href="${up}english-wine/">English and Welsh wine</a><a href="${up}glossary/">Wine glossary</a><a href="${up}careers/">Sommelier careers</a></nav>
 <nav aria-label="Explore"><h4>Explore</h4><a href="${up}wine-library/">Wine Library</a><a href="${up}food-pairing/">Food and wine pairing</a><a href="${up}spirits/">Spirits</a><a href="${up}cocktails/">Cocktails</a><a href="${up}stories/">Wine stories</a></nav>
 <nav aria-label="About"><h4>About</h4><a href="${up}about/">About Diego</a><a href="${up}contact/">Contact</a><a href="${up}newsletter/">Newsletter</a><a href="${up}privacy/">Privacy policy</a></nav></div>
 <p>For reference only. Please enjoy responsibly. Over 18s only (21 in the USA).</p></div></footer>
@@ -222,6 +222,28 @@ fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/
   const DSL=new Map();{const used=new Set();for(const x of (DP||[])){let b=slug(x.d)||'dish',k=b,i=2;while(used.has(k))k=b+'-'+(i++);used.add(k);DSL.set(x,k)}}
   const dishList=(xs,up)=>`<ul class="list">${xs.map(x=>`<li><a href="${up}food-pairing/${DSL.get(x)}/"><b>${esc(x.d)}</b></a>${x.n?`: ${esc(x.n)}`:''}</li>`).join('')}</ul>`;
   const grapeLine=(n,up)=>{const g=GR[n];if(!g)return '';return `<li><a href="${up}grapes/${GS[n]}/"><b>${esc(n)}</b></a> (${esc(String(g[1]).toLowerCase())}): ${esc(String(g[4]||'').toLowerCase())}${g[5]?`. Best known in ${esc(g[5])}`:''}.</li>`};
+  // ---- Made in England and Wales page (29 Nov 2026): english-wine/ ----
+  {const rel='english-wine/',up='../';
+    const regs=R.filter(r=>r[1]=='England'||r[1]=='Wales');
+    const UKG=['Chardonnay','Pinot Noir','Pinot Meunier','Bacchus','Seyval Blanc','Solaris','Pinot Noir Précoce','Reichensteiner','Rondo','Regent','Ortega','Madeleine Angevine','Phoenix'].filter(n=>GR[n]);
+    const ws=WL.filter(w=>w.c=='England'||w.c=='Wales');
+    const dp=(DP||[]).filter(x=>(x.b||[]).some(b=>/(England|Wales)\s*$/.test(String(b[2]||''))));
+    const P=t=>`<p>${linkStory([t],up,rel).html[0]}</p>`;
+    const body=`${photo('Sussex',up)}<p class="lead">England and Wales have become one of the most exciting new wine countries in Europe. A warming climate, chalk soils like those of Champagne and a new generation of growers have turned a hobby into a serious industry, led by traditional-method sparkling wine.</p>
+<h2>A young wine country</h2>${P('Vines were grown in England in Roman and medieval times, but the modern industry only took off from the 1990s, when growers in Sussex, Kent and Hampshire planted Chardonnay, Pinot Noir and Pinot Meunier on chalk and greensand. England now has more than 1,000 vineyards and Wales over 50, together covering more than 4,800 hectares (WineGB, 2025). Most vines grow in the south-east, the warmest and driest part of the country.')}
+<h2>Why the sparkling wine works</h2>${P('A cool, long growing season keeps acidity high in the grapes, which is exactly what traditional-method sparkling wine needs. The wines are made like Champagne, with a second fermentation in bottle and long ageing on the lees, which gives fine bubbles and toasty, brioche notes. The chalk of the South Downs and the North Downs is part of the same geological seam that runs under Champagne.')}
+<h2>Still wines and new grapes</h2>${P('Still wines are a growing part of the story. Bacchus gives crisp, aromatic whites with elderflower and citrus, often compared with Sauvignon Blanc. Chardonnay and Pinot Noir make elegant still wines in warm years, and Pinot Noir Précoce ripens early enough for light, fruity reds. Disease-resistant grapes such as Solaris, Seyval Blanc, Rondo and Regent suit damp, cool sites, especially in the West Country and Wales.')}
+<h2>Labels to know</h2>${P('English Quality Sparkling Wine and Welsh Quality Sparkling Wine are made by the traditional method. English Wine and Welsh Wine are protected designations of origin (PDO) that require local grapes; Sussex has its own PDO. Wines labelled English Regional Wine or Welsh Regional Wine (PGI) have slightly looser rules. Note that British wine is not the same thing: it is made from imported grape concentrate.')}
+<h2>Where it grows</h2><ul class="list">${regs.map(r=>`<li><a href="${up}regions/${RS[r[0]]}/"><b>${esc(r[0])}</b></a>: ${esc(r[4])}</li>`).join('')}</ul>
+<h2>The grapes of England and Wales</h2><ul class="list">${UKG.map(n=>grapeLine(n,up)).join('')}</ul>
+${ws.length?`<h2>English and Welsh wines to try (${ws.length})</h2>${wineList(ws,up)}`:''}
+${dp.length?`<h2>British food with English and Welsh wine</h2>${dishList(dp,up)}`:''}
+<h2>Good to know</h2>${P('Serve English sparkling wine well chilled, at 6–8°C, in a white wine glass rather than a narrow flute so the aromas can open. Its high acidity makes it a natural partner for fish and chips, smoked salmon, oysters and the Christmas table. Look out for English Wine Week in June and Welsh Wine Week, when many vineyards open their doors.')}`;
+    pages.push([rel,page({rel,title:TT('English and Welsh Wine: Regions, Grapes & Wines to Try','English and Welsh Wine Guide','English Wine Guide'),
+      desc:'A guide to English and Welsh wine: sparkling wine from Sussex, Kent and Hampshire, still Bacchus and Pinot Noir, Welsh vineyards, the grapes, labels and wines to try.',
+      keywords:['English wine','Welsh wine','English sparkling wine','English wine regions','Bacchus','Sussex wine','Kent wine','Welsh vineyards','wine made in England'],
+      h1:'Made in England and Wales',crumbs:[['English and Welsh wine',rel]],body,img:'img/p/'+(PHf('Sussex')||[''])[0],imgAlt:(PHf('Sussex')||[])[3],
+      jsonld:{"@type":"Article","headline":"Made in England and Wales: a guide to English and Welsh wine","description":"English and Welsh wine regions, grapes, labels and wines to try.","author":{"@type":"Person","name":"Diego Muntoni","jobTitle":"Head of Bars and Beverage"},"mainEntityOfPage":SITE+rel}})]);}
 
   // ---------- GRAPES ----------
   const typeWord=t=>({Red:'red grape',White:'white grape',Sparkling:'sparkling wine style',Rosé:'rosé style'}[t]||'wine style');
