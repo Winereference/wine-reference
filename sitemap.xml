@@ -312,7 +312,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -360,7 +360,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/spirits/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -486,6 +486,12 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/brandy-crusta/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://thewinereference.co.uk/cocktails/bronx/</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>

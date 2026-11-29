@@ -1,6 +1,6 @@
 {
 "about/": [
-"e8385aeeb30ea2d6",
+"c1e61d7bccd84c0a",
 "2026-11-29"
 ],
 "careers/": [
@@ -20,8 +20,8 @@
 "2026-11-29"
 ],
 "cocktails/": [
-"b5cf69c6f8903a63",
-"2026-11-28"
+"376edba404e56206",
+"2026-11-29"
 ],
 "cocktails/absinthe-drip/": [
 "d7d5bbec9c1985a3",
@@ -40,7 +40,7 @@
 "2026-11-29"
 ],
 "cocktails/aviation/": [
-"884c9c15f30b0e2c",
+"6407042d452ede2d",
 "2026-11-29"
 ],
 "cocktails/batanga/": [
@@ -48,7 +48,7 @@
 "2026-11-29"
 ],
 "cocktails/bees-knees/": [
-"31c928be9ba2be11",
+"3e8171de053447cc",
 "2026-11-29"
 ],
 "cocktails/bellini/": [
@@ -76,7 +76,7 @@
 "2026-11-29"
 ],
 "cocktails/bramble/": [
-"62adb80e959cf5c3",
+"d20f314342e05057",
 "2026-11-29"
 ],
 "cocktails/brandy-alexander/": [
@@ -85,6 +85,10 @@
 ],
 "cocktails/brandy-crusta/": [
 "e4ee2c9d622bfdf4",
+"2026-11-29"
+],
+"cocktails/bronx/": [
+"6289899067c912a1",
 "2026-11-29"
 ],
 "cocktails/caipirinha/": [
@@ -96,11 +100,11 @@
 "2026-11-29"
 ],
 "cocktails/clover-club/": [
-"0b269d9ace1e398c",
+"c685363d2ed9b6b2",
 "2026-11-29"
 ],
 "cocktails/corpse-reviver-no-2/": [
-"3ac3401c0c7d2c10",
+"ae6cd283c51ac361",
 "2026-11-29"
 ],
 "cocktails/cosmopolitan/": [
@@ -120,7 +124,7 @@
 "2026-11-29"
 ],
 "cocktails/dry-martini/": [
-"726f9154f7313a3b",
+"0f7f9b9c5178192b",
 "2026-11-29"
 ],
 "cocktails/el-presidente/": [
@@ -132,23 +136,23 @@
 "2026-11-29"
 ],
 "cocktails/french-75/": [
-"1720b025946c3917",
+"103a3b9d88f982ec",
 "2026-11-29"
 ],
 "cocktails/gimlet/": [
-"2ecfa355dcb9c682",
+"593397455bdfe0e7",
 "2026-11-29"
 ],
 "cocktails/gin-and-tonic/": [
-"9e4f56d418f7117e",
+"7042d3a34d2cc2ee",
 "2026-11-29"
 ],
 "cocktails/gin-basil-smash/": [
-"4e5dc498f3e3b291",
+"9f00e60cdadb74e7",
 "2026-11-29"
 ],
 "cocktails/gin-fizz/": [
-"1a96986fdbb3c724",
+"c15987b69dea3353",
 "2026-11-29"
 ],
 "cocktails/gold-rush/": [
@@ -156,7 +160,7 @@
 "2026-11-29"
 ],
 "cocktails/hanky-panky/": [
-"33d0a79b6471c95d",
+"e70e1a3eb3e7418f",
 "2026-11-29"
 ],
 "cocktails/hemingway-daiquiri/": [
@@ -188,7 +192,7 @@
 "2026-11-29"
 ],
 "cocktails/last-word/": [
-"cc1b9d2eec1df3bf",
+"e45d2cd847761d25",
 "2026-11-29"
 ],
 "cocktails/mai-tai/": [
@@ -204,7 +208,7 @@
 "2026-11-29"
 ],
 "cocktails/martinez/": [
-"be38c189aac1919f",
+"816ebeeea792ebe8",
 "2026-11-29"
 ],
 "cocktails/mary-pickford/": [
@@ -228,7 +232,7 @@
 "2026-11-29"
 ],
 "cocktails/negroni/": [
-"98e252f92f0a1891",
+"580aff753402e7e7",
 "2026-11-29"
 ],
 "cocktails/oaxaca-old-fashioned/": [
@@ -268,7 +272,7 @@
 "2026-11-29"
 ],
 "cocktails/ramos-gin-fizz/": [
-"2a1fc9fe241714d0",
+"486bba65c520639d",
 "2026-11-29"
 ],
 "cocktails/rob-roy/": [
@@ -292,11 +296,11 @@
 "2026-11-29"
 ],
 "cocktails/singapore-sling/": [
-"fc98985d8b796eef",
+"5e64d71dc87664a1",
 "2026-11-29"
 ],
 "cocktails/southside/": [
-"7368e92b836b9de7",
+"0a19d4c76ee8b553",
 "2026-11-29"
 ],
 "cocktails/stinger/": [
@@ -312,7 +316,7 @@
 "2026-11-29"
 ],
 "cocktails/tom-collins/": [
-"fb2c6823e205250f",
+"ccac8625a0546ba2",
 "2026-11-29"
 ],
 "cocktails/tommys-margarita/": [
@@ -324,7 +328,7 @@
 "2026-11-29"
 ],
 "cocktails/vesper/": [
-"fa6a2f6b08d185cc",
+"8253fde4837fe771",
 "2026-11-29"
 ],
 "cocktails/vieux-carre/": [
@@ -340,7 +344,7 @@
 "2026-11-29"
 ],
 "cocktails/white-lady/": [
-"2b7347b9a8aefbcb",
+"cfa075083ccf6444",
 "2026-11-29"
 ],
 "cocktails/white-russian/": [
@@ -3124,8 +3128,8 @@
 "2026-11-29"
 ],
 "spirits/": [
-"ed42e853db5eb901",
-"2026-11-28"
+"7e8271b9e5407b78",
+"2026-11-29"
 ],
 "spirits/armagnac/": [
 "79bfa10577034119",
@@ -3156,7 +3160,7 @@
 "2026-11-29"
 ],
 "spirits/cognac/": [
-"90f73abc008913a6",
+"3fb17ffcc469111b",
 "2026-11-29"
 ],
 "spirits/cuba/": [
@@ -3204,11 +3208,11 @@
 "2026-11-29"
 ],
 "spirits/ireland/": [
-"a4b9f5d71f1a2486",
+"396789a0f52ac089",
 "2026-11-29"
 ],
 "spirits/islay/": [
-"7abd6e4f8e8cc745",
+"ad27861cf60a7dba",
 "2026-11-29"
 ],
 "spirits/jalisco/": [
@@ -3232,7 +3236,7 @@
 "2026-11-29"
 ],
 "spirits/kentucky/": [
-"f5c209984e3ed116",
+"7f735b8090957a6d",
 "2026-11-29"
 ],
 "spirits/lebanon/": [
@@ -3244,7 +3248,7 @@
 "2026-11-29"
 ],
 "spirits/london/": [
-"7524d9113f9b0ce7",
+"c041d5b18378a42b",
 "2026-11-29"
 ],
 "spirits/lowlands/": [
@@ -3292,7 +3296,7 @@
 "2026-11-29"
 ],
 "spirits/speyside/": [
-"3a86f923ab3522c1",
+"94ae4d2853080068",
 "2026-11-29"
 ],
 "spirits/sweden/": [
