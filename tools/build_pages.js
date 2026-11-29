@@ -40,7 +40,7 @@ async function loadData(){
   await p.goto('file://'+path.join(ROOT,'index.html'));await p.waitForTimeout(500);
   const d=await p.evaluate(()=>{const g=n=>{try{return eval(n)}catch(e){return null}};
     const gl=[...document.querySelectorAll('#az dt')].map(dt=>{const dd=dt.nextElementSibling;return [dt.textContent.trim(),dd&&dd.tagName=='DD'?dd.textContent.trim():'']});
-    return {LL:g('LL')||{},E:g('E')||{},R:g('R'),G:g('G'),G0:g('G0').map(x=>x[0]),GD:g('GD'),K:g('K'),SUB:g('SUB'),CI:g('CI'),AP:g('AP'),PH:g('PH'),WL:g('WL'),DP:g('DP'),PC:g('PC'),
+    return {DPH:g('DPH')||{},LL:g('LL')||{},E:g('E')||{},R:g('R'),G:g('G'),G0:g('G0').map(x=>x[0]),GD:g('GD'),K:g('K'),SUB:g('SUB'),CI:g('CI'),AP:g('AP'),PH:g('PH'),WL:g('WL'),DP:g('DP'),PC:g('PC'),
       SPR:g('SPR'),SPB:g('SPB'),SPD:g('SPD')||{},SPH:g('SPH')||{},SPC:g('SPC'),CK:g('CK')||[],ST:g('ST'),CG:g('CG')||[],NL:(window.MONEY||{}).newsletter||{},AS:(window.MONEY||{}).adsense||'',CF:(window.MONEY||{}).contactForm||'',GW:(typeof wsGrapeBlock=='function'?Object.fromEntries(G.map(x=>[x[0],wsGrapeBlock(x)])):{}),gl}});
   await b.close();return d}
 
@@ -462,7 +462,8 @@ ${more.length?`<h2>More wines from ${esc(w.r)}</h2>${wineList(more,up)}`:''}
     const tc=String(x.d).replace(/(^|[\s(-])([a-zà-ÿ])/g,(m,a,b)=>a+b.toUpperCase()).replace(/\b(And|With|Of|In|On|The|A|Au|Al|Alla|à|La|Le|De|Di)\b/g,(m,w,o)=>o?w.toLowerCase():w);const title=TT(`What Wine Goes With ${tc}? Best Pairings`,`What Wine Goes With ${tc}?`,`Wine With ${tc}: Best Pairings`,`Wine With ${tc}`,`${tc}: Wine Pairing`,tc);
     const desc=DS(gnames.length?[`What wine to drink with ${x.d}: ${gnames.join(', ')}`,`What wine to drink with ${x.d}: ${gnames.slice(0,3).join(', ')}`,`Wine with ${x.d}: ${gnames[0]}`]:`What wine to drink with ${x.d}`,...splitS(x.n),['Bottles to try and a recipe, from a wine professional','Bottles to try and a recipe','Bottles to try']);
     const kw=uniq([`what wine goes with ${x.d.toLowerCase()}`,`wine with ${x.d.toLowerCase()}`,`${x.d.toLowerCase()} wine pairing`,`best wine for ${x.d.toLowerCase()}`,...gnames.map(g=>`${g} food pairing`),'food and wine pairing']);
-    let body=`<p class="meta">${esc(x.c)}</p>
+    const dph=(D.DPH||{})[x.d];
+    let body=`${dph?`<img class="hero" src="${up}img/d/${esc(dph[0])}" alt="${esc(dph[3]||x.d)}" width="800" height="533" fetchpriority="high" decoding="async"><p class="credit">Photo: <a href="https://unsplash.com/@${esc(dph[2])}?utm_source=wine_reference&amp;utm_medium=referral" target="_blank" rel="noopener noreferrer">${esc(dph[1])}</a> on Unsplash</p>`:''}<p class="meta">${esc(x.c)}</p>
 <p class="lead"><b>Best wines for ${esc(x.d.toLowerCase())}:</b> ${gnames.map(g=>glink(g,up)).join(', ')}.${x.n?` ${esc(x.n)}`:''}</p>
 ${gs.length?`<h2>Why these grapes work</h2><ul class="list">${gs.map(g=>grapeLine(g,up)).join('')}</ul>`:''}
 ${bottles?`<h2>Bottles to try with ${esc(x.d.toLowerCase())}</h2><ul class="list">${bottles}</ul>`:''}
@@ -471,7 +472,7 @@ ${lib.length?`<h2>More wines from The Wine Library that suit it</h2>${wineList(l
 ${sameCat.length?`<h2>More ${esc(x.c.toLowerCase())} pairings</h2><div class="chips">${sameCat.map(y=>`<a class="chip" href="${up}food-pairing/${DSL.get(y)}/">${esc(y.d)}</a>`).join('')}</div>`:''}
 <p><a class="btn" href="${up}#pairing">Use the interactive food and wine matcher</a></p>`;
     body+=XS(x,up,rel);
-    pages.push([rel,page({rel,title,desc,keywords:kw,h1:`What wine goes with ${x.d.toLowerCase()}?`,crumbs:[['Food pairing','food-pairing/'],[x.d,rel]],body,
+    pages.push([rel,page({rel,title,desc,keywords:kw,h1:`What wine goes with ${x.d.toLowerCase()}?`,crumbs:[['Food pairing','food-pairing/'],[x.d,rel]],body,...(dph?{img:'img/d/'+dph[0],imgAlt:dph[3]}:{}),
       jsonld:{"@type":"Article","headline":`What wine goes with ${x.d}?`,"description":desc,"author":{"@type":"Person","name":"Diego Muntoni","jobTitle":"Head of Bars and Beverage"},"about":{"@type":"Thing","name":x.d},"mainEntityOfPage":SITE+rel}})]);
   }
   // ---------- FOOD PAIRING ----------

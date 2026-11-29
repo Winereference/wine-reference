@@ -205,6 +205,9 @@ section.lkd>*:not(h2):not(.gate){display:none!important}
 
 /* THIS WEEK ROW (29 Nov 2026): story, wine of the day, festive pairing, wine history side by side, scroll sideways */
 #home .wkrow{grid-column:1/-1;display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 2px 12px;margin:0 -2px;-webkit-overflow-scrolling:touch;scrollbar-width:thin}#home .wkrow>.hc{flex:0 0 min(82%,320px);scroll-snap-align:start;margin:0;min-height:190px;display:flex;flex-direction:column;justify-content:flex-start;box-sizing:border-box}#home .wkrow>.hc[hidden]{display:none}#home .wkrow>.hc.hh{border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:14px;padding:22px 20px;background:var(--surface)}#home .wkrow>.hc.hh p{display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}@media(min-width:1100px){#home .wkrow>.hc{flex-basis:calc(25% - 11px)}}
+
+/* DISH PHOTOS (29 Nov 2026) */
+#pairOut .dph{width:100%;max-width:560px;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:12px;display:block}
 </style>
 <style>
 /* SUGGESTIONS PACK 2026-11-15 */
@@ -1779,6 +1782,13 @@ let gl=24;
 // d=dish, c=category (one of PC), g=grape names exactly as in G (or a wine style), r=[recipe title, recipe URL, source site] or null,
 // b=bottles [[producer, wine name, region/country]] (real producers; linked via search), n=one-sentence why it works.
 const PC=["Meat","Poultry & game","Fish & seafood","Vegetarian & vegan","Pasta, rice & grains","Spicy & world","Cheese","Desserts","Snacks & party"];
+// DISH PHOTOS (29 Nov 2026): dish name (exact DP "d") -> [file in img/d/, photographer, unsplash username, alt text]
+const DPH={
+"Mince pies":["mince-pies-filling-pastry-cases-christmas-baking.webp","Becky Fantham","hungrybecky","Filling pastry cases with mincemeat to bake Christmas mince pies"],
+"Panettone":["panettone-almond-italian-christmas-cake-festive-table.webp","Francesco Liotti","francesco_liotti","Almond-topped Italian Christmas cake in a paper case on a festive table"],
+};
+// fallback photo for the home festive card when the dish has no photo yet
+const DPH0=["festive-christmas-table-platters-and-tree.webp","Laura Seaman","lauraseaman","Festive table with platters of food in front of a lit Christmas tree"];
 const DP=[
 {"d": "Steak", "c": "Meat", "g": ["Cabernet Sauvignon", "Syrah / Shiraz", "Tempranillo"], "r": ["Steak with peppercorn sauce", "https://realfood.tesco.com/recipes/steak-with-peppercorn-sauce.html", "Tesco Real Food"], "b": [["Penfolds", "Bin 389 Cabernet Shiraz", "South Australia, Australia"], ["Marqués de Riscal", "Rioja Reserva", "Rioja, Spain"], ["Concha y Toro", "Casillero del Diablo Cabernet Sauvignon", "Central Valley, Chile"]], "n": "Firm tannins in Cabernet and Tempranillo cut through the fat and char of a seared steak, while peppery Shiraz echoes the sauce."},
 {"d": "Salmon", "c": "Fish & seafood", "g": ["Pinot Noir", "Chardonnay", "Grenache Rosé"], "r": ["Pan-fried salmon", "https://www.bbcgoodfoodme.com/recipes/pan-fried-salmon/", "BBC Good Food Middle East"], "b": [["Louis Jadot", "Bourgogne Pinot Noir", "Burgundy, France"], ["Cloudy Bay", "Chardonnay", "Marlborough, New Zealand"], ["Château Miraval", "Côtes de Provence Rosé", "Provence, France"]], "n": "Salmon is rich enough for a light red: low-tannin Pinot Noir won't clash with the oily fish, and creamy Chardonnay matches its texture."},
@@ -3422,7 +3432,7 @@ function show(d){const x=DP.find(y=>y.d==d);if(!x)return;ps=d;list();
 const gr=x.g.map(n=>{const g=G.find(y=>y[0]==n);return `<p style="margin:4px 0"><b>${esc(n)}</b>${g?` <span style="color:var(--muted)">· ${esc(g[1])} · ${esc(g[4])}</span>`:""}</p>`}).join("");
 const bt=x.b&&x.b.length?`<h4 style="margin:16px 0 6px">Bottles to try</h4><ul style="margin:0;padding-left:20px">${x.b.map(b=>`<li style="margin:4px 0"><a href="${gs(b[0]+" "+b[1]+" wine")}" target="_blank" rel="noopener noreferrer">${esc(b[0])} – ${esc(b[1])}</a>${b[2]?` <span style="color:var(--muted)">· ${esc(b[2])}</span>`:""}</li>`).join("")}</ul>`:"";
 const rc=x.r?`<p style="margin:16px 0 0"><a class="chip on" style="display:inline-block;text-decoration:none" href="${esc(x.r[1])}" target="_blank" rel="noopener noreferrer">Recipe: ${esc(x.r[0])}${x.r[2]?" · "+esc(x.r[2]):""} ↗</a></p>`:"";
-po.innerHTML=`<h3 style="margin-bottom:4px">${esc(x.d)}</h3><div class="meta">${esc(x.c)}</div>${x.n?`<p style="margin:10px 0">${esc(x.n)}</p>`:""}<h4 style="margin:14px 0 6px">Grapes and styles</h4>${gr}${bt}${rc}`;
+const ph=(typeof DPH!=="undefined"&&DPH[x.d])||null;po.innerHTML=`${ph?`<img class="dph" src="img/d/${esc(ph[0])}" alt="${esc(ph[3]||x.d)}" width="800" height="533" loading="lazy" decoding="async"><p class="credit" style="font-size:12px;color:var(--muted);margin:4px 0 10px">Photo: <a href="https://unsplash.com/@${esc(ph[2])}?utm_source=wine_reference&amp;utm_medium=referral" target="_blank" rel="noopener noreferrer">${esc(ph[1])}</a> on Unsplash</p>`:""}<h3 style="margin-bottom:4px">${esc(x.d)}</h3><div class="meta">${esc(x.c)}</div>${x.n?`<p style="margin:10px 0">${esc(x.n)}</p>`:""}<h4 style="margin:14px 0 6px">Grapes and styles</h4>${gr}${bt}${rc}`;
 po.scrollIntoView({behavior:"smooth",block:"nearest"})}
 pcs.onclick=e=>{const b=e.target.closest("[data-c]");if(!b)return;pc=b.dataset.c;pl=40;cats();list()};
 fd.onclick=e=>{const b=e.target.closest("[data-d]");if(b)show(b.dataset.d)};
@@ -5933,7 +5943,7 @@ if(a&&st){const e=t=>String(t).replace(/&/g,"&amp;").replace(/</g,"&lt;").replac
 a.innerHTML=(st.img?'<img class="hi" src="img/s/'+e(st.img[0])+'" alt="'+e(st.img[3]||"")+'" loading="lazy" decoding="async" width="600" height="400">':"")+'<small>Wine story · '+e(st.c||"")+'</small><b>'+e(st.t)+'</b><span>'+e(st.s||"")+'</span>'}
 const f=document.getElementById("festh"),d=(typeof DP!=="undefined"&&DP.length)?DP[DP.length-1]:null;
 if(f&&d&&today<="2027-01-06"){const sl=String(d.d).normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[·']/g,"").toLowerCase().replace(/&/g," and ").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
-f.href="food-pairing/"+sl+"/";f.querySelector("b").textContent="What wine goes with "+(/^[A-Z][a-z]/.test(d.d)?d.d[0].toLowerCase()+d.d.slice(1):d.d)+"?";f.querySelector("span").textContent=(d.g||[]).slice(0,3).join(", ")}
+f.href="food-pairing/"+sl+"/";f.querySelector("b").textContent="What wine goes with "+(/^[A-Z][a-z]/.test(d.d)?d.d[0].toLowerCase()+d.d.slice(1):d.d)+"?";f.querySelector("span").textContent=(d.g||[]).slice(0,3).join(", ");const ph=(typeof DPH!=="undefined"&&DPH[d.d])||(typeof DPH0!=="undefined"?DPH0:null);if(ph&&!f.querySelector("img.hi")){const im=document.createElement("img");im.className="hi";im.src="img/d/"+ph[0];im.alt=ph[3]||d.d;im.width=600;im.height=400;im.loading="lazy";im.decoding="async";f.prepend(im)}}
 else if(f){f.querySelector("small").textContent="Food pairing";f.querySelector("b").textContent="What wine goes with 250 dishes"}}catch(e){}})();
 </script>
 <script>
