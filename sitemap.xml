@@ -336,7 +336,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -372,7 +372,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -3531,6 +3531,12 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/romorantin/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://thewinereference.co.uk/grapes/rondinella/</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>

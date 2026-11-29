@@ -1,6 +1,6 @@
 {
 "about/": [
-"d921f8a1b1b51b9d",
+"55cb5f5d4a3764d8",
 "2026-11-29"
 ],
 "careers/": [
@@ -972,7 +972,7 @@
 "2026-11-29"
 ],
 "food-pairing/panettone/": [
-"25f2f3ac9d56e48a",
+"6faff806f2ba3042",
 "2026-11-29"
 ],
 "food-pairing/panna-cotta/": [
@@ -1376,8 +1376,8 @@
 "2026-11-28"
 ],
 "grapes/": [
-"be39516b0cf8de8f",
-"2026-11-28"
+"358e3113567274ca",
+"2026-11-29"
 ],
 "grapes/agiorgitiko/": [
 "bfddad21902f52e7",
@@ -1424,7 +1424,7 @@
 "2026-11-29"
 ],
 "grapes/arinto/": [
-"1baa2a3dbaf60c84",
+"dfdbd88b00139bea",
 "2026-11-29"
 ],
 "grapes/arneis/": [
@@ -1568,7 +1568,7 @@
 "2026-11-29"
 ],
 "grapes/corvina/": [
-"bac17e5818e9ca46",
+"b6c1c2d28090e8e4",
 "2026-11-29"
 ],
 "grapes/cremant/": [
@@ -1576,7 +1576,7 @@
 "2026-11-29"
 ],
 "grapes/croatina/": [
-"915fe69c99112283",
+"1cb859617af44982",
 "2026-11-29"
 ],
 "grapes/dolcetto/": [
@@ -1688,7 +1688,7 @@
 "2026-11-29"
 ],
 "grapes/greco/": [
-"8b97468181685b06",
+"55c9ad2aa02cbd3d",
 "2026-11-29"
 ],
 "grapes/grenache-rose/": [
@@ -1800,7 +1800,7 @@
 "2026-11-29"
 ],
 "grapes/marzemino/": [
-"61dae94381ffcf2a",
+"91331334c14efc71",
 "2026-11-29"
 ],
 "grapes/mauzac/": [
@@ -1920,7 +1920,7 @@
 "2026-11-29"
 ],
 "grapes/parellada/": [
-"00cc28f7e2baf6d7",
+"e85a92929d85c0ad",
 "2026-11-29"
 ],
 "grapes/pecorino/": [
@@ -2041,6 +2041,10 @@
 ],
 "grapes/romorantin/": [
 "2290bd1a466a06d8",
+"2026-11-29"
+],
+"grapes/rondinella/": [
+"d0459faee2c53210",
 "2026-11-29"
 ],
 "grapes/roter-veltliner/": [
@@ -3076,7 +3080,7 @@
 "2026-11-29"
 ],
 "regions/veneto/": [
-"19ba1ee7675f47e2",
+"bd1b05bd724a0f4b",
 "2026-11-29"
 ],
 "regions/vienna/": [
@@ -3396,8 +3400,8 @@
 "2026-11-29"
 ],
 "wine-library/": [
-"8ef97183dfbae4c9",
-"2026-11-28"
+"685cf372997db480",
+"2026-11-29"
 ],
 "wine-library/a-a-badenhorst-kalmoesfontein-white/": [
 "0647c446fb8873e5",
@@ -3452,11 +3456,11 @@
 "2026-11-29"
 ],
 "wine-library/allegrini-amarone-della-valpolicella-classico/": [
-"e925e8758f69679d",
+"957e9bb255cc3a79",
 "2026-11-29"
 ],
 "wine-library/allegrini-valpolicella/": [
-"18d6eb7e8b692120",
+"e998071c9500215e",
 "2026-11-29"
 ],
 "wine-library/almaviva-puente-alto/": [
@@ -4412,255 +4416,255 @@
 "2026-11-29"
 ],
 "wine-library/de-stefani-bailo-amarone/": [
-"92472fd3c571e68d",
+"6d4a8f173cfb6020",
 "2026-11-29"
 ],
 "wine-library/de-stefani-bailo-ripasso/": [
-"4d1ddd9cbdc48285",
+"7702d172be373400",
 "2026-11-29"
 ],
 "wine-library/de-stefani-blanc-de-noirs-metodo-classico/": [
-"b46a17a01633b58d",
+"dedebfcf849ad217",
 "2026-11-29"
 ],
 "wine-library/de-stefani-cabernet-sauvignon-riserva/": [
-"1635c2fc0899b4ed",
+"355f47eb79acd2f6",
 "2026-11-29"
 ],
 "wine-library/de-stefani-ds-blanc-de-blancs-brut/": [
-"8e60ba78a9ec6b94",
+"fc50bd87772cbbef",
 "2026-11-29"
 ],
 "wine-library/de-stefani-ds-cabernet-sauvignon/": [
-"f14e2cf05933907a",
+"2708969ed4df1e9a",
 "2026-11-29"
 ],
 "wine-library/de-stefani-ds-carmenere/": [
-"135157d82e77314a",
+"9f01a4733cfa0c30",
 "2026-11-29"
 ],
 "wine-library/de-stefani-ds-chardonnay/": [
-"810b31b12fe63330",
+"62f7ff4683da803b",
 "2026-11-29"
 ],
 "wine-library/de-stefani-ds-merlot/": [
-"1fd37b70ed63c15f",
+"8bcad3b9c3e68ef7",
 "2026-11-29"
 ],
 "wine-library/de-stefani-ds-pinot-grigio/": [
-"7d434a528b793cd2",
+"900b402c652d074e",
 "2026-11-29"
 ],
 "wine-library/de-stefani-ds-pinot-nero/": [
-"0fbaef7f5b03cf55",
+"e2224f94cf93b8a8",
 "2026-11-29"
 ],
 "wine-library/de-stefani-ds-prosecco-brut/": [
-"472f14738e0ce08f",
+"cd066b5c0a7c5a4d",
 "2026-11-29"
 ],
 "wine-library/de-stefani-ds-prosecco-rose-brut-millesimato/": [
-"80788af8822a52c2",
+"68401f5d9c950440",
 "2026-11-29"
 ],
 "wine-library/de-stefani-ds-raboso/": [
-"889e60fd528ccec1",
+"55ba6e564fd820bb",
 "2026-11-29"
 ],
 "wine-library/de-stefani-ds-refosco/": [
-"821d81669b173434",
+"4d169f417d02b614",
 "2026-11-29"
 ],
 "wine-library/de-stefani-ds-rose/": [
-"211293b85b4ae1b6",
+"d2ed68c1e0781fbe",
 "2026-11-29"
 ],
 "wine-library/de-stefani-ds-sauvignon/": [
-"68f0d39466b82ded",
+"c29d22864bbe9273",
 "2026-11-29"
 ],
 "wine-library/de-stefani-ds-terre-nobili/": [
-"c6ecca5297db9119",
+"55c9370996e58b7c",
 "2026-11-29"
 ],
 "wine-library/de-stefani-ds-zero-red/": [
-"523fd3ea03197857",
+"f663eb7490537f5c",
 "2026-11-29"
 ],
 "wine-library/de-stefani-ds-zero-sparkling/": [
-"9721efcbb01845a2",
+"81a953d7c602697f",
 "2026-11-29"
 ],
 "wine-library/de-stefani-ds-zero-white/": [
-"8c11ab7b03f625d8",
+"b0bceac7852809d8",
 "2026-11-29"
 ],
 "wine-library/de-stefani-fallow-cuvee-rosso/": [
-"dcaf24b6e411370a",
+"1c02f4aac761849d",
 "2026-11-29"
 ],
 "wine-library/de-stefani-kreda-riserva-single-vineyard/": [
-"a593d89c2ea86a0a",
+"77ac6554e7427972",
 "2026-11-29"
 ],
 "wine-library/de-stefani-malanotte-single-vineyard/": [
-"03329845abc13c6f",
+"0e87443c7895392c",
 "2026-11-29"
 ],
 "wine-library/de-stefani-manzoni-bianco-6-0-13/": [
-"3e55608d0226c8b9",
+"59c673c74f92d8b0",
 "2026-11-29"
 ],
 "wine-library/de-stefani-naturalmente-orange/": [
-"e578ec2044d94e7d",
+"fd6186a370847a3b",
 "2026-11-29"
 ],
 "wine-library/de-stefani-naturalmente-prosecco-col-fondo/": [
-"7bba6ba81f06050f",
+"23ca6d82cd8c2a32",
 "2026-11-29"
 ],
 "wine-library/de-stefani-naturalmente-rosso/": [
-"dbe47516a7a286f2",
+"be579d7b65a47a2c",
 "2026-11-29"
 ],
 "wine-library/de-stefani-olmera-single-vineyard/": [
-"60bf26808a4143b5",
+"1fdcca91b38602e1",
 "2026-11-29"
 ],
 "wine-library/de-stefani-pinot-grigio/": [
-"ca70f8aeeb3e1e99",
+"2e5152ae9764a0ad",
 "2026-11-29"
 ],
 "wine-library/de-stefani-pinot-nero/": [
-"f6d5901f8065cca0",
+"368476c8277f631e",
 "2026-11-29"
 ],
 "wine-library/de-stefani-prosecco-0-15-extra-dry-millesimato/": [
-"3bc458361c6c6427",
+"c04b99c63773ee96",
 "2026-11-29"
 ],
 "wine-library/de-stefani-prosecco-frizzante/": [
-"876abf0a503a4d15",
+"dbdad53136af2aed",
 "2026-11-29"
 ],
 "wine-library/de-stefani-prosecco-rose-0-15-millesimato/": [
-"03bc072df5f37769",
+"f681a8368a26fcb6",
 "2026-11-29"
 ],
 "wine-library/de-stefani-raboso-piave/": [
-"1de51a25fbdc3cbe",
+"bf75f341a83d0d1d",
 "2026-11-29"
 ],
 "wine-library/de-stefani-redentore-888-millesimato/": [
-"a3abd33ce2e54eb6",
+"55d411d625a4d8de",
 "2026-11-29"
 ],
 "wine-library/de-stefani-redentore-cabernet-sauvignon/": [
-"3a37c4a5a0d81887",
+"12919c3d951266d0",
 "2026-11-29"
 ],
 "wine-library/de-stefani-redentore-carmenere/": [
-"2573d34a54367aa5",
+"1889d90f0c55815e",
 "2026-11-29"
 ],
 "wine-library/de-stefani-redentore-chardonnay/": [
-"183f7151c73e4ccc",
+"8396371d04cada64",
 "2026-11-29"
 ],
 "wine-library/de-stefani-redentore-merlot/": [
-"b23d10332467d2d7",
+"b480c313894e1f59",
 "2026-11-29"
 ],
 "wine-library/de-stefani-redentore-pinot-grigio/": [
-"87138cd50f665200",
+"ae062225dd5fa65a",
 "2026-11-29"
 ],
 "wine-library/de-stefani-redentore-pinot-nero/": [
-"16f611bc6eaa5a52",
+"9a23356e525976da",
 "2026-11-29"
 ],
 "wine-library/de-stefani-redentore-prosecco-rose-brut-millesimato/": [
-"c46d52669bc40000",
+"ce86d038eaf33891",
 "2026-11-29"
 ],
 "wine-library/de-stefani-redentore-prosecco/": [
-"e383a7088e039c0d",
+"712ff3bfb95391a9",
 "2026-11-29"
 ],
 "wine-library/de-stefani-redentore-raboso/": [
-"eef712feca57da76",
+"cec5a8773c8374aa",
 "2026-11-29"
 ],
 "wine-library/de-stefani-redentore-refosco/": [
-"2f435820007e13b7",
+"e76d35d08cd144fe",
 "2026-11-29"
 ],
 "wine-library/de-stefani-redentore-sauvignon/": [
-"d44c1e4860c227b9",
+"be4eb3fc2f1829ce",
 "2026-11-29"
 ],
 "wine-library/de-stefani-redentore-zero-red/": [
-"c78181b3828b78ba",
+"31e3f6ae9815106a",
 "2026-11-29"
 ],
 "wine-library/de-stefani-redentore-zero-sparkling/": [
-"6884cf224f246a28",
+"de9bf402fc5b5f32",
 "2026-11-29"
 ],
 "wine-library/de-stefani-redentore-zero-white/": [
-"1859de361f6d1c2a",
+"e0be402915d1f958",
 "2026-11-29"
 ],
 "wine-library/de-stefani-refrontolo-passito-single-vineyard/": [
-"be8ebe56b3d08b6c",
+"d45c402e9a690e10",
 "2026-11-29"
 ],
 "wine-library/de-stefani-rive-di-refrontolo-valdobbiadene-prosecco-superiore-extra-brut-millesimato/": [
-"7cd27bb150b201f5",
+"7ba2763f54cf126c",
 "2026-11-29"
 ],
 "wine-library/de-stefani-rose/": [
-"f9809d8744f9ec83",
+"01773ad252282de5",
 "2026-11-29"
 ],
 "wine-library/de-stefani-soler/": [
-"8eee917fb9f9c159",
+"7212c3f1898f2ce1",
 "2026-11-29"
 ],
 "wine-library/de-stefani-stefen-1624-single-vineyard/": [
-"be1ae02332c05b08",
+"72e86b7c23bfba70",
 "2026-11-29"
 ],
 "wine-library/de-stefani-tombola-di-pin-talento-millesimato-metodo-classico/": [
-"27f61e0605f2351d",
+"eb5131ac9537c18f",
 "2026-11-29"
 ],
 "wine-library/de-stefani-valdobbiadene-prosecco-superiore-brut-millesimato/": [
-"555e54419fd51a88",
+"39e0fe037164b756",
 "2026-11-29"
 ],
 "wine-library/de-stefani-venezia/": [
-"167f5280070bec88",
+"efd25f1f5de74e0f",
 "2026-11-29"
 ],
 "wine-library/de-stefani-venis/": [
-"bc8d724cfcd0aa21",
+"e69139fb6719103a",
 "2026-11-29"
 ],
 "wine-library/de-stefani-vitalys/": [
-"6bac1bf3edb0eabe",
+"d1672d6ffdc60243",
 "2026-11-29"
 ],
 "wine-library/de-stefani-zero-chardonnay-sauvignon/": [
-"db90e57237ea3643",
+"b031f333b971d2b6",
 "2026-11-29"
 ],
 "wine-library/de-stefani-zero-red/": [
-"3a7a687049fa0083",
+"9d951236b63703e8",
 "2026-11-29"
 ],
 "wine-library/de-stefani-zero-sparkling/": [
-"bde792ebf139ffef",
+"0bbb7208d2211abb",
 "2026-11-29"
 ],
 "wine-library/delamotte-blanc-de-blancs-millesime/": [
@@ -5472,7 +5476,7 @@
 "2026-11-29"
 ],
 "wine-library/la-collina-dei-ciliegi-valpolicella-superiore-peratara/": [
-"18057846c0c047ad",
+"7211b589a6dab82f",
 "2026-11-29"
 ],
 "wine-library/la-rioja-alta-vina-alberdi-reserva/": [
@@ -5720,7 +5724,7 @@
 "2026-11-29"
 ],
 "wine-library/meroni-amarone-della-valpolicella-classico-velluto/": [
-"a330af05d9680c04",
+"4dde2dc7dfe0673a",
 "2026-11-29"
 ],
 "wine-library/miguel-torres-chile-manso-de-velasco/": [
@@ -5784,7 +5788,7 @@
 "2026-11-29"
 ],
 "wine-library/musella-recioto-della-valpolicella/": [
-"22d585592d64b858",
+"36665428da5bf57a",
 "2026-11-29"
 ],
 "wine-library/narbona-tannat-roble/": [
@@ -5928,7 +5932,7 @@
 "2026-11-29"
 ],
 "wine-library/pieropan-soave-classico/": [
-"6feff7aee944cee3",
+"ea0e8242febd3c32",
 "2026-11-29"
 ],
 "wine-library/pio-cesare-barbera-dalba/": [
@@ -6388,7 +6392,7 @@
 "2026-11-29"
 ],
 "wine-library/tommasi-valpolicella-ripasso/": [
-"ce5af519401e155a",
+"8fba3fbb9e061caa",
 "2026-11-29"
 ],
 "wine-library/torbreck-woodcutters-semillon/": [
