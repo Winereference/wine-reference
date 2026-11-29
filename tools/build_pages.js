@@ -50,7 +50,7 @@ const XS=o=>o&&Array.isArray(o.xs)?o.xs.filter(a=>Array.isArray(a)&&a[0]&&a[1]).
 // AdSense / quality (28 Nov 2026): item pages with under 250 words of their own text are kept out of Google
 // (noindex, still linked and visible) until the daily tasks make them longer. Hubs are always indexed.
 const THIN_DIRS=/^(wine-library|food-pairing|grapes|regions|cocktails|spirits|glossary)\/[^/]+\/$/;
-const thinPage=(rel,body)=>THIN_DIRS.test(rel)&&String(body).replace(/<svg[\s\S]*?<\/svg>|<script[\s\S]*?<\/script>/g,'').replace(/<[^>]+>/g,' ').split(/\s+/).filter(Boolean).length<250;
+const thinPage=(rel,body)=>THIN_DIRS.test(rel)&&String(body).replace(/<svg[\s\S]*?<\/svg>|<script[\s\S]*?<\/script>/g,'').replace(/<[^>]+>/g,' ').split(/\s+/).filter(Boolean).length<(/^grapes\//.test(rel)?175:250); // grape pages with a full ten-section profile are complete at ~175+ words
 const MENU=up=>[['grapes/','Grapes'],['regions/','Regions'],['wine-library/','Wine Library'],['food-pairing/','Food pairing'],['stories/','Stories'],['spirits/','Spirits'],['glossary/','Glossary']].map(([h,t])=>`<a href="${up}${h}">${t}</a>`).join('');
 function page({rel,title,desc,keywords,h1,crumbs,body,img,imgAlt,jsonld}){
   const depth=rel.split('/').filter(Boolean).length, up='../'.repeat(depth), url=SITE+rel;
@@ -223,7 +223,7 @@ fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/
     const title=isGrape?TT(`${n}: Grape Guide, Taste & Food Pairing`,`${n} Grape: Taste & Food Pairing`,`${n} Grape Guide`,n):TT(`${n}: Wine Guide, Taste & Food Pairing`,`${n} Wine: Taste & Food Pairing`,`${n} Wine Guide`,n);
     const rgl=String(rg||'').split(',').map(x=>x.trim()).filter(Boolean);
     const desc=DS(`${n} is a ${typeWord(t)} with flavours of ${String(fl).toLowerCase()}`,rgl.length?[`Best-known regions: ${rgl.join(', ')}`,`Best-known regions: ${rgl.slice(0,3).join(', ')}`,`Grown in ${rgl[0]}`]:'',['How it tastes, how it ages and what to eat with it, from a wine professional','Taste, ageing and food pairing, from a sommelier','A sommelier\'s guide']);
-    const sec=[['Origin and history',d.o],['Where it grows',d.w],['Structure',d.st],['Aromas, young and aged',d.y],['Ageing',d.a],['Also known as',d.k],['Good to know',d.x]].filter(x=>x[1]);
+    const sec=[['Origin and history',d.o],['Where it grows',d.w],['Structure',d.st],['Aromas, young and aged',d.y],['Ageing',d.a],['Also known as',d.k],['Good to know',d.x],['Food pairing in detail',d.fp],['Serving',d.sv],['Blind tasting tips',d.bt]].filter(x=>x[1]);
     const bodyH=`${photo(n,up)}<p class="meta">${esc(t)}${isGrape?' grape':''}</p>
 <p class="lead">${esc(n)} is a ${typeWord(t)} known for ${esc(String(fl).toLowerCase())}.${rg?` Its best-known homes are ${esc(rg)}.`:''}</p>
 ${GW[n]?`<div class="wsc gsc in" style="--sc:${GW[n].sc}"><div class="gtop">${GW[n].bottle}<div class="wsi">${GW[n].body}</div></div></div>`:''}
