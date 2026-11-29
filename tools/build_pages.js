@@ -50,7 +50,7 @@ const XS=o=>o&&Array.isArray(o.xs)?o.xs.filter(a=>Array.isArray(a)&&a[0]&&a[1]).
 // AdSense / quality (28 Nov 2026): item pages with under 250 words of their own text are kept out of Google
 // (noindex, still linked and visible) until the daily tasks make them longer. Hubs are always indexed.
 const THIN_DIRS=/^(wine-library|food-pairing|grapes|regions|cocktails|spirits|glossary)\/[^/]+\/$/;
-const thinPage=(rel,body)=>THIN_DIRS.test(rel)&&String(body).replace(/<svg[\s\S]*?<\/svg>|<script[\s\S]*?<\/script>/g,'').replace(/<[^>]+>/g,' ').split(/\s+/).filter(Boolean).length<(/^grapes\//.test(rel)?175:/^cocktails\//.test(rel)?120:250); // grape pages with a full ten-section profile are complete at ~175+ words
+const thinPage=(rel,body)=>THIN_DIRS.test(rel)&&String(body).replace(/<svg[\s\S]*?<\/svg>|<script[\s\S]*?<\/script>/g,'').replace(/<[^>]+>/g,' ').split(/\s+/).filter(Boolean).length<(/^grapes\//.test(rel)?175:/^wine-library\//.test(rel)?200:/^cocktails\//.test(rel)?120:250); // grape pages with a full ten-section profile are complete at ~175+ words
 const MENU=up=>[['grapes/','Grapes'],['regions/','Regions'],['wine-library/','Wine Library'],['food-pairing/','Food pairing'],['stories/','Stories'],['spirits/','Spirits'],['glossary/','Glossary']].map(([h,t])=>`<a href="${up}${h}">${t}</a>`).join('');
 function page({rel,title,desc,keywords,h1,crumbs,body,img,imgAlt,jsonld}){
   const depth=rel.split('/').filter(Boolean).length, up='../'.repeat(depth), url=SITE+rel;
