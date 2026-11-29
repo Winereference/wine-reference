@@ -206,11 +206,13 @@ fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/
     const look=m=>{for(const k of [m,m.replace(/s$/i,''),m.replace(/es$/i,'')]){const c=(T.get(k.toLowerCase())||[]).filter(x=>!x.cs||x.term==k).sort((a,b)=>a.p-b.p);if(c.length)return c[0]}return null};
     return {re,look}})();
   // linkStory(paragraphs, up) -> {html:[...], related:[{kind,name,href}]}
-  const linkStory=(paras,up,self)=>{const found=[],seen=new Set(self?[self]:[]),rel=[],relSeen=new Set();
+  // opt.gmax (SEO a, 29 Nov 2026): at most this many glossary-term links per page (grape, region and wine pages use 5).
+  const linkStory=(paras,up,self,opt={})=>{const found=[],seen=new Set(self?[self]:[]),rel=[],relSeen=new Set();
     paras.forEach((p,i)=>{for(const m of String(p).matchAll(AUTO.re)){const c=AUTO.look(m[0]);if(!c)continue;
       if((c.kind=='g'||c.kind=='r'||c.kind=='a')&&!relSeen.has(c.href)){relSeen.add(c.href);rel.push(c)}
       if(seen.has(c.href))continue;seen.add(c.href);found.push({i,at:m.index,len:m[0].length,c})}});
-    const pick=new Set(found.slice().sort((a,b)=>(a.c.p>=4)-(b.c.p>=4)||a.i-b.i||a.at-b.at).slice(0,LMAX));
+    const pick=new Set();{let gn=0;for(const f of found.slice().sort((a,b)=>(a.c.p>=4)-(b.c.p>=4)||a.i-b.i||a.at-b.at)){if(pick.size>=LMAX)break;
+      if(f.c.kind=='t'){if(opt.gmax!=null&&gn>=opt.gmax)continue;gn++}pick.add(f)}}
     const html=paras.map((p,i)=>{p=String(p);const ms=found.filter(f=>f.i==i&&pick.has(f)).sort((a,b)=>a.at-b.at);let out='',pos=0;
       for(const f of ms){out+=esc(p.slice(pos,f.at))+`<a href="${up}${f.c.href}"${f.c.kind=='t'?' class="gl"':''}>${esc(p.substr(f.at,f.len))}</a>`;pos=f.at+f.len}
       return out+esc(p.slice(pos))});
@@ -239,7 +241,7 @@ fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/
 <p class="lead">${esc(n)} is a ${typeWord(t)} known for ${esc(String(fl).toLowerCase())}.${rg?` Its best-known homes are ${esc(rg)}.`:''}</p>
 ${GW[n]?`<div class="wsc gsc in" style="--sc:${GW[n].sc}"><div class="gtop">${GW[n].bottle}<div class="wsi">${GW[n].body}</div></div></div>`:''}
 <div class="facts">${GW[n]?'':`<div><b>Style</b>${esc(t)}</div><div><b>Body</b>${'●'.repeat(body)}${'○'.repeat(5-body)} (${body}/5)</div><div><b>Flavours</b>${esc(fl)}</div>`}<div><b>Key regions</b>${esc(rg)}</div>${pair?`<div><b>Food pairing</b>${esc(pair)}</div>`:''}</div>
-${sec.map(x=>`<h2>${esc(x[0])}</h2><p>${esc(x[1])}</p>`).join('\n')}
+${(()=>{const lh=linkStory(sec.map(x=>x[1]),up,rel,{gmax:5}).html;return sec.map((x,i)=>`<h2>${esc(x[0])}</h2><p>${lh[i]}</p>`).join('\n')})()}
 ${regs.length?`<h2>Wine regions for ${esc(n)}</h2><div class="chips">${regs.map(r=>`<a class="chip" href="${up}regions/${RS[r[0]]}/">${esc(r[0])}</a>`).join('')}</div>`:''}
 ${ws.length?`<h2>${esc(n)} wines to try</h2><p class="muted">Real bottles from The Wine Library.</p>${wineList(ws,up)}`:''}
 ${(()=>{const dp=dishesFor([n]).slice(0,8);return dp.length?`<h2>Food to pair with ${esc(n)}</h2>${dishList(dp,up)}`:''})()}
@@ -271,7 +273,7 @@ ${types.map(t=>`<h2>${esc(t)} ${t=='Red'||t=='White'?'grapes':'styles'} (${by(t)
     const title=TT(`${n} Wine Region${nc===n?'':', '+c}: Grapes, Producers & Wines`,`${n} Wine Region${nc===n?'':', '+c}: Grapes & Producers`,`${n} Wine Region: Grapes, Producers & Wines`,`${nc}: Wine Region Guide`,`${n} Wine Region Guide`,`${n} Wine Region`,n);
     const grl=String(gr||'').split(',').map(x=>x.trim()).filter(Boolean);
     const desc=DS(`${nc}: ${String(ds).replace(/\.$/,'')}`,grl.length?[`Key grapes: ${grl.join(', ')}`,`Key grapes: ${grl.slice(0,3).join(', ')}`,`Key grape: ${grl[0]}`]:'',prod.length?[`Top producers include ${prod.slice(0,3).join(', ')}`,`Producers include ${prod[0]}`]:'',['A sommelier\'s guide to the region','Wines to try']);
-    const EDL=Ed[n]?linkStory([0,1,2].map(i=>Ed[n][i]||''),up,rel).html:[];
+    const EDL=Ed[n]?linkStory([0,1,2].map(i=>Ed[n][i]||''),up,rel,{gmax:5}).html:[];
     const body=`${photo(n,up)}<p class="meta">${esc(c)} · ${esc(cont)}</p><p class="lead">${esc(ds)}.</p>
 ${CI&&CI[c]?`<p class="muted">${esc(CI[c])}</p>`:''}
 <div class="facts"><div><b>Country</b>${esc(c)}</div><div><b>Key grapes</b>${gr.split(',').map(x=>glink(x,up)).join(', ')}</div>${sub.length?`<div><b>Subregions</b>${esc(sub.join(', '))}</div>`:''}</div>
@@ -407,8 +409,10 @@ ${cs.map(c=>`<h2 id="${slug(c)}">${esc(c)}</h2>${wineList(WL.filter(w=>w.c==c),u
     const wr=w.r.toLowerCase().includes(w.c.toLowerCase())?w.r:`${w.r}, ${w.c}`;
     const title=TT(`${nm}: ${w.s} Wine from ${wr}`,`${nm}: ${w.s} Wine from ${w.r}`,`${nm}: ${w.r} ${w.s}`,`${nm}, ${w.r}`,`${nm}: ${w.s} Wine`,nm);
     const desc=DS([`${nm}: ${w.s.toLowerCase()} wine from ${wr}, made from ${w.g.join(', ')}`,`${nm}: ${w.s.toLowerCase()} wine from ${wr}`,`${nm}, ${w.r}`],...splitS(w.n),w.f?`Food match: ${w.f}`:'',['Tasting notes and food pairing','Tasting notes']);
+    const WXS=Array.isArray(w.xs)?w.xs.filter(a=>Array.isArray(a)&&a[0]&&a[1]):[];
+    const WLK=linkStory([w.n,...WXS.map(a=>a[1])],up,rel,{gmax:5}).html;
     let body=`<p class="meta">${esc(w.s)} · ${esc(w.c)}${ds?` · <span class="ds"><img src="${up}assets/icon.svg" alt="" width="18" height="18" style="vertical-align:-4px;margin-right:4px">Diego's Selection</span>`:''}</p>
-<p class="lead">${esc(w.n)}</p>
+<p class="lead">${WLK[0]}</p>
 <div class="facts"><div><b>Producer</b>${esc(w.p)}</div><div><b>Region</b>${rlink(w.r,up)}</div>${w.a&&w.a!=w.r?`<div><b>Appellation</b>${esc(w.a)}</div>`:''}<div><b>Country</b>${esc(w.c)}</div><div><b>Style</b>${esc(w.s)}</div><div><b>Grapes</b>${gr}</div>${w.f?`<div><b>Food match</b>${esc(w.f)}</div>`:''}</div>
 ${ds?`<p class="muted">Diego's Selection: a wine Diego Muntoni pours as head of bars and beverage.</p>`:''}
 ${(()=>{const r=R.find(x=>x[0]==w.r);if(!r)return '';const e=Ed[w.r]||[];return `<h2>About ${esc(w.r)}</h2><p>${esc(r[4])}.${e[0]?' '+esc(e[0]):''}</p><p>${rlink(w.r,up)}: key grapes ${esc(r[3])}.</p>`})()}
@@ -418,7 +422,7 @@ ${(()=>{const g0=gfind((w.g||[])[0]||'');if(!g0)return '';const o=WL.filter(x=>x
 <h2>Where to buy</h2><div class="chips"><a class="chip" href="https://www.wine-searcher.com/find/${slug(nm).replace(/-/g,'+')}/1/uk" target="_blank" rel="noopener">Compare UK prices (Wine-Searcher)</a><a class="chip" href="https://www.google.com/search?tbm=shop&q=${q}" target="_blank" rel="noopener">Google Shopping</a><a class="chip" href="https://www.vivino.com/search/wines?q=${q}" target="_blank" rel="noopener">Vivino</a></div>
 ${more.length?`<h2>More wines from ${esc(w.r)}</h2>${wineList(more,up)}`:''}
 <p><a class="btn" href="${up}#library/w/${q}">Open in the interactive Wine Library</a></p>`;
-    body+=XS(w,up,rel);
+    body+=WXS.map((a,i)=>`<h2>${esc(a[0])}</h2><p>${WLK[i+1]}</p>`).join('\n');
     pages.push([rel,page({rel,title,desc,keywords:uniq([nm,`${w.p} wine`,`${w.w}`,`${w.r} wine`,`${w.g[0]} wine`,`${w.c} wine`,'wine recommendation']),h1:nm,crumbs:[['Wine Library','wine-library/'],[nm,rel]],body,img:PHf(w.r)?'img/p/'+PHf(w.r)[0]:null,
       jsonld:{"@type":"Article","headline":nm,"description":desc,"author":{"@type":"Person","name":"Diego Muntoni","jobTitle":"Head of Bars and Beverage"},"about":{"@type":"Thing","name":nm,"description":`${w.s} wine by ${w.p}, ${w.r}, ${w.c}`},"mainEntityOfPage":SITE+rel,"url":SITE+rel,...(PHf(w.r)?{"image":SITE+'img/p/'+PHf(w.r)[0]}:{})}})]);
   }
