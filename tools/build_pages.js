@@ -40,13 +40,21 @@ async function loadData(){
   await p.goto('file://'+path.join(ROOT,'index.html'));await p.waitForTimeout(500);
   const d=await p.evaluate(()=>{const g=n=>{try{return eval(n)}catch(e){return null}};
     const gl=[...document.querySelectorAll('#az dt')].map(dt=>{const dd=dt.nextElementSibling;return [dt.textContent.trim(),dd&&dd.tagName=='DD'?dd.textContent.trim():'']});
-    return {E:g('E')||{},R:g('R'),G:g('G'),G0:g('G0').map(x=>x[0]),GD:g('GD'),K:g('K'),SUB:g('SUB'),CI:g('CI'),AP:g('AP'),PH:g('PH'),WL:g('WL'),DP:g('DP'),PC:g('PC'),
+    return {LL:g('LL')||{},E:g('E')||{},R:g('R'),G:g('G'),G0:g('G0').map(x=>x[0]),GD:g('GD'),K:g('K'),SUB:g('SUB'),CI:g('CI'),AP:g('AP'),PH:g('PH'),WL:g('WL'),DP:g('DP'),PC:g('PC'),
       SPR:g('SPR'),SPB:g('SPB'),SPD:g('SPD')||{},SPH:g('SPH')||{},SPC:g('SPC'),CK:g('CK')||[],ST:g('ST'),CG:g('CG')||[],NL:(window.MONEY||{}).newsletter||{},AS:(window.MONEY||{}).adsense||'',CF:(window.MONEY||{}).contactForm||'',GW:(typeof wsGrapeBlock=='function'?Object.fromEntries(G.map(x=>[x[0],wsGrapeBlock(x)])):{}),gl}});
   await b.close();return d}
 
-let NL={},ASID='',CF='',HUB={};
+let NL={},ASID='',CF='',HUB={},LLX={};
+// Structured data (SEO d, 29 Nov 2026): every Article/Recipe gets publisher, image (falls back to the page's og:image) and
+// dateModified from tools/page-dates.json (the sitemap's real last-change date); region Places get geo coordinates.
+let PDATES={};try{PDATES=JSON.parse(fs.readFileSync(path.join(ROOT,'tools/page-dates.json'),'utf8'))}catch(e){}
+const PUB={"@type":"Organization","name":"The Wine Reference","url":"https://thewinereference.co.uk/","logo":{"@type":"ImageObject","url":"https://thewinereference.co.uk/assets/icon-192.png","width":192,"height":192}};
 // Extra sections written by the daily tasks to make short pages fuller: "xs":[[heading, paragraph], ...] on WL, DP and CK items.
-const XS=o=>o&&Array.isArray(o.xs)?o.xs.filter(a=>Array.isArray(a)&&a[0]&&a[1]).map(a=>`<h2>${esc(a[0])}</h2><p>${esc(a[1])}</p>`).join('\n'):'';
+// SEO a (29 Nov 2026): the paragraphs get the same automatic links as stories (grapes, regions, glossary terms;
+// first mention of each, at most LINKX.max per page) once linkStory exists. self = href of the page itself, never linked.
+const LINKX={fn:null};
+const XS=(o,up,self)=>{if(!(o&&Array.isArray(o.xs)))return '';const xs=o.xs.filter(a=>Array.isArray(a)&&a[0]&&a[1]);if(!xs.length)return '';
+  const ps=LINKX.fn&&up?LINKX.fn(xs.map(a=>a[1]),up,self):xs.map(a=>esc(a[1]));return xs.map((a,i)=>`<h2>${esc(a[0])}</h2><p>${ps[i]}</p>`).join('\n')};
 // AdSense / quality (28 Nov 2026): item pages with under 250 words of their own text are kept out of Google
 // (noindex, still linked and visible) until the daily tasks make them longer. Hubs are always indexed.
 const THIN_DIRS=/^(wine-library|food-pairing|grapes|regions|cocktails|spirits|glossary)\/[^/]+\/$/;
@@ -57,6 +65,8 @@ function page({rel,title,desc,keywords,h1,crumbs,body,img,imgAlt,jsonld}){
   const og=img?SITE+img:SITE+'img/og-wine-reference-douro-vineyards.jpg';
   const bc={"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Wine Reference","item":SITE}].concat(crumbs.map((c,i)=>({"@type":"ListItem","position":i+2,"name":c[0],"item":SITE+c[1]})))};
   const il=HUB[rel]?(()=>{const seen=new Set(),it=[];const re=new RegExp('href="(?:\\.\\./)?('+rel.replace(/[-/]/g,m=>'\\'+m)+'[^"/#]+/)"','g');let m;while((m=re.exec(body))&&it.length<50){if(!seen.has(m[1])){seen.add(m[1]);it.push({"@type":"ListItem","position":it.length+1,"url":SITE+m[1]})}}return it.length?{"@type":"ItemList","name":h1,"numberOfItems":it.length,"itemListElement":it}:null})():null;
+  if(jsonld&&/^(Article|Recipe)$/.test(jsonld['@type'])){jsonld={...jsonld};if(!jsonld.image)jsonld.image=og;if(jsonld['@type']=='Article'&&!jsonld.publisher)jsonld.publisher=PUB;const dm=PDATES[rel]&&PDATES[rel][1];if(dm&&!jsonld.dateModified)jsonld.dateModified=dm;}
+  if(jsonld&&jsonld['@type']=='Place'){const nm=String(jsonld.name||'').replace(/ wine region$/,'');const ll=LLX[nm];if(ll&&!jsonld.geo){jsonld={...jsonld,geo:{"@type":"GeoCoordinates","latitude":ll[0],"longitude":ll[1]}}}if(!jsonld.image)jsonld={...jsonld,image:og};}
   const ld={"@context":"https://schema.org","@graph":[bc].concat(jsonld?[jsonld]:[]).concat(il?[il]:[])};
   return `<!DOCTYPE html>
 <html lang="en-GB">
@@ -117,7 +127,7 @@ ${/class="clip"/.test(body)?`<script>(function(){var vs=document.querySelectorAl
 function write(rel,html){const f=path.join(ROOT,rel,'index.html');fs.mkdirSync(path.dirname(f),{recursive:true});fs.writeFileSync(f,html)}
 
 (async()=>{
-  const D=await loadData();NL=D.NL||{};ASID=D.AS||"";CF=D.CF||"";
+  const D=await loadData();LLX=D.LL||{};NL=D.NL||{};ASID=D.AS||"";CF=D.CF||"";
   for(const o of OUT)fs.rmSync(path.join(ROOT,o),{recursive:true,force:true});
   const {R,G,GD,K,SUB,CI,AP,PH,WL,DP,SPR,SPB,ST}=D;const GW=D.GW||{};HUB=require('./hub_intros.js')({G:G.length,R:R.length,C:new Set(R.map(r=>r[1])).size,WL:WL.length,DP:(DP||[]).length,CK:(D.CK||[]).length,SPB:(SPB||[]).length});
   // the app gives each bottle SVG a random id suffix; make it stable so unchanged grape pages stay byte-identical (real sitemap dates)
@@ -132,7 +142,7 @@ function write(rel,html){const f=path.join(ROOT,rel,'index.html');fs.mkdirSync(p
   const WSL=new Map();{const used=new Set();for(const w of WL){let s=slug(w.p+' '+w.w)||'wine',k=s,i=2;while(used.has(k))k=s+'-'+(i++);used.add(k);WSL.set(w,k)}}
   const wlink=(w,up)=>`<a href="${up}wine-library/${WSL.get(w)}/">${esc(w.p)} ${esc(w.w)}</a>`;
   const wineList=(ws,up)=>`<div class="grid">${ws.map(w=>`<div class="card"><div class="meta">${esc(w.s)} · ${esc(w.c)}${w.src=='oxo'?' · <span class="ds">Diego\'s Selection</span>':''}</div><h3>${wlink(w,up)}</h3><p class="muted">${rlink(w.r,up)}${w.a&&w.a!=w.r?' · '+esc(w.a):''} · ${w.g.map(x=>glink(x,up)).join(', ')}</p><p>${esc(w.n)}</p>${w.f?`<p><b>Food:</b> ${esc(w.f)}</p>`:''}</div>`).join('')}</div>`;
-  const photo=(n,up,cls)=>{const p=PHf(n);return p?`<img class="hero${cls?' '+cls:''}" src="${up}img/p/${esc(p[0])}" alt="${esc(p[3]||n)}" width="600" height="400"><p class="credit">Photo: <a href="https://unsplash.com/@${esc(p[2])}?utm_source=wine_reference&amp;utm_medium=referral" target="_blank" rel="noopener noreferrer">${esc(p[1])}</a> on Unsplash</p>`:''};
+  const photo=(n,up,cls)=>{const p=PHf(n);return p?`<img class="hero${cls?' '+cls:''}" src="${up}img/p/${esc(p[0])}" alt="${esc(p[3]||n)}" width="600" height="400" fetchpriority="high" decoding="async"><p class="credit">Photo: <a href="https://unsplash.com/@${esc(p[2])}?utm_source=wine_reference&amp;utm_medium=referral" target="_blank" rel="noopener noreferrer">${esc(p[1])}</a> on Unsplash</p>`:''};
   const pages=[];
   // ---------- ABOUT and CONTACT (static copies for readers, search engines and AdSense reviewers) ----------
   {const src=fs.readFileSync(path.join(ROOT,'index.html'),'utf8');const i=src.indexOf('<section id="about"'),j=src.indexOf('</section>',i);
@@ -196,7 +206,7 @@ fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/
     const look=m=>{for(const k of [m,m.replace(/s$/i,''),m.replace(/es$/i,'')]){const c=(T.get(k.toLowerCase())||[]).filter(x=>!x.cs||x.term==k).sort((a,b)=>a.p-b.p);if(c.length)return c[0]}return null};
     return {re,look}})();
   // linkStory(paragraphs, up) -> {html:[...], related:[{kind,name,href}]}
-  const linkStory=(paras,up)=>{const found=[],seen=new Set(),rel=[],relSeen=new Set();
+  const linkStory=(paras,up,self)=>{const found=[],seen=new Set(self?[self]:[]),rel=[],relSeen=new Set();
     paras.forEach((p,i)=>{for(const m of String(p).matchAll(AUTO.re)){const c=AUTO.look(m[0]);if(!c)continue;
       if((c.kind=='g'||c.kind=='r'||c.kind=='a')&&!relSeen.has(c.href)){relSeen.add(c.href);rel.push(c)}
       if(seen.has(c.href))continue;seen.add(c.href);found.push({i,at:m.index,len:m[0].length,c})}});
@@ -205,6 +215,7 @@ fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/
       for(const f of ms){out+=esc(p.slice(pos,f.at))+`<a href="${up}${f.c.href}"${f.c.kind=='t'?' class="gl"':''}>${esc(p.substr(f.at,f.len))}</a>`;pos=f.at+f.len}
       return out+esc(p.slice(pos))});
     return {html,related:rel}};
+  LINKX.fn=(paras,up,self)=>linkStory(paras,up,self).html;
   const dishesFor=names=>{const set=new Set(names);return (DP||[]).filter(x=>(x.g||[]).some(y=>set.has(gfind(y))))};
   const DSL=new Map();{const used=new Set();for(const x of (DP||[])){let b=slug(x.d)||'dish',k=b,i=2;while(used.has(k))k=b+'-'+(i++);used.add(k);DSL.set(x,k)}}
   const dishList=(xs,up)=>`<ul class="list">${xs.map(x=>`<li><a href="${up}food-pairing/${DSL.get(x)}/"><b>${esc(x.d)}</b></a>${x.n?`: ${esc(x.n)}`:''}</li>`).join('')}</ul>`;
@@ -260,12 +271,13 @@ ${types.map(t=>`<h2>${esc(t)} ${t=='Red'||t=='White'?'grapes':'styles'} (${by(t)
     const title=TT(`${n} Wine Region${nc===n?'':', '+c}: Grapes, Producers & Wines`,`${n} Wine Region${nc===n?'':', '+c}: Grapes & Producers`,`${n} Wine Region: Grapes, Producers & Wines`,`${nc}: Wine Region Guide`,`${n} Wine Region Guide`,`${n} Wine Region`,n);
     const grl=String(gr||'').split(',').map(x=>x.trim()).filter(Boolean);
     const desc=DS(`${nc}: ${String(ds).replace(/\.$/,'')}`,grl.length?[`Key grapes: ${grl.join(', ')}`,`Key grapes: ${grl.slice(0,3).join(', ')}`,`Key grape: ${grl[0]}`]:'',prod.length?[`Top producers include ${prod.slice(0,3).join(', ')}`,`Producers include ${prod[0]}`]:'',['A sommelier\'s guide to the region','Wines to try']);
+    const EDL=Ed[n]?linkStory([0,1,2].map(i=>Ed[n][i]||''),up,rel).html:[];
     const body=`${photo(n,up)}<p class="meta">${esc(c)} · ${esc(cont)}</p><p class="lead">${esc(ds)}.</p>
 ${CI&&CI[c]?`<p class="muted">${esc(CI[c])}</p>`:''}
 <div class="facts"><div><b>Country</b>${esc(c)}</div><div><b>Key grapes</b>${gr.split(',').map(x=>glink(x,up)).join(', ')}</div>${sub.length?`<div><b>Subregions</b>${esc(sub.join(', '))}</div>`:''}</div>
-${Ed[n]&&Ed[n][0]?`<h2>Climate and soil</h2><p>${esc(Ed[n][0])}</p>`:''}
-${Ed[n]&&Ed[n][1]?`<h2>Key areas and appellations</h2><p>${esc(Ed[n][1])}</p>`:''}
-${Ed[n]&&Ed[n][2]?`<h2>Good to know</h2><p>${esc(Ed[n][2])}</p>`:''}
+${Ed[n]&&Ed[n][0]?`<h2>Climate and soil</h2><p>${EDL[0]}</p>`:''}
+${Ed[n]&&Ed[n][1]?`<h2>Key areas and appellations</h2><p>${EDL[1]}</p>`:''}
+${Ed[n]&&Ed[n][2]?`<h2>Good to know</h2><p>${EDL[2]}</p>`:''}
 ${(()=>{const gs=uniq(gr.split(',').map(x=>gfind(x)).filter(Boolean));return gs.length?`<h2>The grapes of ${esc(n)}</h2><ul class="list">${gs.map(x=>grapeLine(x,up)).join('')}</ul>`:''})()}
 ${prod.length?`<h2>Notable producers in ${esc(n)}</h2><ul class="list">${prod.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>`:''}
 ${ap.length?`<h2>Official appellations</h2><div class="tbl"><table><tr><th>Appellation</th><th>Status</th><th>Style</th><th>Grapes</th></tr>${ap.map(a=>`<tr><td><b>${esc(a.n)}</b>${a.y?` <span class="muted">(${esc(a.y)})</span>`:''}${a.d?`<br><span class="muted" style="font-size:14px">${esc(a.d)}</span>`:''}</td><td>${esc(a.t)}</td><td>${esc(a.s)}</td><td>${(a.g||[]).map(x=>glink(x,up)).join(', ')}</td></tr>`).join('')}</table></div>`:''}
@@ -295,7 +307,7 @@ ${conts.map(ct=>`<h2>${esc(ct)}</h2>${uniq(R.filter(r=>r[2]==ct).map(r=>r[1])).m
     const title=TT(`${lab}: How It's Made, Taste & Bottles`,`${lab}: How It's Made & Bottles`,`${lab}: Guide & Bottles to Try`,`${lab} Guide`,`${x.n}: ${S1}`,lab);
     const desc=DS(`${x.c==x.n?x.n:`${x.n} (${x.c})`} and its ${x.s}`,...splitS(x.d),['How it is made, how it tastes and the bottles to try','Bottles to try']);
     const ph=SPH[x.n],dd=SPD[x.n]||{};
-    const body=`${ph?`<img class="hero" src="${up}img/p/${esc(ph[0])}" alt="${esc(ph[3]||x.n)}" width="600" height="400"><p class="credit">Photo: <a href="https://unsplash.com/@${esc(ph[2])}?utm_source=wine_reference&amp;utm_medium=referral" target="_blank" rel="noopener noreferrer">${esc(ph[1])}</a> on Unsplash</p>`:''}<p class="meta">${esc(x.t)} · ${esc(x.c)}</p><p class="lead">${esc(x.d)}</p>
+    const body=`${ph?`<img class="hero" src="${up}img/p/${esc(ph[0])}" alt="${esc(ph[3]||x.n)}" width="600" height="400" fetchpriority="high" decoding="async"><p class="credit">Photo: <a href="https://unsplash.com/@${esc(ph[2])}?utm_source=wine_reference&amp;utm_medium=referral" target="_blank" rel="noopener noreferrer">${esc(ph[1])}</a> on Unsplash</p>`:''}<p class="meta">${esc(x.t)} · ${esc(x.c)}</p><p class="lead">${esc(x.d)}</p>
 <div class="facts"><div><b>Spirit</b>${esc(x.s)}</div><div><b>Made from</b>${esc(x.k)}</div><div><b>Taste</b>${esc(x.tl)}</div><div><b>How to drink</b>${esc(x.dr)}</div></div>
 <h2>How it's made</h2><p>${esc(x.m)}</p>${dd.pr?`<p>${esc(dd.pr)}</p>`:''}
 ${[['History',dd.h],['Ageing and label terms',dd.ag],['Styles',dd.sy],['Rules and protected names',dd.ru],['How to serve and classic cocktails',dd.cx],['With food',dd.fx],['Good to know',dd.x]].filter(r=>r[1]).map(r=>`<h2>${r[0]}</h2><p>${esc(r[1])}</p>`).join('\n')}
@@ -350,7 +362,7 @@ ${c.r&&SN[c.r]?`<p>Learn about the spirit: <a href="${up}spirits/${slug(c.r)}/">
 ${same.length?`<h2>More ${esc(c.t.toLowerCase())} cocktails</h2><div class="chips">${same.map(y=>`<a class="chip" href="${up}cocktails/${slug(y.n)}/">${esc(y.n)}</a>`).join('')}</div>`:''}
 <p class="muted" style="font-size:14px">Measures in millilitres; sugar syrup means equal parts sugar and water. Please drink responsibly.</p>
 <p><a class="btn" href="${up}cocktails/">All cocktails</a></p>`;
-    body+=XS(c);
+    body+=XS(c,up,rel);
     pages.push([rel,page({rel,title,desc,keywords:kw,h1:`${c.n}`,crumbs:[['Cocktails','cocktails/'],[c.n,rel]],body,
       jsonld:{"@type":"Recipe","name":c.n,"description":c.d,"recipeCategory":"Cocktail","keywords":kw.join(', '),"recipeIngredient":c.i,"recipeInstructions":[{"@type":"HowToStep","text":c.st}],"recipeYield":"1 drink","author":{"@type":"Person","name":"Diego Muntoni"},"mainEntityOfPage":SITE+rel}})]);
    }
@@ -368,7 +380,7 @@ ${cats.map(t=>`<h2>${esc(t)}</h2><div class="grid">${CK.filter(c=>c.t==t).map(c=
     const kw=uniq([...x.t.split(/[:,–-]/).map(y=>y.trim()).filter(y=>y.length>3).slice(0,3),x.c+' of wine','wine story','wine history']);
     const lk=linkStory([x.s,...(x.b||[])],up);
     const relG=lk.related.filter(c=>c.kind=='g').slice(0,8),relR=lk.related.filter(c=>c.kind!='g').slice(0,8);
-    const body=`<p class="meta">${esc(x.c)} · ${esc(x.d)}</p>${img?`<img class="hero wide" src="${up}${esc(img)}" alt="${esc(x.img[3]||x.t)}" width="1200" height="675"><p class="credit">Photo: <a href="https://unsplash.com/@${esc(x.img[2])}?utm_source=wine_reference&amp;utm_medium=referral" target="_blank" rel="noopener noreferrer">${esc(x.img[1])}</a> on Unsplash</p>`:''}
+    const body=`<p class="meta">${esc(x.c)} · ${esc(x.d)}</p>${img?`<img class="hero wide" src="${up}${esc(img)}" alt="${esc(x.img[3]||x.t)}" width="1200" height="675" fetchpriority="high" decoding="async"><p class="credit">Photo: <a href="https://unsplash.com/@${esc(x.img[2])}?utm_source=wine_reference&amp;utm_medium=referral" target="_blank" rel="noopener noreferrer">${esc(x.img[1])}</a> on Unsplash</p>`:''}
 <p class="lead">${lk.html[0]}</p>${lk.html.slice(1).map(p=>`<p>${p}</p>`).join('\n')}
 ${relG.length||relR.length?`<h2>Related grapes and regions</h2>${relG.length?`<p class="muted">Grapes</p><div class="chips">${relG.map(c=>`<a class="chip" href="${up}${c.href}">${esc(c.name)}</a>`).join('')}</div>`:''}${relR.length?`<p class="muted">Regions</p><div class="chips">${relR.map(c=>`<a class="chip" href="${up}${c.href}">${esc(c.name)}</a>`).join('')}</div>`:''}`:''}
 ${x.r&&x.r.length?`<h2>Sources</h2><ul class="list">${x.r.map(r=>`<li><a href="${esc(r[1])}" target="_blank" rel="noopener">${esc(r[0])}</a></li>`).join('')}</ul>`:''}
@@ -406,7 +418,7 @@ ${(()=>{const g0=gfind((w.g||[])[0]||'');if(!g0)return '';const o=WL.filter(x=>x
 <h2>Where to buy</h2><div class="chips"><a class="chip" href="https://www.wine-searcher.com/find/${slug(nm).replace(/-/g,'+')}/1/uk" target="_blank" rel="noopener">Compare UK prices (Wine-Searcher)</a><a class="chip" href="https://www.google.com/search?tbm=shop&q=${q}" target="_blank" rel="noopener">Google Shopping</a><a class="chip" href="https://www.vivino.com/search/wines?q=${q}" target="_blank" rel="noopener">Vivino</a></div>
 ${more.length?`<h2>More wines from ${esc(w.r)}</h2>${wineList(more,up)}`:''}
 <p><a class="btn" href="${up}#library/w/${q}">Open in the interactive Wine Library</a></p>`;
-    body+=XS(w);
+    body+=XS(w,up,rel);
     pages.push([rel,page({rel,title,desc,keywords:uniq([nm,`${w.p} wine`,`${w.w}`,`${w.r} wine`,`${w.g[0]} wine`,`${w.c} wine`,'wine recommendation']),h1:nm,crumbs:[['Wine Library','wine-library/'],[nm,rel]],body,img:PHf(w.r)?'img/p/'+PHf(w.r)[0]:null,
       jsonld:{"@type":"Article","headline":nm,"description":desc,"author":{"@type":"Person","name":"Diego Muntoni","jobTitle":"Head of Bars and Beverage"},"about":{"@type":"Thing","name":nm,"description":`${w.s} wine by ${w.p}, ${w.r}, ${w.c}`},"mainEntityOfPage":SITE+rel,"url":SITE+rel,...(PHf(w.r)?{"image":SITE+'img/p/'+PHf(w.r)[0]}:{})}})]);
   }
@@ -431,7 +443,7 @@ ${x.r?`<h2>Recipe</h2><p><a href="${esc(x.r[1])}" target="_blank" rel="noopener"
 ${lib.length?`<h2>More wines from The Wine Library that suit it</h2>${wineList(lib,up)}`:''}
 ${sameCat.length?`<h2>More ${esc(x.c.toLowerCase())} pairings</h2><div class="chips">${sameCat.map(y=>`<a class="chip" href="${up}food-pairing/${DSL.get(y)}/">${esc(y.d)}</a>`).join('')}</div>`:''}
 <p><a class="btn" href="${up}#pairing">Use the interactive food and wine matcher</a></p>`;
-    body+=XS(x);
+    body+=XS(x,up,rel);
     pages.push([rel,page({rel,title,desc,keywords:kw,h1:`What wine goes with ${x.d.toLowerCase()}?`,crumbs:[['Food pairing','food-pairing/'],[x.d,rel]],body,
       jsonld:{"@type":"Article","headline":`What wine goes with ${x.d}?`,"description":desc,"author":{"@type":"Person","name":"Diego Muntoni","jobTitle":"Head of Bars and Beverage"},"about":{"@type":"Thing","name":x.d},"mainEntityOfPage":SITE+rel}})]);
   }
