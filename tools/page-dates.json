@@ -1,6 +1,6 @@
 {
 "about/": [
-"b39a00f89d519615",
+"e8385aeeb30ea2d6",
 "2026-11-29"
 ],
 "careers/": [
@@ -652,7 +652,7 @@
 "2026-11-29"
 ],
 "food-pairing/cotechino-with-lentils/": [
-"2de3d5f7792249ef",
+"f4bc2a0283079077",
 "2026-11-29"
 ],
 "food-pairing/courgette-fritters/": [
@@ -1540,7 +1540,7 @@
 "2026-11-29"
 ],
 "grapes/chardonnay/": [
-"7485dcf06f26637b",
+"093f65246352ac73",
 "2026-11-29"
 ],
 "grapes/chasselas/": [
@@ -1596,7 +1596,7 @@
 "2026-11-29"
 ],
 "grapes/encruzado/": [
-"8b9b09d41c1a37c3",
+"762751c953650a3a",
 "2026-11-29"
 ],
 "grapes/english-sparkling-wine/": [
@@ -1920,7 +1920,7 @@
 "2026-11-29"
 ],
 "grapes/palomino/": [
-"557d8b4a7652760d",
+"239e3a2bacc62669",
 "2026-11-29"
 ],
 "grapes/parellada/": [
@@ -2124,7 +2124,7 @@
 "2026-11-29"
 ],
 "grapes/silvaner/": [
-"fe918d0dc78f5bef",
+"b786271dad72062a",
 "2026-11-29"
 ],
 "grapes/sparkling-shiraz/": [
@@ -2500,7 +2500,7 @@
 "2026-11-29"
 ],
 "regions/corsica/": [
-"432262eb7fec85a3",
+"4ec28f2737ecfc79",
 "2026-11-29"
 ],
 "regions/costers-del-segre/": [
@@ -2512,7 +2512,7 @@
 "2026-11-29"
 ],
 "regions/dao/": [
-"662b75d71fb70a9a",
+"95f75591dc333110",
 "2026-11-29"
 ],
 "regions/devon/": [
@@ -2560,7 +2560,7 @@
 "2026-11-29"
 ],
 "regions/franken/": [
-"0bb3e4e0ce5f5d4d",
+"7c2ec2979fd88990",
 "2026-11-29"
 ],
 "regions/franschhoek/": [
@@ -2616,7 +2616,7 @@
 "2026-11-29"
 ],
 "regions/jerez-xeres-sherry/": [
-"fbead2e332dd3ef1",
+"2d3801fcd80243ed",
 "2026-11-29"
 ],
 "regions/jumilla/": [
@@ -2812,7 +2812,7 @@
 "2026-11-29"
 ],
 "regions/napa-valley/": [
-"d9b9fa5a9c243d5e",
+"841e57e3b53da966",
 "2026-11-29"
 ],
 "regions/navarra/": [
@@ -3408,7 +3408,7 @@
 "2026-11-29"
 ],
 "wine-library/": [
-"685cf372997db480",
+"c86bd1ebefb56c9e",
 "2026-11-29"
 ],
 "wine-library/a-a-badenhorst-kalmoesfontein-white/": [
@@ -3523,12 +3523,16 @@
 "9069015b9e92d736",
 "2026-11-29"
 ],
+"wine-library/antoine-marie-arena-carco/": [
+"1ca7a4efaabfcfd5",
+"2026-11-29"
+],
 "wine-library/antonella-corda-vermentino-di-sardegna/": [
 "5196d51a4eee446b",
 "2026-11-29"
 ],
 "wine-library/argiolas-turriga/": [
-"6dd250d2b0cdf89e",
+"2a7e7a0845d4c0e6",
 "2026-11-29"
 ],
 "wine-library/arianna-occhipinti-sp68-rosso/": [
@@ -3760,15 +3764,15 @@
 "2026-11-29"
 ],
 "wine-library/bodegas-hidalgo-alameda-cream/": [
-"f191f78cae456e15",
+"ff1b0a1c947cf1bb",
 "2026-11-29"
 ],
 "wine-library/bodegas-hidalgo-la-gitana-manzanilla/": [
-"b915836c1d340601",
+"0916adbc1288bc17",
 "2026-11-29"
 ],
 "wine-library/bodegas-hidalgo-triana-pedro-ximenez/": [
-"bcfacbf51c09b3cd",
+"3590aec8a34693ea",
 "2026-11-29"
 ],
 "wine-library/bodegas-insulares-tenerife-vina-norte-tinto/": [
@@ -4480,7 +4484,7 @@
 "2026-11-29"
 ],
 "wine-library/de-stefani-ds-refosco/": [
-"4d169f417d02b614",
+"68729fe83400bb86",
 "2026-11-29"
 ],
 "wine-library/de-stefani-ds-rose/": [
@@ -4512,15 +4516,15 @@
 "2026-11-29"
 ],
 "wine-library/de-stefani-kreda-riserva-single-vineyard/": [
-"77ac6554e7427972",
+"8962bca552a32770",
 "2026-11-29"
 ],
 "wine-library/de-stefani-malanotte-single-vineyard/": [
-"0e87443c7895392c",
+"16e4f583b498a623",
 "2026-11-29"
 ],
 "wine-library/de-stefani-manzoni-bianco-6-0-13/": [
-"59c673c74f92d8b0",
+"1ad525ea99a04e1f",
 "2026-11-29"
 ],
 "wine-library/de-stefani-naturalmente-orange/": [
@@ -4560,7 +4564,7 @@
 "2026-11-29"
 ],
 "wine-library/de-stefani-raboso-piave/": [
-"bf75f341a83d0d1d",
+"a22477c1aff2ed05",
 "2026-11-29"
 ],
 "wine-library/de-stefani-redentore-888-millesimato/": [
@@ -4604,7 +4608,7 @@
 "2026-11-29"
 ],
 "wine-library/de-stefani-redentore-refosco/": [
-"e76d35d08cd144fe",
+"686174d18c172a4e",
 "2026-11-29"
 ],
 "wine-library/de-stefani-redentore-sauvignon/": [
@@ -4696,7 +4700,7 @@
 "2026-11-29"
 ],
 "wine-library/delgado-zuleta-la-goya-manzanilla/": [
-"7de0171b34d0fde9",
+"6e8e347413357be6",
 "2026-11-29"
 ],
 "wine-library/denbies-wine-estate-greenfields-cuvee/": [
@@ -4948,7 +4952,7 @@
 "2026-11-29"
 ],
 "wine-library/domaine-skouras-saint-george-aghiorghitiko/": [
-"3a47a3b4b52e972c",
+"f230bfc8371fdee4",
 "2026-11-29"
 ],
 "wine-library/domaine-tempier-bandol-rose/": [
@@ -5200,7 +5204,7 @@
 "2026-11-29"
 ],
 "wine-library/g-d-vajra-dolcetto-dalba/": [
-"500466f63b8392ad",
+"a00af5a0e84d9c4e",
 "2026-11-29"
 ],
 "wine-library/gaia-wines-agiorgitiko-by-gaia/": [
@@ -5336,7 +5340,7 @@
 "2026-11-29"
 ],
 "wine-library/henriques-and-henriques-15-year-old-verdelho-madeira/": [
-"2b256d486c98f7f7",
+"d509aca74c0dde8e",
 "2026-11-29"
 ],
 "wine-library/henschke-julius-eden-valley-riesling/": [
@@ -5432,7 +5436,7 @@
 "2026-11-29"
 ],
 "wine-library/jose-l-ferrer-crianza/": [
-"524610b4c7e70a45",
+"7e05620638205b0d",
 "2026-11-29"
 ],
 "wine-library/jules-taylor-gruner-veltliner/": [
@@ -5500,7 +5504,7 @@
 "2026-11-29"
 ],
 "wine-library/la-scolca-gavi-dei-gavi-etichetta-nera/": [
-"a0b94b440479d8e8",
+"054d091c32cc7633",
 "2026-11-29"
 ],
 "wine-library/lake-breeze-bernoota-shiraz-cabernet/": [
@@ -5624,11 +5628,11 @@
 "2026-11-29"
 ],
 "wine-library/lustau-125-aniversario-manzanilla-pasada-papirusa/": [
-"857a0faca7ea52ac",
+"ea2a3c0781ebea45",
 "2026-11-29"
 ],
 "wine-library/lustau-puerto-fino/": [
-"75103a3e4adbab3a",
+"778e6882f94bf6fa",
 "2026-11-29"
 ],
 "wine-library/lyme-bay-winery-classic-cuvee/": [
@@ -5864,7 +5868,7 @@
 "2026-11-29"
 ],
 "wine-library/paternoster-don-anselmo-aglianico-del-vulture/": [
-"3ec026aacc757890",
+"fcde294684eef9cd",
 "2026-11-29"
 ],
 "wine-library/paul-cluver-estate-chardonnay/": [
@@ -6059,6 +6063,10 @@
 "13a4cc6bade3d2e7",
 "2026-11-29"
 ],
+"wine-library/quinta-dos-roques-encruzado/": [
+"2d8a318ea8936d97",
+"2026-11-29"
+],
 "wine-library/raats-original-chenin-blanc/": [
 "af423fd614552a14",
 "2026-11-29"
@@ -6104,7 +6112,7 @@
 "2026-11-29"
 ],
 "wine-library/recaredo-terrers-brut-nature/": [
-"eaf6ab8a28470bc9",
+"5e20454ae2ae045b",
 "2026-11-29"
 ],
 "wine-library/renegade-urban-winery-calvin-white-pinot-noir/": [
@@ -6217,6 +6225,10 @@
 ],
 "wine-library/schloss-gobelsburg-gruner-veltliner-ried-renner/": [
 "ca9f054e5f3d8a50",
+"2026-11-29"
+],
+"wine-library/schramsberg-vineyards-blanc-de-blancs-brut/": [
+"f2596f21637a6d0a",
 "2026-11-29"
 ],
 "wine-library/schuchmann-wines-vinoterra-kisi/": [
@@ -6447,6 +6459,10 @@
 "6fd499c1f7c87ae3",
 "2026-11-29"
 ],
+"wine-library/valdespino-fino-inocente/": [
+"ac0093d7f8029a37",
+"2026-11-29"
+],
 "wine-library/vasse-felix-heytesbury-chardonnay/": [
 "0914c2e4da265693",
 "2026-11-29"
@@ -6543,6 +6559,10 @@
 "dced11df709c8c33",
 "2026-11-29"
 ],
+"wine-library/weingut-horst-sauer-escherndorf-lump-silvaner-trocken/": [
+"c036d216541c38d5",
+"2026-11-29"
+],
 "wine-library/weingut-keller-von-der-fels-riesling/": [
 "1623112d6b2f6481",
 "2026-11-29"
@@ -6564,7 +6584,7 @@
 "2026-11-29"
 ],
 "wine-library/weingut-moric-blaufrankisch/": [
-"c5d5ac0ed372789b",
+"3453e1565c1756c7",
 "2026-11-29"
 ],
 "wine-library/weingut-prager-riesling-smaragd-achleiten/": [

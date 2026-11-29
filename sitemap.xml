@@ -5959,6 +5959,12 @@
     <image:image><image:loc>https://thewinereference.co.uk/img/p/tuscany-chianti-vineyard-hillside-sunset-italy.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://thewinereference.co.uk/wine-library/antoine-marie-arena-carco/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://thewinereference.co.uk/wine-library/antonella-corda-vermentino-di-sardegna/</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
@@ -10330,6 +10336,12 @@
     <image:image><image:loc>https://thewinereference.co.uk/img/p/douro-valley-terraced-vineyards-pinhao-river-portugal.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://thewinereference.co.uk/wine-library/quinta-dos-roques-encruzado/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://thewinereference.co.uk/wine-library/raats-original-chenin-blanc/</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
@@ -10598,6 +10610,13 @@
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://thewinereference.co.uk/wine-library/schramsberg-vineyards-blanc-de-blancs-brut/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/napa-valley-vineyard-rows-cypress-trees-california.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/schuchmann-wines-vinoterra-kisi/</loc>
@@ -10995,6 +11014,13 @@
     <image:image><image:loc>https://thewinereference.co.uk/img/p/marche-rolling-hills-countryside-italy.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://thewinereference.co.uk/wine-library/valdespino-fino-inocente/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/jerez-sherry-white-grapes-on-vine-spain.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://thewinereference.co.uk/wine-library/vasse-felix-heytesbury-chardonnay/</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
@@ -11154,6 +11180,12 @@
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/wachau-vineyards-weissenkirchen-danube-austria.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://thewinereference.co.uk/wine-library/weingut-horst-sauer-escherndorf-lump-silvaner-trocken/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/weingut-keller-von-der-fels-riesling/</loc>
