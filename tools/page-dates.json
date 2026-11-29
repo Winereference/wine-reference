@@ -1,6 +1,6 @@
 {
 "about/": [
-"55cb5f5d4a3764d8",
+"b39a00f89d519615",
 "2026-11-29"
 ],
 "careers/": [
@@ -356,8 +356,8 @@
 "2026-11-23"
 ],
 "food-pairing/": [
-"df7e31b8492ffd31",
-"2026-11-28"
+"181df11e9436c615",
+"2026-11-29"
 ],
 "food-pairing/aligot/": [
 "3c55cae51ee02053",
@@ -640,7 +640,7 @@
 "2026-11-29"
 ],
 "food-pairing/christmas-pudding/": [
-"38a73e5a9cd8211e",
+"7f55053974205ce0",
 "2026-11-29"
 ],
 "food-pairing/coq-au-vin/": [
@@ -649,6 +649,10 @@
 ],
 "food-pairing/coronation-chicken/": [
 "04e4602f113d1aa5",
+"2026-11-29"
+],
+"food-pairing/cotechino-with-lentils/": [
+"2de3d5f7792249ef",
 "2026-11-29"
 ],
 "food-pairing/courgette-fritters/": [
@@ -888,7 +892,7 @@
 "2026-11-29"
 ],
 "food-pairing/mince-pies/": [
-"8c5d628bc2bd5b14",
+"d28f4ed765b33df6",
 "2026-11-29"
 ],
 "food-pairing/miso-baked-cod/": [
@@ -1140,7 +1144,7 @@
 "2026-11-29"
 ],
 "food-pairing/roast-turkey/": [
-"cb19957bf5bd98e9",
+"5af403235b9be2b4",
 "2026-11-29"
 ],
 "food-pairing/roasted-cauliflower-steaks/": [
@@ -1632,7 +1636,7 @@
 "2026-11-29"
 ],
 "grapes/franciacorta/": [
-"f55c8db01232414e",
+"b33d7fd3081c37ef",
 "2026-11-29"
 ],
 "grapes/frappato/": [
@@ -1760,7 +1764,7 @@
 "2026-11-29"
 ],
 "grapes/lambrusco/": [
-"07492f04f52323fa",
+"4e7c8ea4300dd4f2",
 "2026-11-29"
 ],
 "grapes/limnio/": [
@@ -3344,7 +3348,7 @@
 "2026-11-29"
 ],
 "stories/eggnog-history-sherry-madeira-and-the-word-nog/": [
-"b4194d24a85a59d2",
+"cd31e153e35d9add",
 "2026-11-29"
 ],
 "stories/feuerzangenbowle-germany-flaming-christmas-punch/": [
@@ -3904,7 +3908,7 @@
 "2026-11-29"
 ],
 "wine-library/ca-del-bosco-franciacorta-cuvee-prestige/": [
-"9d730cca8b8df368",
+"dcb062f05dbcc7fe",
 "2026-11-29"
 ],
 "wine-library/camel-valley-camel-valley-brut/": [
@@ -4304,7 +4308,7 @@
 "2026-11-29"
 ],
 "wine-library/cleto-chiarli-vecchia-modena-premium/": [
-"15078e395b3cdc34",
+"3fc57210e502a5d0",
 "2026-11-29"
 ],
 "wine-library/clos-cibonne-tibouren-tradition/": [
@@ -5840,7 +5844,7 @@
 "2026-11-29"
 ],
 "wine-library/paltrinieri-radice-lambrusco-di-sorbara/": [
-"2ccc9927f9872080",
+"934e9eb0e9a8edbd",
 "2026-11-29"
 ],
 "wine-library/paolo-saracco-moscato-dasti/": [
