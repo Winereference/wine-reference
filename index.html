@@ -202,6 +202,12 @@ section.lkd>*:not(h2):not(.gate){display:none!important}
 </style>
 <style>
 /* SUGGESTIONS PACK 2026-11-15 */
+/* Glossary term links (suggestion 2026-11-15-3) */
+.azcp{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;margin:0 0 0 4px;padding:0;border:0;border-radius:50%;background:none;color:var(--muted);cursor:pointer;vertical-align:-6px;opacity:.6;transition:opacity .15s,background .15s,color .15s}
+.azcp svg{width:15px;height:15px}.azcp:hover,.azcp:focus-visible{opacity:1;color:var(--accent);background:var(--chip)}
+@media(hover:hover){#az dt .azcp{opacity:0}#az dt:hover .azcp,#az dt .azcp:focus-visible{opacity:1}}
+#az dt{scroll-margin-top:90px}#az dt.hit,#az dt.hit+dd{background:color-mix(in srgb,var(--accent) 12%,transparent);margin-left:-10px;margin-right:-10px;padding-left:10px;padding-right:10px}#az dt.hit{border-radius:8px 8px 0 0;padding-top:6px;padding-bottom:0}#az dt.hit+dd{border-radius:0 0 8px 8px;margin-top:0;padding-top:2px;padding-bottom:8px}
+.azcpt{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:9998;background:var(--accent);color:var(--bg);font:500 14px Inter,system-ui,sans-serif;padding:9px 16px;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.25);pointer-events:none;max-width:calc(100% - 32px);text-align:center}
 /* Serving FAQ (suggestion 2026-11-15-2) */
 .sfaq{display:grid;gap:8px}.sfaq details{border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:0 16px}.sfaq summary{cursor:pointer;list-style:none;padding:13px 26px 13px 0;position:relative;font:500 15px Inter,system-ui,sans-serif;color:var(--text)}.sfaq summary::-webkit-details-marker{display:none}.sfaq summary::after{content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);font-size:20px;color:var(--accent);line-height:1}.sfaq details[open] summary::after{content:"−"}.sfaq details p{margin:0 0 14px;font-size:15px;line-height:1.6}
 .qzr .qzsh{display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap;margin-top:8px}.qzr .qzsh .shb{margin:0}
@@ -5780,6 +5786,20 @@ const hb=$("hinst"),hh=$("hinsth");if(hb){if(matchMedia("(display-mode: standalo
 
 /* ---------- Label guide: link glossary terms ---------- */
 document.querySelectorAll("[data-azt]").forEach(a=>{const x=AZM.get(a.dataset.azt.toLowerCase());if(x){a.href="#az/"+x.s}else{a.replaceWith(document.createTextNode(a.textContent))}});
+
+/* ---------- Glossary: copy a direct link to any term (suggestion 2026-11-15-3) ---------- */
+(function(){const az=document.getElementById("az");if(!az)return;let tt=null,tm=0;
+const SVG='<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/></svg>';
+function say(m){if(!tt){tt=document.createElement("div");tt.className="azcpt";tt.setAttribute("role","status");tt.setAttribute("aria-live","polite");document.body.appendChild(tt)}tt.textContent=m;tt.hidden=false;clearTimeout(tm);tm=setTimeout(()=>{tt.hidden=true},2200)}
+function copy(u){if(navigator.clipboard&&window.isSecureContext)return navigator.clipboard.writeText(u);return new Promise((ok,no)=>{const t=document.createElement("textarea");t.value=u;t.setAttribute("readonly","");t.style.cssText="position:fixed;opacity:0;top:0;left:0";document.body.appendChild(t);t.select();let r=false;try{r=document.execCommand("copy")}catch(e){}t.remove();r?ok():no()})}
+function add(){az.querySelectorAll("dt[data-s]").forEach(d=>{if(d.querySelector(".azcp"))return;const b=document.createElement("button");b.type="button";b.className="azcp";b.dataset.s=d.dataset.s;const t=d.textContent.trim();b.setAttribute("aria-label","Copy a link to "+t);b.title="Copy link";b.innerHTML=SVG;d.appendChild(b)})}
+add();
+az.addEventListener("click",e=>{const b=e.target.closest(".azcp");if(!b)return;e.preventDefault();const d=b.parentElement,t=d.textContent.trim(),u=(window.WRB||location.href.split("#")[0])+"#az/"+b.dataset.s;
+ try{history.replaceState(null,"","#az/"+b.dataset.s)}catch(x){}
+ d.classList.add("hit");setTimeout(()=>d.classList.remove("hit"),1500);
+ copy(u).then(()=>say("Link to \u2018"+t+"\u2019 copied")).catch(()=>{try{prompt("Copy this link:",u)}catch(x){}});
+ try{window.gtag&&gtag("event","glossary_link_copy",{term:t})}catch(x){}});
+})();
 })();
 </script>
 <script>
