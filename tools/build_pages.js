@@ -240,7 +240,7 @@ ${ws.length?`<h2>English and Welsh wines to try (${ws.length})</h2>${wineList(ws
 ${dp.length?`<h2>British food with English and Welsh wine</h2>${dishList(dp,up)}`:''}
 <h2>Good to know</h2>${P('Serve English sparkling wine well chilled, at 6–8°C, in a white wine glass rather than a narrow flute so the aromas can open. Its high acidity makes it a natural partner for fish and chips, smoked salmon, oysters and the Christmas table. Look out for English Wine Week in June and Welsh Wine Week, when many vineyards open their doors.')}`;
     pages.push([rel,page({rel,title:TT('English and Welsh Wine: Regions, Grapes & Wines to Try','English and Welsh Wine Guide','English Wine Guide'),
-      desc:'A guide to English and Welsh wine: sparkling wine from Sussex, Kent and Hampshire, still Bacchus and Pinot Noir, Welsh vineyards, the grapes, labels and wines to try.',
+      desc:'English and Welsh wine: sparkling wine from Sussex, Kent and Hampshire, still Bacchus and Pinot Noir, Welsh vineyards, grapes, labels and wines to try.',
       keywords:['English wine','Welsh wine','English sparkling wine','English wine regions','Bacchus','Sussex wine','Kent wine','Welsh vineyards','wine made in England'],
       h1:'Made in England and Wales',crumbs:[['English and Welsh wine',rel]],body,img:'img/p/'+(PHf('Sussex')||[''])[0],imgAlt:(PHf('Sussex')||[])[3],
       jsonld:{"@type":"Article","headline":"Made in England and Wales: a guide to English and Welsh wine","description":"English and Welsh wine regions, grapes, labels and wines to try.","author":{"@type":"Person","name":"Diego Muntoni","jobTitle":"Head of Bars and Beverage"},"mainEntityOfPage":SITE+rel}})]);}
