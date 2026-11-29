@@ -300,7 +300,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/about/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -354,7 +354,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2572,6 +2572,7 @@
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/bogazkere-diyarbakir-ancient-city-walls-turkey.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/cabernet-franc/</loc>
@@ -2805,6 +2806,7 @@
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/fernao-pires-tomar-pegoes-aqueduct-tejo-portugal.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/feteasca-alba/</loc>
@@ -2857,6 +2859,7 @@
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/friulano-rosazzo-villa-terraced-vineyards-friuli-italy.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/furmint/</loc>
@@ -2993,6 +2996,7 @@
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/jacquere-chateau-d-apremont-ruins-starry-night-savoie.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/juhfark/</loc>
@@ -3202,6 +3206,7 @@
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/mtsvane-sighnaghi-fountain-square-kakheti-georgia.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/muller-thurgau/</loc>
@@ -3461,6 +3466,7 @@
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/prieto-picudo-leon-old-town-hall-plaza-spain.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/primitivo/</loc>
@@ -3487,6 +3493,7 @@
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/refosco-abbazia-di-rosazzo-vineyards-aerial-friuli.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/ribolla-gialla/</loc>
@@ -3613,6 +3620,7 @@
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/schioppettino-rosazzo-hillside-vineyards-friuli-italy.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/sciaccarellu/</loc>
@@ -4078,6 +4086,7 @@
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/bullas-caravaca-de-la-cruz-hills-murcia-spain.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/burgenland/</loc>
@@ -4256,6 +4265,12 @@
     <image:image><image:loc>https://thewinereference.co.uk/img/p/cornwall-wheal-coates-engine-house-coast-england.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://thewinereference.co.uk/regions/corsica/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://thewinereference.co.uk/regions/costers-del-segre/</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
@@ -4267,6 +4282,12 @@
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/curico-andes-snow-peak-dusk-chile.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://thewinereference.co.uk/regions/dao/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/devon/</loc>
@@ -4343,6 +4364,12 @@
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/finger-lakes-vineyard-rows-lodi-new-york.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://thewinereference.co.uk/regions/franken/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/franschhoek/</loc>
@@ -4589,6 +4616,7 @@
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/macedonia-kastoria-lake-orestiada-mountains-greece.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/madeira/</loc>
@@ -4715,6 +4743,7 @@
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/montevideo-bay-city-skyline-from-cerro-uruguay.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/montilla-moriles/</loc>
@@ -4983,6 +5012,7 @@
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/savoie-lac-du-bourget-sunset-aix-les-bains-france.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/serra-catarinense/</loc>
@@ -5094,6 +5124,7 @@
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/tasmania-wineglass-bay-freycinet-coast-australia.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/terra-alta/</loc>
@@ -5831,6 +5862,7 @@
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/macedonia-kastoria-lake-orestiada-mountains-greece.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/altos-de-trevejos-mountain-wines-listan-blanco/</loc>
@@ -5884,6 +5916,7 @@
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/savoie-lac-du-bourget-sunset-aix-les-bains-france.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/anselmo-mendes-muros-antigos-alvarinho/</loc>
@@ -6116,6 +6149,7 @@
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/montevideo-bay-city-skyline-from-cerro-uruguay.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/bodega-chacra-barda-pinot-noir/</loc>
@@ -6275,6 +6309,7 @@
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/bullas-caravaca-de-la-cruz-hills-murcia-spain.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/bodegas-enrique-mendoza-moscatel-de-la-marina/</loc>
@@ -8147,6 +8182,7 @@
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/savoie-lac-du-bourget-sunset-aix-les-bains-france.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/domaine-des-baumard-coteaux-du-layon/</loc>
@@ -8188,6 +8224,7 @@
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/savoie-lac-du-bourget-sunset-aix-les-bains-france.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/domaine-felines-jourdan-picpoul-de-pinet/</loc>
@@ -9068,6 +9105,7 @@
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/tasmania-wineglass-bay-freycinet-coast-australia.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/howard-park-abercrombie-cabernet-sauvignon/</loc>
@@ -9137,6 +9175,7 @@
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/tasmania-wineglass-bay-freycinet-coast-australia.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/jean-luc-jamet-cotes-du-rhone-blanc/</loc>
@@ -9260,12 +9299,14 @@
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/macedonia-kastoria-lake-orestiada-mountains-greece.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/ktima-gerovassiliou-malagousia/</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/macedonia-kastoria-lake-orestiada-mountains-greece.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/l-fayolle-crozes-hermitage-sens/</loc>
@@ -10849,6 +10890,7 @@
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/tasmania-wineglass-bay-freycinet-coast-australia.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/tommasi-valpolicella-ripasso/</loc>
