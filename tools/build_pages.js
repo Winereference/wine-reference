@@ -342,7 +342,7 @@ ${CK.filter(c=>c.r==x.n).length?`<h2>Cocktails to make</h2><div class="chips">${
 ${x.wr&&RS[x.wr]?`<p>Also a wine region: <a href="${up}regions/${RS[x.wr]}/">${esc(x.wr)} wine guide</a>.</p>`:''}
 ${same.length?`<h2>More ${esc(x.t.toLowerCase())} regions</h2><div class="chips">${same.map(y=>`<a class="chip" href="${up}spirits/${slug(y.n)}/">${esc(y.n)}</a>`).join('')}</div>`:''}
 <p><a class="btn" href="${up}#spirits">Explore all spirits in the interactive guide</a></p>`;
-    pages.push([rel,page({rel,title,desc,keywords:kw,h1:`${x.n}: ${x.s}`,crumbs:[['Spirits','spirits/'],[x.n,rel]],body,jsonld:{"@type":"Article","headline":`${x.s} from ${x.n}`,"description":desc,"author":{"@type":"Person","name":"Diego Muntoni"},"mainEntityOfPage":SITE+rel}})]);
+    pages.push([rel,page({rel,title,desc,keywords:kw,h1:`${x.n}: ${x.s}`,crumbs:[['Spirits','spirits/'],[x.n,rel]],body,img:ph?'img/p/'+ph[0]:null,imgAlt:ph?(ph[3]||x.n):null,jsonld:{"@type":"Article","headline":`${x.s} from ${x.n}`,"description":desc,"author":{"@type":"Person","name":"Diego Muntoni"},"mainEntityOfPage":SITE+rel}})]);
   }
   {const rel='spirits/',up='../';const cats=uniq((SPR||[]).map(x=>x.t));
    const body=`<p class="lead">The great spirit regions of the world: ${(SPR||[]).length} places, what they make, how it's made and ${(SPB||[]).length} bottles to try.</p>
@@ -434,7 +434,7 @@ ${cs.map(c=>`<h2 id="${slug(c)}">${esc(c)}</h2>${wineList(WL.filter(w=>w.c==c),u
     const desc=DS([`${nm}: ${w.s.toLowerCase()} wine from ${wr}, made from ${w.g.join(', ')}`,`${nm}: ${w.s.toLowerCase()} wine from ${wr}`,`${nm}, ${w.r}`],...splitS(w.n),w.f?`Food match: ${w.f}`:'',['Tasting notes and food pairing','Tasting notes']);
     const WXS=Array.isArray(w.xs)?w.xs.filter(a=>Array.isArray(a)&&a[0]&&a[1]):[];
     const WLK=linkStory([w.n,...WXS.map(a=>a[1])],up,rel,{gmax:5}).html;
-    let body=`<p class="meta">${esc(w.s)} · ${esc(w.c)}${ds?` · <span class="ds"><img src="${up}assets/icon.svg" alt="" width="18" height="18" style="vertical-align:-4px;margin-right:4px">Diego's Selection</span>`:''}</p>
+    let body=`<p class="meta">${esc(w.s)} · ${esc(w.c)}${ds?` · <span class="ds"><img src="${up}assets/icon.svg" alt="" width="18" height="18" loading="lazy" decoding="async" style="vertical-align:-4px;margin-right:4px">Diego's Selection</span>`:''}</p>
 <p class="lead">${WLK[0]}</p>
 <div class="facts"><div><b>Producer</b>${esc(w.p)}</div><div><b>Region</b>${rlink(w.r,up)}</div>${w.a&&w.a!=w.r?`<div><b>Appellation</b>${esc(w.a)}</div>`:''}<div><b>Country</b>${esc(w.c)}</div><div><b>Style</b>${esc(w.s)}</div><div><b>Grapes</b>${gr}</div>${w.f?`<div><b>Food match</b>${esc(w.f)}</div>`:''}</div>
 ${ds?`<p class="muted">Diego's Selection: a wine Diego Muntoni pours as head of bars and beverage.</p>`:''}

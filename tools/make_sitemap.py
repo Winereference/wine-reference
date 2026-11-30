@@ -3,7 +3,7 @@ plus every generated page folder (grapes/, regions/, spirits/, stories/, wine-li
 that contains an index.html, with that page's main image.
 Run from the repo root after adding photos or rebuilding pages: python3 tools/make_sitemap.py
 (node tools/build_pages.js runs it automatically.)"""
-import re,os,datetime,hashlib,json
+import re,os,datetime,hashlib,json,posixpath
 from xml.sax.saxutils import escape
 U='https://thewinereference.co.uk/'
 today=datetime.date.today().isoformat()
@@ -35,8 +35,17 @@ for root,dirs,files in os.walk('.'):
 for rel in sorted(pages,key=lambda r:(r.count('/'),r)):
     h=open(os.path.join(rel,'index.html'),encoding='utf-8').read()
     if 'content="noindex' in h: continue  # thin pages hidden from Google until they grow
+    # Image entries (SEO b, 30 Nov 2026): every content photo on the page (hero first; the About page lists all its photos),
+    # falling back to a page-specific og:image. The logo/badge icon and the site-wide default og image are left out.
+    il=[]
+    for t in re.findall(r'<img\b[^>]*>',h):
+        m=re.search(r'\bsrc="([^"]+)"',t)
+        if not m or 'icon.svg' in m.group(1): continue
+        u=m.group(1) if m.group(1).startswith('http') else U+posixpath.normpath(posixpath.join(rel,m.group(1)))
+        if u not in il: il.append(u)
     m=re.search(r'<meta property="og:image" content="([^"]+)"',h)
-    im=f'\n    <image:image><image:loc>{escape(m.group(1))}</image:loc></image:image>' if m and 'og-wine-reference' not in m.group(1) else ''
+    if not il and m and 'og-wine-reference' not in m.group(1): il.append(m.group(1))
+    im=''.join(f'\n    <image:image><image:loc>{escape(u)}</image:loc></image:image>' for u in il)
     hub=rel.count('/')==1
     urls.append(f'''  <url>
     <loc>{U}{escape(rel)}</loc>
