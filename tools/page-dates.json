@@ -1,6 +1,6 @@
 {
 "about/": [
-"8b95294ebeb05f4c",
+"1a210766be12a346",
 "2026-11-30"
 ],
 "careers/": [
@@ -1388,8 +1388,12 @@
 "2026-11-29"
 ],
 "grapes/": [
-"d665f633c9ba3516",
-"2026-11-29"
+"bc41d33a597e7bd8",
+"2026-11-30"
+],
+"grapes/acolon/": [
+"48c8d4244b8dc5a5",
+"2026-11-30"
 ],
 "grapes/agiorgitiko/": [
 "b6b331275a86147f",
@@ -1412,7 +1416,7 @@
 "2026-11-29"
 ],
 "grapes/alfrocheiro/": [
-"84db8e21b12759d6",
+"ba05b2eeecf220ef",
 "2026-11-30"
 ],
 "grapes/alicante-bouschet/": [
@@ -1436,7 +1440,7 @@
 "2026-11-29"
 ],
 "grapes/arinto/": [
-"7e320a96d85d4a19",
+"d84eb3498185ad6d",
 "2026-11-30"
 ],
 "grapes/arneis/": [
@@ -1464,7 +1468,7 @@
 "2026-11-29"
 ],
 "grapes/baga/": [
-"7f056eaad27587a2",
+"fcb24d56d4b335a4",
 "2026-11-30"
 ],
 "grapes/barbera/": [
@@ -1472,7 +1476,7 @@
 "2026-11-29"
 ],
 "grapes/bical/": [
-"9fd1c818c8bdc777",
+"edac9ae54f9b75d7",
 "2026-11-30"
 ],
 "grapes/blauer-portugieser/": [
@@ -1491,12 +1495,16 @@
 "3229c6aad292e885",
 "2026-11-29"
 ],
+"grapes/cabaret-noir/": [
+"75f30c2055b20c13",
+"2026-11-30"
+],
 "grapes/cabernet-franc/": [
 "41559e142a9654e0",
 "2026-11-29"
 ],
 "grapes/cabernet-sauvignon/": [
-"e77ae1c0c0d40822",
+"0de201c097351da3",
 "2026-11-30"
 ],
 "grapes/canaiolo/": [
@@ -1524,7 +1532,7 @@
 "2026-11-29"
 ],
 "grapes/castelao/": [
-"c3f1d19cc611c4ff",
+"508868b6eecee5c3",
 "2026-11-30"
 ],
 "grapes/catarratto/": [
@@ -1591,6 +1599,10 @@
 "285873fb279d29e1",
 "2026-11-29"
 ],
+"grapes/divico/": [
+"61b586a76d3353cc",
+"2026-11-30"
+],
 "grapes/dolcetto/": [
 "6d9429164a8bb07b",
 "2026-11-29"
@@ -1598,6 +1610,10 @@
 "grapes/dornfelder/": [
 "fe6e13aaa0e73775",
 "2026-11-29"
+],
+"grapes/dunkelfelder/": [
+"aeb8f4bb15b412cf",
+"2026-11-30"
 ],
 "grapes/elbling/": [
 "b12b450768fb4dad",
@@ -1624,7 +1640,7 @@
 "2026-11-29"
 ],
 "grapes/fernao-pires/": [
-"a3e2e55eb5db1128",
+"f256f61f73bf8d7c",
 "2026-11-30"
 ],
 "grapes/feteasca-alba/": [
@@ -1680,7 +1696,7 @@
 "2026-11-29"
 ],
 "grapes/garnacha-grenache/": [
-"f33242339cd342b2",
+"df066bb557aa1ef4",
 "2026-11-30"
 ],
 "grapes/gewurztraminer/": [
@@ -1720,7 +1736,7 @@
 "2026-11-29"
 ],
 "grapes/gruner-veltliner/": [
-"26b00b7535c194df",
+"4d577c9127542f21",
 "2026-11-30"
 ],
 "grapes/harslevelu/": [
@@ -1732,11 +1748,11 @@
 "2026-11-29"
 ],
 "grapes/huxelrebe/": [
-"1a7207ea37e0b6f6",
+"94d6701fc01b1005",
 "2026-11-30"
 ],
 "grapes/inzolia/": [
-"2ba60d04252d6770",
+"e530b82a75be35d4",
 "2026-11-30"
 ],
 "grapes/jacquere/": [
@@ -1864,7 +1880,7 @@
 "2026-11-29"
 ],
 "grapes/mourvedre/": [
-"a0297e2131590856",
+"17aec2c3143fe19b",
 "2026-11-30"
 ],
 "grapes/mtsvane/": [
@@ -1927,6 +1943,10 @@
 "c1f8967567fa9fcb",
 "2026-11-29"
 ],
+"grapes/orion/": [
+"6521439faf3be80e",
+"2026-11-30"
+],
 "grapes/ortega/": [
 "cdb9d03adfc63f72",
 "2026-11-29"
@@ -1968,7 +1988,7 @@
 "2026-11-29"
 ],
 "grapes/petite-sirah/": [
-"2214d4b21f9efaae",
+"a7c6035daf653fa7",
 "2026-11-30"
 ],
 "grapes/picpoul/": [
@@ -2044,7 +2064,7 @@
 "2026-11-29"
 ],
 "grapes/regent/": [
-"0eff76fb5f2ec075",
+"e1d99988598f680d",
 "2026-11-30"
 ],
 "grapes/reichensteiner/": [
@@ -2052,11 +2072,11 @@
 "2026-11-29"
 ],
 "grapes/ribolla-gialla/": [
-"af21add05edb2e5c",
+"d8c4b0b825f7852d",
 "2026-11-30"
 ],
 "grapes/riesling/": [
-"48de67b915b1f437",
+"2679402562dd934f",
 "2026-11-30"
 ],
 "grapes/rkatsiteli/": [
@@ -2072,7 +2092,7 @@
 "2026-11-29"
 ],
 "grapes/romorantin/": [
-"3295a67c8265d721",
+"4923b233b66d9657",
 "2026-11-30"
 ],
 "grapes/rondinella/": [
@@ -2084,7 +2104,7 @@
 "2026-11-29"
 ],
 "grapes/roter-veltliner/": [
-"e84ba912d4815347",
+"438ed4f0dfecd2c3",
 "2026-11-30"
 ],
 "grapes/rotgipfler/": [
@@ -2092,7 +2112,7 @@
 "2026-11-29"
 ],
 "grapes/roussanne/": [
-"bf7f977dcfc32761",
+"3eebfb0a7de78ee8",
 "2026-11-30"
 ],
 "grapes/sagrantino/": [
@@ -2107,6 +2127,10 @@
 "3314ffab1d06ae34",
 "2026-11-29"
 ],
+"grapes/sauvignac/": [
+"57949e686a32d757",
+"2026-11-30"
+],
 "grapes/sauvignon-blanc/": [
 "e757ef5345572d65",
 "2026-11-29"
@@ -2116,7 +2140,7 @@
 "2026-11-29"
 ],
 "grapes/savagnin/": [
-"480795fdb9a92606",
+"e3fc9493afd6c841",
 "2026-11-30"
 ],
 "grapes/savatiano/": [
@@ -2152,7 +2176,7 @@
 "2026-11-29"
 ],
 "grapes/seyval-blanc/": [
-"255b3a866ad38dfe",
+"a026681367e117bc",
 "2026-11-30"
 ],
 "grapes/silvaner/": [
@@ -2172,7 +2196,7 @@
 "2026-11-29"
 ],
 "grapes/syrah-shiraz/": [
-"28ecfab6cbb05508",
+"c65c2bb47315386f",
 "2026-11-30"
 ],
 "grapes/tamaioasa-romaneasca/": [
@@ -2208,7 +2232,7 @@
 "2026-11-29"
 ],
 "grapes/tinto-cao/": [
-"13d519ac83acee76",
+"63bb341d7ea6280b",
 "2026-11-30"
 ],
 "grapes/torrontes/": [
@@ -2220,7 +2244,7 @@
 "2026-11-29"
 ],
 "grapes/touriga-nacional/": [
-"d6bb9336f09040cb",
+"b5661548ca536603",
 "2026-11-30"
 ],
 "grapes/trebbiano/": [
@@ -2276,7 +2300,7 @@
 "2026-11-29"
 ],
 "grapes/viognier/": [
-"0c02f027168c288f",
+"3fe6a65d955d5885",
 "2026-11-30"
 ],
 "grapes/viura/": [
@@ -2296,7 +2320,7 @@
 "2026-11-29"
 ],
 "grapes/xinomavro/": [
-"942af9aff67efc2b",
+"550038044707612c",
 "2026-11-30"
 ],
 "grapes/xynisteri/": [
@@ -2312,11 +2336,11 @@
 "2026-11-29"
 ],
 "grapes/zinfandel/": [
-"840d495229897a31",
+"078cae69097c7522",
 "2026-11-30"
 ],
 "grapes/zweigelt/": [
-"856904be5af535c5",
+"2fca5336f45a0c41",
 "2026-11-30"
 ],
 "newsletter/": [
@@ -3576,7 +3600,7 @@
 "2026-11-29"
 ],
 "wine-library/antoine-marie-arena-carco/": [
-"211c333b8d86ed4b",
+"4b5ce21320ab73f0",
 "2026-11-30"
 ],
 "wine-library/antonella-corda-vermentino-di-sardegna/": [
@@ -5004,7 +5028,7 @@
 "2026-11-29"
 ],
 "wine-library/domaine-skouras-saint-george-aghiorghitiko/": [
-"f7fdebf8534e0edb",
+"267e7c4eb9c289ea",
 "2026-11-30"
 ],
 "wine-library/domaine-tempier-bandol-rose/": [
@@ -5260,7 +5284,7 @@
 "2026-11-29"
 ],
 "wine-library/gaia-wines-agiorgitiko-by-gaia/": [
-"5588a62005077dbf",
+"035be13447ea3b31",
 "2026-11-30"
 ],
 "wine-library/gaia-wines-thalassitis/": [
@@ -6116,7 +6140,7 @@
 "2026-11-29"
 ],
 "wine-library/quinta-dos-roques-encruzado/": [
-"733434580f3c59ab",
+"e6a3917c3e172bf1",
 "2026-11-30"
 ],
 "wine-library/raats-original-chenin-blanc/": [
@@ -6268,7 +6292,7 @@
 "2026-11-29"
 ],
 "wine-library/schafer-frohlich-bockenauer-felseneck-riesling-gg/": [
-"1f2f1bff71539301",
+"53225ce1f9a7f8b2",
 "2026-11-30"
 ],
 "wine-library/schiopetto-friulano/": [
@@ -6588,7 +6612,7 @@
 "2026-11-29"
 ],
 "wine-library/weingut-donnhoff-tonschiefer-riesling-trocken/": [
-"01265edaeb409388",
+"bbb48d2c9c5c9a66",
 "2026-11-30"
 ],
 "wine-library/weingut-dr-burklin-wolf-wachenheimer-riesling/": [
@@ -6612,7 +6636,7 @@
 "2026-11-29"
 ],
 "wine-library/weingut-horst-sauer-escherndorf-lump-silvaner-trocken/": [
-"cc3a79f4c5e82c33",
+"4ff0cbbc28eeec80",
 "2026-11-30"
 ],
 "wine-library/weingut-keller-von-der-fels-riesling/": [
