@@ -1,6 +1,6 @@
 {
 "about/": [
-"0a93ea8e6a1c038e",
+"cfe7430fb38e7569",
 "2026-11-30"
 ],
 "careers/": [
@@ -360,7 +360,7 @@
 "2026-11-29"
 ],
 "english-wine/": [
-"8e601f532687dbaa",
+"5ffa214331447d66",
 "2026-11-30"
 ],
 "food-pairing/": [
@@ -516,7 +516,7 @@
 "2026-11-29"
 ],
 "food-pairing/chateaubriand/": [
-"ed0b9abf79d24b17",
+"9ac3bd13c41f64ee",
 "2026-11-30"
 ],
 "food-pairing/cheese-and-onion-pie/": [
@@ -724,7 +724,7 @@
 "2026-11-29"
 ],
 "food-pairing/fish-and-chips/": [
-"dbdcc68bb5afb3e0",
+"646c1e1f9449c694",
 "2026-11-30"
 ],
 "food-pairing/fish-pie/": [
@@ -748,7 +748,7 @@
 "2026-11-29"
 ],
 "food-pairing/glazed-ham/": [
-"74e87cad415e82c2",
+"38f054f006d8a4ed",
 "2026-11-30"
 ],
 "food-pairing/gnocchi-with-sage-butter/": [
@@ -964,7 +964,7 @@
 "2026-11-29"
 ],
 "food-pairing/oysters/": [
-"5ef4711750e08fcf",
+"5186af1b5408c0af",
 "2026-11-30"
 ],
 "food-pairing/pad-thai/": [
@@ -1044,7 +1044,7 @@
 "2026-11-29"
 ],
 "food-pairing/pizza/": [
-"f3c0c348688394b2",
+"e480ea9c70aa1d4a",
 "2026-11-30"
 ],
 "food-pairing/ploughmans-lunch/": [
@@ -1128,11 +1128,11 @@
 "2026-11-29"
 ],
 "food-pairing/roast-beef-and-yorkshire-pudding/": [
-"7f3ff46bd88d72bb",
+"ed53b83e24bf739c",
 "2026-11-30"
 ],
 "food-pairing/roast-chicken/": [
-"1fb41c62f246ef38",
+"278d816564f85dec",
 "2026-11-30"
 ],
 "food-pairing/roast-goose/": [
@@ -1156,7 +1156,7 @@
 "2026-11-29"
 ],
 "food-pairing/roast-turkey/": [
-"bdf9aeeda5f33c9e",
+"4d4f03a975a2f53a",
 "2026-11-30"
 ],
 "food-pairing/roasted-cauliflower-steaks/": [
@@ -1196,7 +1196,7 @@
 "2026-11-29"
 ],
 "food-pairing/seafood-paella/": [
-"3be5c14a5fca8634",
+"c449e0d70bcd403d",
 "2026-11-30"
 ],
 "food-pairing/seafood-risotto/": [
@@ -1248,7 +1248,7 @@
 "2026-11-29"
 ],
 "food-pairing/spaghetti-carbonara/": [
-"d0ee79cdaf70acb6",
+"9223bc3acdb9237f",
 "2026-11-30"
 ],
 "food-pairing/spaghetti-puttanesca/": [
@@ -1280,7 +1280,7 @@
 "2026-11-29"
 ],
 "food-pairing/steak/": [
-"877561f76685eede",
+"1aefd5a8c39c2dcb",
 "2026-11-30"
 ],
 "food-pairing/sticky-toffee-pudding/": [
@@ -1336,7 +1336,7 @@
 "2026-11-29"
 ],
 "food-pairing/tiramisu/": [
-"414b0f179a3d59db",
+"a2632ac52dfa354f",
 "2026-11-30"
 ],
 "food-pairing/toad-in-the-hole/": [
@@ -1464,8 +1464,8 @@
 "2026-11-30"
 ],
 "grapes/bacchus/": [
-"baf3a8b5aedd9d12",
-"2026-11-29"
+"df4a37edd9a0ae11",
+"2026-11-30"
 ],
 "grapes/baco-noir/": [
 "ca1137413319274f",
@@ -1560,8 +1560,8 @@
 "2026-11-29"
 ],
 "grapes/chardonnay/": [
-"1272c1afc6fa2b80",
-"2026-11-29"
+"8d4a69f22a9f220b",
+"2026-11-30"
 ],
 "grapes/chasselas/": [
 "ba6789828da2d6b6",
@@ -1952,8 +1952,8 @@
 "2026-11-30"
 ],
 "grapes/ortega/": [
-"cdb9d03adfc63f72",
-"2026-11-29"
+"862f12f50e27ff2f",
+"2026-11-30"
 ],
 "grapes/pais/": [
 "2b9814b4483510f6",
@@ -2020,16 +2020,16 @@
 "2026-11-30"
 ],
 "grapes/pinot-meunier/": [
-"333c3c45c9c20e3d",
-"2026-11-29"
+"c76c8b4f81a05e70",
+"2026-11-30"
 ],
 "grapes/pinot-noir-precoce/": [
-"8f4c231b2f068f5a",
-"2026-11-29"
+"64d0964766d1242a",
+"2026-11-30"
 ],
 "grapes/pinot-noir/": [
-"3373d1f4594867d7",
-"2026-11-29"
+"8508fc869d840f3e",
+"2026-11-30"
 ],
 "grapes/pinotage/": [
 "4f51a36f81bf5f2a",
@@ -2656,8 +2656,8 @@
 "2026-11-29"
 ],
 "regions/hampshire/": [
-"e8690591097659bb",
-"2026-11-29"
+"c94830fb11567741",
+"2026-11-30"
 ],
 "regions/hawkes-bay/": [
 "90c53ff2bd6f39da",
@@ -2704,8 +2704,8 @@
 "2026-11-30"
 ],
 "regions/kent/": [
-"827098c5830c4450",
-"2026-11-29"
+"d3df3ff782eeebe1",
+"2026-11-30"
 ],
 "regions/kremstal/": [
 "51fc8ddbbe88d1ef",
@@ -3180,7 +3180,7 @@
 "2026-11-30"
 ],
 "regions/wales/": [
-"8f23e4924b26deba",
+"df840b8c0884ba79",
 "2026-11-30"
 ],
 "regions/washington-state/": [
@@ -3492,8 +3492,8 @@
 "2026-11-29"
 ],
 "wine-library/": [
-"cbbd375f29e8358f",
-"2026-11-29"
+"59cfa988773d7b67",
+"2026-11-30"
 ],
 "wine-library/a-a-badenhorst-kalmoesfontein-white/": [
 "e14da6eb2ee14aa5",
@@ -3718,6 +3718,10 @@
 "wine-library/biondi-santi-brunello-di-montalcino/": [
 "76a1e8b27e702c22",
 "2026-11-29"
+],
+"wine-library/black-chalk-wild-rose/": [
+"0b7bc0423c0fe2d3",
+"2026-11-30"
 ],
 "wine-library/blandys-10-year-old-malmsey-madeira/": [
 "e0668738f72436d8",
@@ -4107,9 +4111,13 @@
 "226c8787380d742f",
 "2026-11-29"
 ],
+"wine-library/chapel-down-bacchus/": [
+"6f635042d499bb82",
+"2026-11-30"
+],
 "wine-library/chapel-down-kits-coty-coeur-de-cuvee/": [
-"7b8def0839893115",
-"2026-11-29"
+"745fa0646dccf236",
+"2026-11-30"
 ],
 "wine-library/charles-heidsieck-blanc-de-blancs/": [
 "d06bcd5d6edb3957",
@@ -4496,8 +4504,8 @@
 "2026-11-29"
 ],
 "wine-library/davenport-diamond-fields-pinot-noir/": [
-"7f78409146ed8560",
-"2026-11-29"
+"e43a5c271477579f",
+"2026-11-30"
 ],
 "wine-library/de-bortoli-yarra-valley-estate-grown-chardonnay/": [
 "24917597bc2ab418",
@@ -5196,8 +5204,8 @@
 "2026-11-29"
 ],
 "wine-library/exton-park-blanc-de-blancs-brut/": [
-"a7bd6b40909e70d4",
-"2026-11-29"
+"90617711e38cd58e",
+"2026-11-30"
 ],
 "wine-library/f-x-pichler-gruner-veltliner-ried-klostersatz/": [
 "4adc73ec9760e19f",
@@ -5384,8 +5392,12 @@
 "2026-11-29"
 ],
 "wine-library/gusbourne-blanc-de-blancs/": [
-"f94c6f391662e672",
-"2026-11-29"
+"85418ca0510997c4",
+"2026-11-30"
+],
+"wine-library/hambledon-vineyard-classic-cuvee/": [
+"dcf85bea60dfc434",
+"2026-11-30"
 ],
 "wine-library/hamilton-russell-vineyards-pinot-noir/": [
 "fecfc6aeeb040c98",
@@ -5400,8 +5412,8 @@
 "2026-11-29"
 ],
 "wine-library/hattingley-valley-classic-reserve/": [
-"ed3727b268b87f05",
-"2026-11-29"
+"5522db53efcc8af1",
+"2026-11-30"
 ],
 "wine-library/hatzidakis-assyrtiko-de-mylos/": [
 "195d5313bb972592",
@@ -5668,12 +5680,12 @@
 "2026-11-29"
 ],
 "wine-library/louis-pommery-england-brut-rose/": [
-"cf52ff5628c33e3a",
-"2026-11-29"
+"f8a8da5e3d95e43c",
+"2026-11-30"
 ],
 "wine-library/louis-pommery-england-brut/": [
-"670a58dfb69ec998",
-"2026-11-29"
+"9a8ce35c80dccaab",
+"2026-11-30"
 ],
 "wine-library/louis-roederer-blanc-de-blancs/": [
 "bf4d1ec164cd6bf2",
@@ -6208,8 +6220,8 @@
 "2026-11-29"
 ],
 "wine-library/renegade-urban-winery-jamie-bacchus-nat-fizz/": [
-"2aa710e627e40dfe",
-"2026-11-29"
+"448721b180aaabc7",
+"2026-11-30"
 ],
 "wine-library/renegade-urban-winery-sherika/": [
 "aac0c741e7f909cd",
@@ -6340,8 +6352,8 @@
 "2026-11-29"
 ],
 "wine-library/simpsons-wine-estate-q-class-pinot-noir/": [
-"643c7aa10efb90a2",
-"2026-11-29"
+"806af8a570afe2c5",
+"2026-11-30"
 ],
 "wine-library/specogna-pinot-grigio-ramato/": [
 "426bcf1550c69f6a",
@@ -6685,6 +6697,14 @@
 ],
 "wine-library/weingut-wittmann-100-hugel-riesling-trocken/": [
 "e06dc69826427b56",
+"2026-11-30"
+],
+"wine-library/westwell-ortega/": [
+"3517763a491542ef",
+"2026-11-30"
+],
+"wine-library/white-castle-vineyard-pinot-noir-precoce/": [
+"c2deff95a7ee077c",
 "2026-11-30"
 ],
 "wine-library/william-fevre-chablis-grand-cru-bougros/": [
