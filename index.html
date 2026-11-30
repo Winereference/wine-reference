@@ -211,6 +211,8 @@ section.lkd>*:not(h2):not(.gate){display:none!important}
 </style>
 <style>
 /* SUGGESTIONS PACK 2026-11-15 */
+/* Written tasting note (suggestion 2026-11-17-2) */
+.tnw{margin:10px 0 14px;padding:14px 16px;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:12px;background:var(--chip)}.tnw p{margin:0 0 8px;line-height:1.6}.tnw .tnh{font:600 12px Inter,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}.tnw .tnn{font:600 20px "Cormorant Garamond",Georgia,serif;margin-bottom:6px;color:var(--text)}.tnw .tne{color:var(--muted);font-size:14px}.tnw .chips{margin:6px 0 0}.tnw .tnm{font-size:13px;color:var(--muted);margin:6px 0 0;min-height:1em}.tnw .tnh2{margin:16px -16px -14px;padding:10px 16px 0;border-top:1px solid var(--line);color:var(--muted);background:var(--surface);border-radius:0 0 12px 12px;padding-bottom:6px}
 /* Glossary term links (suggestion 2026-11-15-3) */
 .azcp{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;margin:0 0 0 4px;padding:0;border:0;border-radius:50%;background:none;color:var(--muted);cursor:pointer;vertical-align:-6px;opacity:.6;transition:opacity .15s,background .15s,color .15s}
 .azcp svg{width:15px;height:15px}.azcp:hover,.azcp:focus-visible{opacity:1;color:var(--accent);background:var(--chip)}
@@ -5925,6 +5927,72 @@ az.addEventListener("click",e=>{const b=e.target.closest(".azcp");if(!b)return;e
  d.classList.add("hit");setTimeout(()=>d.classList.remove("hit"),1500);
  copy(u).then(()=>say("Link to \u2018"+t+"\u2019 copied")).catch(()=>{try{prompt("Copy this link:",u)}catch(x){}});
  try{window.gtag&&gtag("event","glossary_link_copy",{term:t})}catch(x){}});
+})();
+// Written tasting note (suggestion 2026-11-17-2): turns the Tasting grid taps into a tidy prose note.
+(function(){const o=$("tgo");if(!o)return;
+const V=r=>{try{return typeof tv=="function"?tv(r):""}catch(e){return""}},A=r=>{try{const x=typeof tg=="object"&&tg?tg[r]:null;return Array.isArray(x)?x.slice():x?[x]:[]}catch(e){return[]}};
+const lc=s=>String(s||"").toLowerCase(),cap=s=>s?s[0].toUpperCase()+s.slice(1):s;
+const list=a=>a.length<2?a.join(""):a.slice(0,-1).join(", ")+" and "+a[a.length-1];
+const clean=a=>a.map(x=>lc(x).replace(/\s*\(.*?\)/g,"").replace("/"," and ")).filter(Boolean);
+function note(){const ps=[];
+ // Appearance
+ let a=[];const cl=lc(V("Clarity")),it=["Water-white","Pale","Medium","Deep","Opaque"].includes(V("Intensity"))?lc(V("Intensity")):"",co=lc(V("Colour")),rim=lc(V("Rim colour")),cr=V("Core vs rim"),ah=lc(V("Age hue"));
+ const first=[cl,[it,co].filter(Boolean).join(" ")].filter(Boolean);if(first.length)a.push(cap(first.join(", ")));
+ if(rim&&rim!=co)a.push((a.length?"with ":"With ")+"a "+rim+" rim"+(cr&&cr!="Uniform"?" ("+lc(cr)+" from core to rim)":""));else if(cr)a.push((cr=="Uniform"?"uniform from core to rim":lc(cr)+" from core to rim"));
+ let ap=a.join(", ");if(ap)ap+=".";
+ const ext=[];if(ah)ext.push(cap(ah)+" in hue");const cc=clean(A("Colour clues"));if(cc.length)ext.push("hints of "+list(cc));
+ const vi=lc(V("Viscosity"));if(vi)ext.push(vi+" viscosity");
+ if(ext.length)ap+=(ap?" ":"")+cap(ext.join(", "))+".";
+ const bs=lc(V("Bubble size")),bp=lc(V("Bubble persistence"));if(bs||bp)ap+=(ap?" ":"")+cap([bs,bp].filter(Boolean).join(", "))+" bubbles.";
+ const ob=clean(A("Other observations"));if(ob.length)ap+=(ap?" ":"")+cap(list(ob))+" noted.";
+ if(ap)ps.push(["Appearance",ap]);
+ // Nose
+ let n="";const cn=lc(V("Condition"));
+ const pa=clean(A("Primary aromas")),fd=clean(A("Fruit detail")),nf=clean(A("Non-fruit detail")),se=clean(A("Secondary aromas")),te=clean(A("Tertiary aromas")),dv=lc(V("Development"));
+ const nInt=lc(NI());
+ const h=[cn,nInt?nInt+" intensity":""].filter(Boolean);
+ if(h.length)n="The nose is "+list(h)+".";
+ let ar="";if(pa.length)ar=list(pa)+" aromas";if(fd.length)ar+=(ar?", with ":"")+list(fd);if(nf.length)ar+=(ar?", plus notes of ":"notes of ")+list(nf);
+ if(ar)n+=(n?" ":"")+"It shows "+ar+".";
+ const sx=[];if(se.length)sx.push(list(se));if(te.length)sx.push(list(te));
+ if(sx.length)n+=(n?" ":"")+"There are "+(se.length?"secondary notes of "+list(se):"")+(se.length&&te.length?" and ":"")+(te.length?"tertiary notes of "+list(te):"")+".";
+ if(dv)n+=(n?" ":"")+cap(dv)+".";
+ if(n)ps.push(["Nose",n.replace(/^It shows /,"Shows ")]);
+ // Palate
+ let p=[];const sw=lc(V("Sweetness")),ac=lc(V("Acidity")),tn=V("Tannin"),tc=lc(V("Tannin character")),al=lc(V("Alcohol")),bd=lc(V("Body"));
+ const pp=[];if(ac)pp.push(ac+" acidity");if(tn&&tn!="N/A")pp.push(lc(tn)+(tc?", "+tc:"")+" tannins");else if(tc)pp.push(tc+" tannins");if(al)pp.push(al+" alcohol");if(bd)pp.push(bd==="full"||bd==="light"?"a "+bd+" body":bd+" body");
+ let pl=sw?cap(sw)+(pp.length?", with "+list(pp):""):pp.length?cap(list(pp)):"";if(pl)pl+=".";
+ const fr=lc(V("Fruit ripeness")),fi=lc(FI()),tx=clean(A("Texture")),mo=lc(V("Mousse")),fn=V("Finish");
+ const q=[];if(fr||fi)q.push([fr?fr+" fruit":"",fi?"of "+fi+" flavour intensity":""].filter(Boolean).join(" ")||"");
+ if(tx.length)q.push("a "+list(tx)+" texture");if(mo)q.push("a "+mo+" mousse");
+ if(q.length)pl+=(pl?" ":"")+cap(q.filter(Boolean).join(", "))+".";
+ if(fn)pl+=(pl?" ":"")+"The finish is "+lc(fn)+".";
+ if(pl)ps.push(["Palate",pl]);
+ // Quality and conclusion
+ const QW={Balance:"balanced",Length:"long",Intensity:"intense",Complexity:"complex"};
+ const qp=A("Quality points").map(x=>QW[x]||lc(x)),ql=V("Quality"),rd=lc(V("Readiness")),ag=lc(V("Ageing potential"));
+ let c="";if(ql)c=cap(lc(ql))+(qp.length?": "+list(qp)+".":".");else if(qp.length)c=cap(list(qp))+".";
+ const r2=[];if(rd)r2.push(rd);if(ag)r2.push(ag+" ageing potential");if(r2.length)c+=(c?" ":"")+cap(r2.join("; "))+".";
+ if(c)ps.push(["Conclusion",c]);
+ // Deductions
+ const cm=lc(V("Climate")),ow=V("Old/New World"),gg=V("Grape guess"),rg=V("Region guess"),ae=lc(V("Age guess"));
+ let d="";const w=[cm?cm+"-climate":"",ow].filter(Boolean).join(", ");
+ if(w)d="Likely a "+w+" wine.";if(gg||rg)d+=(d?" ":"")+"Perhaps "+(gg||"a wine")+(rg?" from "+rg:"")+".";if(ae)d+=(d?" ":"")+"About "+ae.replace(/^under/,"under")+" old.";
+ if(d)ps.push(["Deductions",d]);
+ return ps}
+// Appearance and nose share the grid key "Intensity"; use the value where it fits.
+function NI(){const v=V("Intensity");return["Light","Medium−","Medium","Medium+","Pronounced"].includes(v)?v:""}
+function FI(){return V("Flavour intensity")}
+function head(){const f=id=>($(id)||{}).value||"";const nm=f("wn").trim(),vt=f("wv").trim(),pr=f("wp").trim();return[[nm,vt].filter(Boolean).join(" "),pr].filter(Boolean).join(" · ")}
+function txt(){const h=head(),ps=note();return(h?h+"\n\n":"")+ps.map(x=>x[0]+": "+x[1]).join("\n")+((($("wt")||{}).value||"").trim()?"\nNotes: "+$("wt").value.trim():"")}
+function copy(t){if(navigator.clipboard&&window.isSecureContext)return navigator.clipboard.writeText(t);return new Promise((ok,no)=>{const a=document.createElement("textarea");a.value=t;a.setAttribute("readonly","");a.style.position="fixed";a.style.opacity="0";document.body.appendChild(a);a.select();let r=false;try{r=document.execCommand("copy")}catch(e){}a.remove();r?ok():no()})}
+function add(){if(o.querySelector(".tnw"))return;const h3=o.querySelector("h3");if(!h3)return;const ps=note(),w=document.createElement("div");w.className="tnw";
+ const h=head();
+ w.innerHTML=`<div class="tnh">Written note</div>`+(ps.length?(h?`<p class="tnn">${Q(h)}</p>`:"")+ps.map(x=>`<p><b>${x[0]}.</b> ${Q(x[1])}</p>`).join("")+`<div class="chips"><button type="button" class="chip on tncp">Copy written note</button></div><p class="tnm" aria-live="polite"></p>`:`<p class="tne">Tap the words that describe your wine in the grid above (look, nose, palate, finish) and a tidy, ready-to-copy tasting note appears here.</p>`)+`<div class="tnh tnh2">Your choices, section by section</div>`;
+ h3.after(w);
+ const b=w.querySelector(".tncp");if(b)b.onclick=()=>{const m=w.querySelector(".tnm");copy(txt()).then(()=>m.textContent="Written note copied.").catch(()=>m.textContent="Copy isn't available here. Select the text above instead.");try{window.gtag&&gtag("event","tasting_note_copy")}catch(x){}}}
+new MutationObserver(add).observe(o,{childList:true});add();
+["wn","wp","wv"].forEach(i=>{const e=$(i);if(e)e.addEventListener("input",()=>{const w=o.querySelector(".tnw");if(w){w.remove();add()}})});
 })();
 })();
 </script>
