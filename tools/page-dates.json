@@ -1,7 +1,7 @@
 {
 "about/": [
-"d697884220c7b717",
-"2026-11-29"
+"8b95294ebeb05f4c",
+"2026-11-30"
 ],
 "careers/": [
 "f3e32042c42d54d0",
@@ -1412,8 +1412,8 @@
 "2026-11-29"
 ],
 "grapes/alfrocheiro/": [
-"c1c083b9265df9a8",
-"2026-11-29"
+"84db8e21b12759d6",
+"2026-11-30"
 ],
 "grapes/alicante-bouschet/": [
 "ea96718db9e5a00d",
@@ -1436,8 +1436,8 @@
 "2026-11-29"
 ],
 "grapes/arinto/": [
-"d3c2d7663e20b3c4",
-"2026-11-29"
+"7e320a96d85d4a19",
+"2026-11-30"
 ],
 "grapes/arneis/": [
 "3457d941b8a25852",
@@ -1464,16 +1464,16 @@
 "2026-11-29"
 ],
 "grapes/baga/": [
-"fbaf61da18462c9a",
-"2026-11-29"
+"7f056eaad27587a2",
+"2026-11-30"
 ],
 "grapes/barbera/": [
 "785abb242256cba3",
 "2026-11-29"
 ],
 "grapes/bical/": [
-"254b0595814069d2",
-"2026-11-29"
+"9fd1c818c8bdc777",
+"2026-11-30"
 ],
 "grapes/blauer-portugieser/": [
 "ad3dbc384d8a2b9c",
@@ -1496,8 +1496,8 @@
 "2026-11-29"
 ],
 "grapes/cabernet-sauvignon/": [
-"c122988c0505e69a",
-"2026-11-29"
+"e77ae1c0c0d40822",
+"2026-11-30"
 ],
 "grapes/canaiolo/": [
 "bf20286d7c5c3033",
@@ -1524,8 +1524,8 @@
 "2026-11-29"
 ],
 "grapes/castelao/": [
-"21d6afc062351cbc",
-"2026-11-29"
+"c3f1d19cc611c4ff",
+"2026-11-30"
 ],
 "grapes/catarratto/": [
 "e6107ac1d695aaf6",
@@ -1624,8 +1624,8 @@
 "2026-11-29"
 ],
 "grapes/fernao-pires/": [
-"35093cca3b53b72f",
-"2026-11-29"
+"a3e2e55eb5db1128",
+"2026-11-30"
 ],
 "grapes/feteasca-alba/": [
 "5752bf78a3d2cafa",
@@ -1680,8 +1680,8 @@
 "2026-11-29"
 ],
 "grapes/garnacha-grenache/": [
-"145a2c70d5b9167c",
-"2026-11-29"
+"f33242339cd342b2",
+"2026-11-30"
 ],
 "grapes/gewurztraminer/": [
 "fdb882c35c59207b",
@@ -1720,8 +1720,8 @@
 "2026-11-29"
 ],
 "grapes/gruner-veltliner/": [
-"b1385734faabdd43",
-"2026-11-29"
+"26b00b7535c194df",
+"2026-11-30"
 ],
 "grapes/harslevelu/": [
 "8d52066935706b81",
@@ -1731,9 +1731,13 @@
 "bb2e19e35b4b9ffa",
 "2026-11-29"
 ],
+"grapes/huxelrebe/": [
+"1a7207ea37e0b6f6",
+"2026-11-30"
+],
 "grapes/inzolia/": [
-"de089bc15a34c8b4",
-"2026-11-29"
+"2ba60d04252d6770",
+"2026-11-30"
 ],
 "grapes/jacquere/": [
 "e04497815f6525ff",
@@ -1860,8 +1864,8 @@
 "2026-11-29"
 ],
 "grapes/mourvedre/": [
-"c9954bcbd3919482",
-"2026-11-29"
+"a0297e2131590856",
+"2026-11-30"
 ],
 "grapes/mtsvane/": [
 "0e6d3b0af6095a85",
@@ -1964,8 +1968,8 @@
 "2026-11-29"
 ],
 "grapes/petite-sirah/": [
-"cf1243ccdf07b58b",
-"2026-11-29"
+"2214d4b21f9efaae",
+"2026-11-30"
 ],
 "grapes/picpoul/": [
 "20d51970b0fc0abb",
@@ -2040,20 +2044,20 @@
 "2026-11-29"
 ],
 "grapes/regent/": [
-"5893e9cb70435af3",
-"2026-11-29"
+"0eff76fb5f2ec075",
+"2026-11-30"
 ],
 "grapes/reichensteiner/": [
 "16747ff63fb2ce3e",
 "2026-11-29"
 ],
 "grapes/ribolla-gialla/": [
-"0c3bdfea2070db21",
-"2026-11-29"
+"af21add05edb2e5c",
+"2026-11-30"
 ],
 "grapes/riesling/": [
-"340ae24fcdcb967e",
-"2026-11-29"
+"48de67b915b1f437",
+"2026-11-30"
 ],
 "grapes/rkatsiteli/": [
 "d7da1728feb27092",
@@ -2068,8 +2072,8 @@
 "2026-11-29"
 ],
 "grapes/romorantin/": [
-"2de110915dd4497e",
-"2026-11-29"
+"3295a67c8265d721",
+"2026-11-30"
 ],
 "grapes/rondinella/": [
 "437512f2dee54936",
@@ -2080,16 +2084,16 @@
 "2026-11-29"
 ],
 "grapes/roter-veltliner/": [
-"c1d78e3d8926cc41",
-"2026-11-29"
+"e84ba912d4815347",
+"2026-11-30"
 ],
 "grapes/rotgipfler/": [
 "7e87a377650d1952",
 "2026-11-29"
 ],
 "grapes/roussanne/": [
-"b6907d7b8ee0c527",
-"2026-11-29"
+"bf7f977dcfc32761",
+"2026-11-30"
 ],
 "grapes/sagrantino/": [
 "f2068e4228390baf",
@@ -2112,8 +2116,8 @@
 "2026-11-29"
 ],
 "grapes/savagnin/": [
-"91cf0e8e5cac6250",
-"2026-11-29"
+"480795fdb9a92606",
+"2026-11-30"
 ],
 "grapes/savatiano/": [
 "0d8595a70c1e7946",
@@ -2148,8 +2152,8 @@
 "2026-11-29"
 ],
 "grapes/seyval-blanc/": [
-"f0a9f16dce410f9f",
-"2026-11-29"
+"255b3a866ad38dfe",
+"2026-11-30"
 ],
 "grapes/silvaner/": [
 "7d893e2247f8a67c",
@@ -2168,8 +2172,8 @@
 "2026-11-29"
 ],
 "grapes/syrah-shiraz/": [
-"db8c226950e608d1",
-"2026-11-29"
+"28ecfab6cbb05508",
+"2026-11-30"
 ],
 "grapes/tamaioasa-romaneasca/": [
 "597bb8922af2ccc5",
@@ -2204,8 +2208,8 @@
 "2026-11-29"
 ],
 "grapes/tinto-cao/": [
-"5102b2305f08c8b8",
-"2026-11-29"
+"13d519ac83acee76",
+"2026-11-30"
 ],
 "grapes/torrontes/": [
 "ac16072a85c06a6f",
@@ -2216,8 +2220,8 @@
 "2026-11-29"
 ],
 "grapes/touriga-nacional/": [
-"aee7a90d7a79a8d2",
-"2026-11-29"
+"d6bb9336f09040cb",
+"2026-11-30"
 ],
 "grapes/trebbiano/": [
 "4508e12f529a2584",
@@ -2272,8 +2276,8 @@
 "2026-11-29"
 ],
 "grapes/viognier/": [
-"0d67d63625569a6a",
-"2026-11-29"
+"0c02f027168c288f",
+"2026-11-30"
 ],
 "grapes/viura/": [
 "acca693a3c786b2d",
@@ -2292,8 +2296,8 @@
 "2026-11-29"
 ],
 "grapes/xinomavro/": [
-"b5d00b7e8bb85cb8",
-"2026-11-29"
+"942af9aff67efc2b",
+"2026-11-30"
 ],
 "grapes/xynisteri/": [
 "3c9660b45437c336",
@@ -2308,12 +2312,12 @@
 "2026-11-29"
 ],
 "grapes/zinfandel/": [
-"8dd93788e2794881",
-"2026-11-29"
+"840d495229897a31",
+"2026-11-30"
 ],
 "grapes/zweigelt/": [
-"bfadf2b406b4cda9",
-"2026-11-29"
+"856904be5af535c5",
+"2026-11-30"
 ],
 "newsletter/": [
 "ff2ca3de6ce2e69d",
@@ -2328,8 +2332,8 @@
 "2026-11-29"
 ],
 "regions/": [
-"04a3e9546821beda",
-"2026-11-29"
+"47ebab56ad48a164",
+"2026-11-30"
 ],
 "regions/abona/": [
 "ac223da4b441ac3c",
@@ -2352,8 +2356,8 @@
 "2026-11-29"
 ],
 "regions/alentejo/": [
-"04e24d28d23d4dca",
-"2026-11-29"
+"6e59be8c39dd8f63",
+"2026-11-30"
 ],
 "regions/alicante/": [
 "e040149c0b6226c0",
@@ -2382,6 +2386,10 @@
 "regions/arribes/": [
 "b16ae74073b0e4b1",
 "2026-11-29"
+],
+"regions/bairrada/": [
+"5552dc498a4a1b1c",
+"2026-11-30"
 ],
 "regions/barossa-valley/": [
 "5279b08f701a454d",
@@ -2424,8 +2432,8 @@
 "2026-11-29"
 ],
 "regions/burgenland/": [
-"317449293ef99f3b",
-"2026-11-29"
+"6ac107f9139ec90d",
+"2026-11-30"
 ],
 "regions/burgundy/": [
 "6ee13d68af61f878",
@@ -2532,8 +2540,8 @@
 "2026-11-29"
 ],
 "regions/corsica/": [
-"962725dcd911b99c",
-"2026-11-29"
+"38fcaafc263ed58e",
+"2026-11-30"
 ],
 "regions/costers-del-segre/": [
 "af1dfe2e01f1ce26",
@@ -2544,8 +2552,8 @@
 "2026-11-29"
 ],
 "regions/dao/": [
-"4cb2fcb6c4f69a5b",
-"2026-11-29"
+"ee1e1f8007bada0b",
+"2026-11-30"
 ],
 "regions/devon/": [
 "78ffb7c95d8dfb10",
@@ -2556,16 +2564,16 @@
 "2026-11-29"
 ],
 "regions/douro-valley/": [
-"2c541bcf83f9fb43",
-"2026-11-29"
+"ceae021790e97418",
+"2026-11-30"
 ],
 "regions/eden-valley/": [
 "2f15f5bd66c84a32",
 "2026-11-29"
 ],
 "regions/edna-valley/": [
-"ebfb65497604752a",
-"2026-11-29"
+"ff4dcf28c435b7e3",
+"2026-11-30"
 ],
 "regions/el-hierro/": [
 "97bbd976e3133a41",
@@ -2588,12 +2596,12 @@
 "2026-11-29"
 ],
 "regions/finger-lakes/": [
-"6a1ef21facb4ca30",
-"2026-11-29"
+"f831c52b57801d61",
+"2026-11-30"
 ],
 "regions/franken/": [
-"36a2ffdf1cacac9a",
-"2026-11-29"
+"9e19d3b3a556ed82",
+"2026-11-30"
 ],
 "regions/franschhoek/": [
 "9982d1cbebef3236",
@@ -2664,12 +2672,16 @@
 "2026-11-29"
 ],
 "regions/kamptal/": [
-"68fd919fa49cae84",
-"2026-11-29"
+"02830da283e8f8b9",
+"2026-11-30"
 ],
 "regions/kent/": [
 "827098c5830c4450",
 "2026-11-29"
+],
+"regions/kremstal/": [
+"51fc8ddbbe88d1ef",
+"2026-11-30"
 ],
 "regions/la-gomera/": [
 "e5266c364c9b5c62",
@@ -2740,8 +2752,8 @@
 "2026-11-29"
 ],
 "regions/madeira/": [
-"53b9804b30f07ad1",
-"2026-11-29"
+"014c59a6a111ccd8",
+"2026-11-30"
 ],
 "regions/maipo-valley/": [
 "10be55c44501a3a9",
@@ -2788,8 +2800,8 @@
 "2026-11-29"
 ],
 "regions/mendocino/": [
-"a4250d4ff12ab1fb",
-"2026-11-29"
+"43dbaf7f7f4ffc2d",
+"2026-11-30"
 ],
 "regions/mendoza/": [
 "3b1c3d4343b07bc3",
@@ -2836,24 +2848,24 @@
 "2026-11-29"
 ],
 "regions/nahe/": [
-"2f9f7b1021b2b9b1",
-"2026-11-29"
+"a18f537b9fc7cfdb",
+"2026-11-30"
 ],
 "regions/naoussa/": [
 "a50281f7f6bc096d",
 "2026-11-29"
 ],
 "regions/napa-valley/": [
-"2e0b41b9d19e61b9",
-"2026-11-29"
+"861cb7c520a3d6d8",
+"2026-11-30"
 ],
 "regions/navarra/": [
 "348bd304a8384791",
 "2026-11-29"
 ],
 "regions/nemea/": [
-"8eb10b74e4fffecc",
-"2026-11-29"
+"4fc26df0dd063722",
+"2026-11-30"
 ],
 "regions/niagara-peninsula/": [
 "99e08f1129e1fed6",
@@ -2866,6 +2878,10 @@
 "regions/paarl/": [
 "38a19634db4b7bb8",
 "2026-11-29"
+],
+"regions/paso-robles/": [
+"47cc0456ab96995c",
+"2026-11-30"
 ],
 "regions/patagonia-argentina/": [
 "98e54407f6fa0ec6",
@@ -2960,8 +2976,8 @@
 "2026-11-29"
 ],
 "regions/santa-rita-hills/": [
-"43055d36558a0146",
-"2026-11-29"
+"4be104c72ea7106e",
+"2026-11-30"
 ],
 "regions/santorini/": [
 "62e05390ef680e18",
@@ -3000,8 +3016,8 @@
 "2026-11-29"
 ],
 "regions/sonoma/": [
-"874226351b607128",
-"2026-11-29"
+"b565c34237fec2b0",
+"2026-11-30"
 ],
 "regions/south-west-france/": [
 "f5bb029efb2b39b4",
@@ -3120,32 +3136,32 @@
 "2026-11-29"
 ],
 "regions/vienna/": [
-"26d3454c2cc72394",
-"2026-11-29"
+"7e7750ad38615e38",
+"2026-11-30"
 ],
 "regions/vinho-verde/": [
-"5bb7b49b2400dae9",
-"2026-11-29"
+"b2d9f8692872ac3a",
+"2026-11-30"
 ],
 "regions/vinos-de-madrid/": [
 "c96dea35e8fbaa20",
 "2026-11-29"
 ],
 "regions/wachau/": [
-"aa5e741337939aba",
-"2026-11-29"
+"95561056d6334bb5",
+"2026-11-30"
 ],
 "regions/wales/": [
-"28079f825e03c1ad",
-"2026-11-29"
+"8f23e4924b26deba",
+"2026-11-30"
 ],
 "regions/washington-state/": [
-"2559f8941d55bd35",
-"2026-11-29"
+"7a4f7375aedefd7e",
+"2026-11-30"
 ],
 "regions/willamette-valley/": [
-"55f113adcae68b52",
-"2026-11-29"
+"59e705191b4e52b4",
+"2026-11-30"
 ],
 "regions/yarra-valley/": [
 "af84531f4f5e43fd",
@@ -3560,8 +3576,8 @@
 "2026-11-29"
 ],
 "wine-library/antoine-marie-arena-carco/": [
-"d21a524895c73004",
-"2026-11-29"
+"211c333b8d86ed4b",
+"2026-11-30"
 ],
 "wine-library/antonella-corda-vermentino-di-sardegna/": [
 "1e0fab41b66fa1c4",
@@ -4988,8 +5004,8 @@
 "2026-11-29"
 ],
 "wine-library/domaine-skouras-saint-george-aghiorghitiko/": [
-"9d435eb0619900f4",
-"2026-11-29"
+"f7fdebf8534e0edb",
+"2026-11-30"
 ],
 "wine-library/domaine-tempier-bandol-rose/": [
 "dbca7225b32ed2b6",
@@ -5244,8 +5260,8 @@
 "2026-11-29"
 ],
 "wine-library/gaia-wines-agiorgitiko-by-gaia/": [
-"73509e3db42c58f8",
-"2026-11-29"
+"5588a62005077dbf",
+"2026-11-30"
 ],
 "wine-library/gaia-wines-thalassitis/": [
 "70fc3c4846b23503",
@@ -6100,8 +6116,8 @@
 "2026-11-29"
 ],
 "wine-library/quinta-dos-roques-encruzado/": [
-"be235262da338bcb",
-"2026-11-29"
+"733434580f3c59ab",
+"2026-11-30"
 ],
 "wine-library/raats-original-chenin-blanc/": [
 "6e6ef23e77acd3b0",
@@ -6252,8 +6268,8 @@
 "2026-11-29"
 ],
 "wine-library/schafer-frohlich-bockenauer-felseneck-riesling-gg/": [
-"4d3a88bb67fdf271",
-"2026-11-29"
+"1f2f1bff71539301",
+"2026-11-30"
 ],
 "wine-library/schiopetto-friulano/": [
 "5ab2dffc4cb0ca5a",
@@ -6572,8 +6588,8 @@
 "2026-11-29"
 ],
 "wine-library/weingut-donnhoff-tonschiefer-riesling-trocken/": [
-"f26697dd1d9061b9",
-"2026-11-29"
+"01265edaeb409388",
+"2026-11-30"
 ],
 "wine-library/weingut-dr-burklin-wolf-wachenheimer-riesling/": [
 "60b91bb7e39a4770",
@@ -6596,8 +6612,8 @@
 "2026-11-29"
 ],
 "wine-library/weingut-horst-sauer-escherndorf-lump-silvaner-trocken/": [
-"a9414ac78dded520",
-"2026-11-29"
+"cc3a79f4c5e82c33",
+"2026-11-30"
 ],
 "wine-library/weingut-keller-von-der-fels-riesling/": [
 "b99b8d6461adda7b",
