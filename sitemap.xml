@@ -1143,9 +1143,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/chateaubriand/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/d/chateaubriand-sliced-beef-fillet-festive-table.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/cheese-and-onion-pie/</loc>
@@ -1455,9 +1456,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/fish-and-chips/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/d/fish-and-chips-lemon-wedge-plate.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/fish-pie/</loc>
@@ -1491,9 +1493,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/glazed-ham/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/d/glazed-ham-scored-festive-holiday-spread.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/gnocchi-with-sage-butter/</loc>
@@ -1816,9 +1819,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/oysters/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/d/fresh-oysters-on-ice-glass-bowl.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/pad-thai/</loc>
@@ -1937,9 +1941,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/pizza/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/d/homemade-pizza-basil-cherry-tomatoes-mozzarella.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/ploughmans-lunch/</loc>
@@ -2063,15 +2068,17 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/roast-beef-and-yorkshire-pudding/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/d/roast-beef-yorkshire-pudding-sunday-dinner.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/roast-chicken/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/d/whole-roast-chicken-fresh-herbs-dish.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/roast-goose/</loc>
@@ -2105,9 +2112,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/roast-turkey/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/d/roast-turkey-oranges-rosemary-christmas-platter.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/roasted-cauliflower-steaks/</loc>
@@ -2165,9 +2173,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/seafood-paella/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/d/seafood-paella-mussels-prawns-large-pan.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/seafood-risotto/</loc>
@@ -2243,9 +2252,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/spaghetti-carbonara/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/d/spaghetti-carbonara-guanciale-pecorino-plate.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/spaghetti-puttanesca/</loc>
@@ -2291,9 +2301,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/steak/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/d/steak-dinner-sauce-broccolini-white-plate.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/sticky-toffee-pudding/</loc>
@@ -2375,9 +2386,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/tiramisu/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/d/tiramisu-cocoa-ladyfinger-glass-dessert.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/toad-in-the-hole/</loc>
