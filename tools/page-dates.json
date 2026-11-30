@@ -1,6 +1,6 @@
 {
 "about/": [
-"cfe7430fb38e7569",
+"339a2149c99c5170",
 "2026-11-30"
 ],
 "careers/": [
@@ -16,7 +16,7 @@
 "2026-11-29"
 ],
 "careers/how-to-pass-sommelier-service-exam-champagne-decanting/": [
-"804f587faf195bc9",
+"7691ae8d6bdc44d8",
 "2026-11-30"
 ],
 "careers/sommelier-qualifications-cms-vs-wset/": [
@@ -24,16 +24,16 @@
 "2026-11-29"
 ],
 "cocktails/": [
-"928da0da89155af9",
-"2026-11-29"
+"b9777ec025cfcf4d",
+"2026-11-30"
 ],
 "cocktails/absinthe-drip/": [
 "42bb95925119a683",
 "2026-11-29"
 ],
 "cocktails/adonis/": [
-"0d2e0107555213a0",
-"2026-11-29"
+"c1e4f4dad1f14e4f",
+"2026-11-30"
 ],
 "cocktails/americano/": [
 "3aac55623e64e378",
@@ -44,16 +44,16 @@
 "2026-11-29"
 ],
 "cocktails/aviation/": [
-"9c49321346113f1c",
-"2026-11-29"
+"543c828df70c6609",
+"2026-11-30"
 ],
 "cocktails/batanga/": [
 "d524e030797220f2",
 "2026-11-29"
 ],
 "cocktails/bees-knees/": [
-"22feb6321e912c75",
-"2026-11-29"
+"df43b96ba3fc3246",
+"2026-11-30"
 ],
 "cocktails/bellini/": [
 "eda642817b51df10",
@@ -72,16 +72,16 @@
 "2026-11-29"
 ],
 "cocktails/bobby-burns/": [
-"15d1082c88ec71bb",
-"2026-11-29"
+"bfb18494907317be",
+"2026-11-30"
 ],
 "cocktails/boulevardier/": [
 "308e728d71458494",
 "2026-11-29"
 ],
 "cocktails/bramble/": [
-"1fb378058f5d5cb0",
-"2026-11-29"
+"7054d60dc58ce4f5",
+"2026-11-30"
 ],
 "cocktails/brandy-alexander/": [
 "b833aa0e8dcf50d6",
@@ -92,8 +92,8 @@
 "2026-11-29"
 ],
 "cocktails/bronx/": [
-"49caf9bd9344dbc4",
-"2026-11-29"
+"5744257109a95506",
+"2026-11-30"
 ],
 "cocktails/caipirinha/": [
 "e572f0aea91e0802",
@@ -104,12 +104,12 @@
 "2026-11-29"
 ],
 "cocktails/clover-club/": [
-"e6d99f3bb7e2daa6",
-"2026-11-29"
+"fd18e14468984673",
+"2026-11-30"
 ],
 "cocktails/corpse-reviver-no-2/": [
-"c2230161e5fbd0e7",
-"2026-11-29"
+"d93e586d5e6ee961",
+"2026-11-30"
 ],
 "cocktails/cosmopolitan/": [
 "b075be9b788a40fd",
@@ -128,44 +128,44 @@
 "2026-11-29"
 ],
 "cocktails/dry-martini/": [
-"df482270969dec75",
-"2026-11-29"
+"a59c71b44cc619b7",
+"2026-11-30"
 ],
 "cocktails/el-presidente/": [
-"0a45a6cbf9fa685e",
-"2026-11-29"
+"c606fece00564351",
+"2026-11-30"
 ],
 "cocktails/espresso-martini/": [
 "af0ced2cbedc02c9",
 "2026-11-29"
 ],
 "cocktails/french-75/": [
-"214b452372797c83",
-"2026-11-29"
+"25054bc3b5169062",
+"2026-11-30"
 ],
 "cocktails/gimlet/": [
-"7d4c523653b03978",
-"2026-11-29"
+"a4b6f796d3325e90",
+"2026-11-30"
 ],
 "cocktails/gin-and-tonic/": [
-"32051773390be266",
-"2026-11-29"
+"9c0a0a8ed124bad8",
+"2026-11-30"
 ],
 "cocktails/gin-basil-smash/": [
-"2b8a3b7f6bade1b5",
-"2026-11-29"
+"dcbd7849c73039fd",
+"2026-11-30"
 ],
 "cocktails/gin-fizz/": [
-"a3b5e44aa08d8767",
-"2026-11-29"
+"ec3bc7e253e7feec",
+"2026-11-30"
 ],
 "cocktails/gold-rush/": [
-"a676b62487950818",
-"2026-11-29"
+"87e480ad2986243c",
+"2026-11-30"
 ],
 "cocktails/hanky-panky/": [
-"427ea998ffef9c0a",
-"2026-11-29"
+"5451e25f7f8cad79",
+"2026-11-30"
 ],
 "cocktails/hemingway-daiquiri/": [
 "de746dd5757af78a",
@@ -196,8 +196,8 @@
 "2026-11-29"
 ],
 "cocktails/last-word/": [
-"26afaed652f20d94",
-"2026-11-29"
+"aceca3ae1425d81a",
+"2026-11-30"
 ],
 "cocktails/mai-tai/": [
 "b3d93404205e022c",
@@ -212,8 +212,8 @@
 "2026-11-29"
 ],
 "cocktails/martinez/": [
-"9f6934c7bf39d30d",
-"2026-11-29"
+"7fd0450cd300b762",
+"2026-11-30"
 ],
 "cocktails/mary-pickford/": [
 "768b0b0f656b5604",
@@ -227,6 +227,10 @@
 "d6636a5ea9638aa5",
 "2026-11-29"
 ],
+"cocktails/monkey-gland/": [
+"3b4a17f2523f4b13",
+"2026-11-30"
+],
 "cocktails/moscow-mule/": [
 "d47ffb1e577a5ae8",
 "2026-11-29"
@@ -236,8 +240,8 @@
 "2026-11-29"
 ],
 "cocktails/negroni/": [
-"a585d845d731b5f6",
-"2026-11-29"
+"a205079c788bae59",
+"2026-11-30"
 ],
 "cocktails/oaxaca-old-fashioned/": [
 "338f3e8ba1cadab3",
@@ -252,8 +256,8 @@
 "2026-11-29"
 ],
 "cocktails/paper-plane/": [
-"8fc8278aeaded175",
-"2026-11-29"
+"84248875c9ea1738",
+"2026-11-30"
 ],
 "cocktails/penicillin/": [
 "bf12d84e70c2d937",
@@ -276,8 +280,8 @@
 "2026-11-29"
 ],
 "cocktails/ramos-gin-fizz/": [
-"f87bdee367897a57",
-"2026-11-29"
+"57b886bf955cca55",
+"2026-11-30"
 ],
 "cocktails/rob-roy/": [
 "5ce1cb81d150ec5a",
@@ -300,12 +304,12 @@
 "2026-11-29"
 ],
 "cocktails/singapore-sling/": [
-"dfe3f76974db2881",
-"2026-11-29"
+"bf97677f1a53b7c1",
+"2026-11-30"
 ],
 "cocktails/southside/": [
-"cbca771f23e96eda",
-"2026-11-29"
+"66ffc9da08fbbef1",
+"2026-11-30"
 ],
 "cocktails/stinger/": [
 "f6d7e91f52867887",
@@ -320,8 +324,8 @@
 "2026-11-29"
 ],
 "cocktails/tom-collins/": [
-"041adf7b8530a1b4",
-"2026-11-29"
+"55eba6b42ea5072a",
+"2026-11-30"
 ],
 "cocktails/tommys-margarita/": [
 "e50269061a4bacf4",
@@ -332,8 +336,8 @@
 "2026-11-29"
 ],
 "cocktails/vesper/": [
-"3bfe3e05abda9ea2",
-"2026-11-29"
+"59471f46c33a8f16",
+"2026-11-30"
 ],
 "cocktails/vieux-carre/": [
 "75496d34c70fd1e2",
@@ -348,8 +352,8 @@
 "2026-11-29"
 ],
 "cocktails/white-lady/": [
-"eb22c0c54aeaee39",
-"2026-11-29"
+"de86197993ce7650",
+"2026-11-30"
 ],
 "cocktails/white-russian/": [
 "4def42aeeb6d3a18",
@@ -3208,8 +3212,8 @@
 "2026-11-29"
 ],
 "spirits/": [
-"bd3db946b03f4276",
-"2026-11-29"
+"47406d84757060d0",
+"2026-11-30"
 ],
 "spirits/armagnac/": [
 "931ba79c77b0d0c6",
@@ -3316,8 +3320,8 @@
 "2026-11-29"
 ],
 "spirits/kentucky/": [
-"a29699a65703eeac",
-"2026-11-29"
+"604c8105eb1206d6",
+"2026-11-30"
 ],
 "spirits/lebanon/": [
 "48fa2ae8172b7374",
@@ -3328,8 +3332,8 @@
 "2026-11-29"
 ],
 "spirits/london/": [
-"545f2fc38ea66b3e",
-"2026-11-29"
+"ef73761102593139",
+"2026-11-30"
 ],
 "spirits/lowlands/": [
 "ee695429228e35e3",
@@ -3376,8 +3380,8 @@
 "2026-11-29"
 ],
 "spirits/speyside/": [
-"147f174e9e152861",
-"2026-11-29"
+"4b1ba4a8481fc168",
+"2026-11-30"
 ],
 "spirits/sweden/": [
 "cfb65c6d0f652c3b",
@@ -3392,8 +3396,8 @@
 "2026-11-29"
 ],
 "spirits/tennessee/": [
-"775d7d24ffebf27c",
-"2026-11-29"
+"55f609957a4b416a",
+"2026-11-30"
 ],
 "spirits/trinidad-and-tobago/": [
 "1ad64621923e9b60",
