@@ -1464,7 +1464,7 @@
 "2026-11-30"
 ],
 "grapes/bacchus/": [
-"df4a37edd9a0ae11",
+"9dd7211381eef6ea",
 "2026-11-30"
 ],
 "grapes/baco-noir/": [
@@ -1516,8 +1516,8 @@
 "2026-11-29"
 ],
 "grapes/cannonau/": [
-"1451e0180eb25820",
-"2026-11-29"
+"da32b2aec334261b",
+"2026-11-30"
 ],
 "grapes/cap-classique/": [
 "3f3a5595a8acc972",
@@ -1560,7 +1560,7 @@
 "2026-11-29"
 ],
 "grapes/chardonnay/": [
-"8d4a69f22a9f220b",
+"f7891856d441820f",
 "2026-11-30"
 ],
 "grapes/chasselas/": [
@@ -1572,8 +1572,8 @@
 "2026-11-29"
 ],
 "grapes/ciliegiolo/": [
-"66d75846e6c631c7",
-"2026-11-29"
+"dfa4bb4cfb52d315",
+"2026-11-30"
 ],
 "grapes/cinsault/": [
 "626d6dbad700b7ba",
@@ -1608,8 +1608,8 @@
 "2026-11-30"
 ],
 "grapes/dolcetto/": [
-"6d9429164a8bb07b",
-"2026-11-29"
+"9d6a6001dfc8d4d2",
+"2026-11-30"
 ],
 "grapes/dornfelder/": [
 "fe6e13aaa0e73775",
@@ -1672,8 +1672,8 @@
 "2026-11-29"
 ],
 "grapes/freisa/": [
-"ead694a4e4318a49",
-"2026-11-29"
+"c05c6fd5254279ae",
+"2026-11-30"
 ],
 "grapes/friulano/": [
 "18a3b2018e65a309",
@@ -1716,8 +1716,8 @@
 "2026-11-29"
 ],
 "grapes/grechetto/": [
-"33153026a0be6cc7",
-"2026-11-29"
+"2b934805cfd0f369",
+"2026-11-30"
 ],
 "grapes/greco/": [
 "f9249b336a58e180",
@@ -1796,8 +1796,8 @@
 "2026-11-29"
 ],
 "grapes/lambrusco/": [
-"bfd6d06f052a2c04",
-"2026-11-29"
+"e5928ef3e5182d93",
+"2026-11-30"
 ],
 "grapes/limnio/": [
 "a7461df73747a4e2",
@@ -1916,8 +1916,8 @@
 "2026-11-29"
 ],
 "grapes/negroamaro/": [
-"c8ae493c74925a1c",
-"2026-11-29"
+"4921ba84ba26d83c",
+"2026-11-30"
 ],
 "grapes/nerello-cappuccio/": [
 "005dd8d2df409213",
@@ -1952,7 +1952,7 @@
 "2026-11-30"
 ],
 "grapes/ortega/": [
-"862f12f50e27ff2f",
+"049e4e33a9a08bb6",
 "2026-11-30"
 ],
 "grapes/pais/": [
@@ -2012,23 +2012,23 @@
 "2026-11-29"
 ],
 "grapes/pinot-blanc/": [
-"a8778768e641ff2b",
-"2026-11-29"
+"4a758917658145ac",
+"2026-11-30"
 ],
 "grapes/pinot-grigio/": [
-"5f572388482a586a",
+"899935355c95f503",
 "2026-11-30"
 ],
 "grapes/pinot-meunier/": [
-"c76c8b4f81a05e70",
+"659bfe761b48a1c8",
 "2026-11-30"
 ],
 "grapes/pinot-noir-precoce/": [
-"64d0964766d1242a",
+"5f9d3844e5d84ce3",
 "2026-11-30"
 ],
 "grapes/pinot-noir/": [
-"8508fc869d840f3e",
+"ad6a93b596d8a3fb",
 "2026-11-30"
 ],
 "grapes/pinotage/": [
@@ -2252,8 +2252,8 @@
 "2026-11-30"
 ],
 "grapes/trebbiano/": [
-"4508e12f529a2584",
-"2026-11-29"
+"d6a7cb797830f9ee",
+"2026-11-30"
 ],
 "grapes/treixadura/": [
 "6275559df5c49c9f",
@@ -2288,8 +2288,8 @@
 "2026-11-29"
 ],
 "grapes/vermentino/": [
-"a0658edf5fa687dc",
-"2026-11-29"
+"e0ffca21c3fa34f3",
+"2026-11-30"
 ],
 "grapes/vernaccia/": [
 "bfa59e7ab271f788",
@@ -2316,8 +2316,8 @@
 "2026-11-30"
 ],
 "grapes/welschriesling/": [
-"c171aec53a0d7405",
-"2026-11-29"
+"f1ac882caf0e6cbe",
+"2026-11-30"
 ],
 "grapes/xarello/": [
 "5092d5eee9ae2cbc",
@@ -2400,8 +2400,8 @@
 "2026-11-29"
 ],
 "regions/aosta-valley/": [
-"419cd4ca6734c764",
-"2026-11-29"
+"4f8491b6a8b34c1e",
+"2026-11-30"
 ],
 "regions/arabako-txakolina/": [
 "48aeeec363408bf3",
@@ -2612,8 +2612,8 @@
 "2026-11-29"
 ],
 "regions/emilia-romagna/": [
-"d31102162b50c0b3",
-"2026-11-29"
+"d36cf2ab948a09dc",
+"2026-11-30"
 ],
 "regions/emporda/": [
 "ba22041fdc7cbd02",
@@ -2924,7 +2924,7 @@
 "2026-11-29"
 ],
 "regions/piedmont/": [
-"3e1b236e54b6dcdb",
+"5824e5dad4099fbc",
 "2026-11-30"
 ],
 "regions/pla-de-bages/": [
@@ -2944,8 +2944,8 @@
 "2026-11-29"
 ],
 "regions/puglia/": [
-"aba7ebbfcaaf5ba4",
-"2026-11-29"
+"357f8f7322dcd28b",
+"2026-11-30"
 ],
 "regions/rheingau/": [
 "4579a37481ee109e",
@@ -3012,8 +3012,8 @@
 "2026-11-29"
 ],
 "regions/sardinia/": [
-"ee11d831720b239f",
-"2026-11-29"
+"cbdd8b57512bd051",
+"2026-11-30"
 ],
 "regions/savoie/": [
 "a4d20e07e4c42797",
@@ -3104,8 +3104,8 @@
 "2026-11-29"
 ],
 "regions/tuscany/": [
-"341ac364366587dd",
-"2026-11-29"
+"58e7584662b1baa2",
+"2026-11-30"
 ],
 "regions/ucles/": [
 "9dee831a79e6f4fd",
@@ -3720,7 +3720,7 @@
 "2026-11-29"
 ],
 "wine-library/black-chalk-wild-rose/": [
-"0b7bc0423c0fe2d3",
+"bac39ac7cee300b0",
 "2026-11-30"
 ],
 "wine-library/blandys-10-year-old-malmsey-madeira/": [
@@ -4112,11 +4112,11 @@
 "2026-11-29"
 ],
 "wine-library/chapel-down-bacchus/": [
-"6f635042d499bb82",
+"f42c18511150c5a3",
 "2026-11-30"
 ],
 "wine-library/chapel-down-kits-coty-coeur-de-cuvee/": [
-"745fa0646dccf236",
+"b1b69dacfa244390",
 "2026-11-30"
 ],
 "wine-library/charles-heidsieck-blanc-de-blancs/": [
@@ -4504,7 +4504,7 @@
 "2026-11-29"
 ],
 "wine-library/davenport-diamond-fields-pinot-noir/": [
-"e43a5c271477579f",
+"2903f594a82c339d",
 "2026-11-30"
 ],
 "wine-library/de-bortoli-yarra-valley-estate-grown-chardonnay/": [
@@ -5204,7 +5204,7 @@
 "2026-11-29"
 ],
 "wine-library/exton-park-blanc-de-blancs-brut/": [
-"90617711e38cd58e",
+"d86e5ef454e1845e",
 "2026-11-30"
 ],
 "wine-library/f-x-pichler-gruner-veltliner-ried-klostersatz/": [
@@ -5392,11 +5392,11 @@
 "2026-11-29"
 ],
 "wine-library/gusbourne-blanc-de-blancs/": [
-"85418ca0510997c4",
+"2c223d058e217a2f",
 "2026-11-30"
 ],
 "wine-library/hambledon-vineyard-classic-cuvee/": [
-"dcf85bea60dfc434",
+"81912813f7d2ee48",
 "2026-11-30"
 ],
 "wine-library/hamilton-russell-vineyards-pinot-noir/": [
@@ -5412,7 +5412,7 @@
 "2026-11-29"
 ],
 "wine-library/hattingley-valley-classic-reserve/": [
-"5522db53efcc8af1",
+"f492c77390750939",
 "2026-11-30"
 ],
 "wine-library/hatzidakis-assyrtiko-de-mylos/": [
@@ -5680,11 +5680,11 @@
 "2026-11-29"
 ],
 "wine-library/louis-pommery-england-brut-rose/": [
-"f8a8da5e3d95e43c",
+"3f01e80bcd543496",
 "2026-11-30"
 ],
 "wine-library/louis-pommery-england-brut/": [
-"9a8ce35c80dccaab",
+"877b1ea6b22c242e",
 "2026-11-30"
 ],
 "wine-library/louis-roederer-blanc-de-blancs/": [
@@ -6220,7 +6220,7 @@
 "2026-11-29"
 ],
 "wine-library/renegade-urban-winery-jamie-bacchus-nat-fizz/": [
-"448721b180aaabc7",
+"26db66aca7159d0e",
 "2026-11-30"
 ],
 "wine-library/renegade-urban-winery-sherika/": [
@@ -6352,7 +6352,7 @@
 "2026-11-29"
 ],
 "wine-library/simpsons-wine-estate-q-class-pinot-noir/": [
-"806af8a570afe2c5",
+"9b5f0c9289842574",
 "2026-11-30"
 ],
 "wine-library/specogna-pinot-grigio-ramato/": [
@@ -6700,11 +6700,11 @@
 "2026-11-30"
 ],
 "wine-library/westwell-ortega/": [
-"3517763a491542ef",
+"2cc39538213d8632",
 "2026-11-30"
 ],
 "wine-library/white-castle-vineyard-pinot-noir-precoce/": [
-"c2deff95a7ee077c",
+"c6605472cae95c0e",
 "2026-11-30"
 ],
 "wine-library/william-fevre-chablis-grand-cru-bougros/": [
