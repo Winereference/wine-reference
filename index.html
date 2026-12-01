@@ -211,6 +211,8 @@ section.lkd>*:not(h2):not(.gate){display:none!important}
 </style>
 <style>
 /* SUGGESTIONS PACK 2026-11-15 */
+/* Map country zoom (suggestion 2026-11-17-3) */
+#minfo #mzo{margin-left:6px;vertical-align:baseline}
 /* Written tasting note (suggestion 2026-11-17-2) */
 .tnw{margin:10px 0 14px;padding:14px 16px;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:12px;background:var(--chip)}.tnw p{margin:0 0 8px;line-height:1.6}.tnw .tnh{font:600 12px Inter,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}.tnw .tnn{font:600 20px "Cormorant Garamond",Georgia,serif;margin-bottom:6px;color:var(--text)}.tnw .tne{color:var(--muted);font-size:14px}.tnw .chips{margin:6px 0 0}.tnw .tnm{font-size:13px;color:var(--muted);margin:6px 0 0;min-height:1em}.tnw .tnh2{margin:16px -16px -14px;padding:10px 16px 0;border-top:1px solid var(--line);color:var(--muted);background:var(--surface);border-radius:0 0 12px 12px;padding-bottom:6px}
 /* Glossary term links (suggestion 2026-11-15-3) */
@@ -4197,13 +4199,19 @@ $('mchips').onclick=e=>{const t=e.target.dataset.m;if(!t)return;mc=t;ms=null;mcy
 $('mctry').onclick=e=>{const b=e.target.closest("[data-k]");if(!b)return;const k=b.dataset.k;mcy=(k==mcy&&k)?"":k;ms=null;drawM()};
 $('wmap').onclick=e=>{const k=e.target.closest("[data-n]");if(k)selM(k.dataset.n)};
 $('mlist').onclick=e=>{if(e.target.dataset.n)selM(e.target.dataset.n)};
-$('minfo').onclick=e=>{if(e.target.id=="goR")goR(ms)};
+$('minfo').onclick=e=>{if(e.target.id=="goR")goR(ms);if(e.target.id=="mzo"){mcy="";ms=null;drawM()}};
 function selM(n){ms=n;const g=R.find(x=>x[0]==n);if(g)mcy=g[1];drawM()}
 function goR(n){const g=R.find(x=>x[0]==n);Xc=g[1];Xr=n;Xs="";$('rq').value="";drawR();location.hash="regions";setTimeout(()=>$('rbody').scrollIntoView({behavior:"smooth",block:"start"}),60)}
 function drawM(){
-const v=VB[mc],w=v[1]-v[0],h=v[3]-v[2],r=w/80,svg=$('wmap'),all=mv(),ct=[...new Set(all.map(g=>g[1]))];
+const V0=VB[mc],svg=$('wmap'),all=mv(),ct=[...new Set(all.map(g=>g[1]))];
 if(ct.length==1)mcy=ct[0];if(mcy&&!ct.includes(mcy))mcy="";
 const rs=mcy?all.filter(g=>g[1]==mcy):[];
+// Country zoom (suggestion 2026-11-17-3): fit the view to the chosen country's dots, keeping the continent's shape
+let v=V0;if(rs.length){const la=rs.map(g=>LL[g[0]][0]),lo=rs.map(g=>LL[g[0]][1]),x0=Math.min(...lo),x1=Math.max(...lo),y0=Math.min(...la),y1=Math.max(...la),W0=V0[1]-V0[0],H0=V0[3]-V0[2],A=W0/H0;
+let cw=Math.max(x1-x0,3)*1.3+1.2,ch=Math.max(y1-y0,2)*1.3+1.2;if(cw/ch<A)cw=ch*A;else ch=cw/A;if(cw>W0){cw=W0;ch=H0}
+const cx=Math.min(Math.max((x0+x1)/2,V0[0]+cw/2),V0[1]-cw/2),cy=Math.min(Math.max((y0+y1)/2,V0[2]+ch/2),V0[3]-ch/2);v=[cx-cw/2,cx+cw/2,cy-ch/2,cy+ch/2]}
+const zm=v!==V0,w=v[1]-v[0],h=v[3]-v[2],r=w/(zm?90:80);
+svg.classList.toggle("zm",zm);svg.setAttribute("aria-label",zm?"Map of wine regions in "+mcy:"Map of wine regions");
 $('mctry').innerHTML=(ct.length>1?`<button class="chip${mcy?"":" on"}" data-k="">All</button>`:"")+ct.map(c=>`<button class="chip${c==mcy?" on":""}" data-k="${c}">${c} <small style="opacity:.7">${all.filter(g=>g[1]==c).length}</small></button>`).join("");
 $('mrtl').style.display=mcy?"":"none";
 [...$('mchips').children].forEach(c=>c.classList.toggle('on',c.dataset.m==mc));
@@ -4214,7 +4222,7 @@ if(ms&&LL[ms]){const l=LL[ms];o+=`<text x="${l[1]}" y="${-l[0]-r*3.2}" text-anch
 svg.innerHTML=o;
 $('mlist').innerHTML=rs.map(g=>`<button class="chip${g[0]==ms?" on":""}" data-n="${g[0]}">${g[0]}</button>`).join("");
 const g=R.find(x=>x[0]==ms);
-$('minfo').innerHTML=g?`${phx(g[0])}<h3>${g[0]}</h3><div class="meta">${g[1]}</div><p><b>Key grapes:</b> ${lkg(g[3])}</p><p>${g[4]}</p><button class="chip on" id="goR">View region card ↓</button>`:(mcy?`Tap a region in ${mcy} to see its grapes and style. ${rs.length} region${rs.length==1?"":"s"}.`:`Choose a country to see its regions. ${ct.length} countries and ${all.length} regions in ${mc}.`);
+$('minfo').innerHTML=g?`${phx(g[0])}<h3>${g[0]}</h3><div class="meta">${g[1]}</div><p><b>Key grapes:</b> ${lkg(g[3])}</p><p>${g[4]}</p><button class="chip on" id="goR">View region card ↓</button>`:(mcy?`Zoomed in on ${mcy}: tap a region to see its grapes and style. ${rs.length} region${rs.length==1?"":"s"}.${ct.length>1?` <button class="chip" id="mzo">Show all of ${mc}</button>`:""}`:`Choose a country to see its regions. ${ct.length} countries and ${all.length} regions in ${mc}.`);
 }
 drawM();
 let sc=0,tot=0,st=0,cq;
