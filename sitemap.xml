@@ -415,7 +415,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2627,7 +2627,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/bacchus/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/bacchus-grape-rheinhessen-vineyard-sunrise-germany.webp</image:loc></image:image>
@@ -3746,7 +3746,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/rondo/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4605,7 +4605,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/essex/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/essex-dedham-vale-fields-church-tower-england.webp</image:loc></image:image>
@@ -5361,7 +5361,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/sussex/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/sussex-seven-sisters-chalk-cliffs-england.webp</image:loc></image:image>
@@ -5570,7 +5570,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/wales/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/wales-usk-valley-misty-sunrise-monmouthshire.webp</image:loc></image:image>
@@ -6251,6 +6251,13 @@
     <image:image><image:loc>https://thewinereference.co.uk/img/p/getaria-green-hills-basque-coast-spain.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://thewinereference.co.uk/wine-library/ancre-hill-estates-blanc-de-noirs/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/wales-usk-valley-misty-sunrise-monmouthshire.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://thewinereference.co.uk/wine-library/andre-and-michel-quenard-chignin-bergeron-les-terrasses/</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
@@ -6874,6 +6881,13 @@
     <image:image><image:loc>https://thewinereference.co.uk/img/p/champagne-vineyards-ay-autumn-france.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://thewinereference.co.uk/wine-library/bolney-wine-estate-lychgate-red/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/sussex-seven-sisters-chalk-cliffs-england.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://thewinereference.co.uk/wine-library/bond-melbury/</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
@@ -7151,7 +7165,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/chapel-down-bacchus/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/kent-white-chalk-cliffs-coast-england.webp</image:loc></image:image>
@@ -7831,6 +7845,13 @@
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/lazio-frascati-castelli-romani-sunset-italy.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://thewinereference.co.uk/wine-library/danbury-ridge-chardonnay/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/essex-dedham-vale-fields-church-tower-england.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/danbury-ridge-pinot-noir/</loc>
@@ -10033,6 +10054,13 @@
     <image:image><image:loc>https://thewinereference.co.uk/img/p/jerez-sherry-white-grapes-on-vine-spain.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://thewinereference.co.uk/wine-library/lyme-bay-winery-bacchus/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/essex-dedham-vale-fields-church-tower-england.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://thewinereference.co.uk/wine-library/lyme-bay-winery-classic-cuvee/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
@@ -10365,6 +10393,13 @@
   <url>
     <loc>https://thewinereference.co.uk/wine-library/nyetimber-1086-rose-prestige-cuvee/</loc>
     <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/sussex-seven-sisters-chalk-cliffs-england.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://thewinereference.co.uk/wine-library/nyetimber-blanc-de-blancs/</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/sussex-seven-sisters-chalk-cliffs-england.webp</image:loc></image:image>
@@ -10887,7 +10922,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/renegade-urban-winery-jamie-bacchus-nat-fizz/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -10899,7 +10934,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/renegade-urban-winery-sherika/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -11730,7 +11765,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/white-castle-vineyard-pinot-noir-precoce/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/wales-usk-valley-misty-sunrise-monmouthshire.webp</image:loc></image:image>

@@ -1,6 +1,6 @@
 {
 "about/": [
-"c2e1d9d6de946a76",
+"98946da6bfe9bdb6",
 "2026-12-01"
 ],
 "careers/": [
@@ -368,7 +368,7 @@
 "2026-11-29"
 ],
 "english-wine/": [
-"437c5af4f766f713",
+"cbbbfbac8f1e7e2b",
 "2026-12-01"
 ],
 "food-pairing/": [
@@ -448,7 +448,7 @@
 "2026-12-01"
 ],
 "food-pairing/beef-wellington/": [
-"7a66947e6cccf26f",
+"4ae6af2f0f1d66d9",
 "2026-12-01"
 ],
 "food-pairing/bibimbap/": [
@@ -532,7 +532,7 @@
 "2026-12-01"
 ],
 "food-pairing/cheese-board/": [
-"a9a63b894b242a61",
+"1b2f32c264289f89",
 "2026-12-01"
 ],
 "food-pairing/cheese-fondue/": [
@@ -872,7 +872,7 @@
 "2026-11-29"
 ],
 "food-pairing/lasagne/": [
-"bfa84fd198d48a8f",
+"cffc70ad737a2a10",
 "2026-12-01"
 ],
 "food-pairing/leek-and-potato-soup/": [
@@ -920,7 +920,7 @@
 "2026-12-01"
 ],
 "food-pairing/moules-marinieres/": [
-"83d96c4812c6a938",
+"16fcb85340a339c3",
 "2026-12-01"
 ],
 "food-pairing/moussaka/": [
@@ -1064,7 +1064,7 @@
 "2026-11-29"
 ],
 "food-pairing/poached-pears-in-red-wine/": [
-"dcfaae6a7ed061b1",
+"568234ea0044166b",
 "2026-12-01"
 ],
 "food-pairing/porchetta/": [
@@ -1116,7 +1116,7 @@
 "2026-12-01"
 ],
 "food-pairing/rack-of-lamb/": [
-"5f98ac47b99a8be2",
+"f3e9c6e421e6a728",
 "2026-12-01"
 ],
 "food-pairing/raclette/": [
@@ -1476,8 +1476,8 @@
 "2026-12-01"
 ],
 "grapes/bacchus/": [
-"9dd7211381eef6ea",
-"2026-11-30"
+"1b875049e4f70612",
+"2026-12-01"
 ],
 "grapes/baco-noir/": [
 "ca1137413319274f",
@@ -1576,7 +1576,7 @@
 "2026-12-01"
 ],
 "grapes/chardonnay/": [
-"af4d97599cdd5da3",
+"c0a5d60b2acbbcdf",
 "2026-12-01"
 ],
 "grapes/chasselas/": [
@@ -2056,7 +2056,7 @@
 "2026-11-30"
 ],
 "grapes/pinot-noir/": [
-"e34c03ec479c7792",
+"2718b2c1db48c376",
 "2026-12-01"
 ],
 "grapes/pinotage/": [
@@ -2136,8 +2136,8 @@
 "2026-12-01"
 ],
 "grapes/rondo/": [
-"34c27a29457d37d9",
-"2026-11-29"
+"d4f1b6f5a23cd1b7",
+"2026-12-01"
 ],
 "grapes/roter-veltliner/": [
 "438ed4f0dfecd2c3",
@@ -2168,7 +2168,7 @@
 "2026-11-30"
 ],
 "grapes/sauvignon-blanc/": [
-"acb82aea5e15b915",
+"e7ab0d6b145cc509",
 "2026-12-01"
 ],
 "grapes/sauvignon-gris/": [
@@ -2660,8 +2660,8 @@
 "2026-11-29"
 ],
 "regions/essex/": [
-"25e62d73fe2554e7",
-"2026-11-30"
+"f502f515ef1635fd",
+"2026-12-01"
 ],
 "regions/finger-lakes/": [
 "6f3438b36473951d",
@@ -3104,8 +3104,8 @@
 "2026-11-29"
 ],
 "regions/sussex/": [
-"297bcf34956b5433",
-"2026-11-29"
+"57a18c827e870b7e",
+"2026-12-01"
 ],
 "regions/swartland/": [
 "c29f456229bcf64f",
@@ -3228,8 +3228,8 @@
 "2026-11-30"
 ],
 "regions/wales/": [
-"df840b8c0884ba79",
-"2026-11-30"
+"f889a6bf955feb01",
+"2026-12-01"
 ],
 "regions/washington-state/": [
 "d2b50a2c02c9cf1b",
@@ -3544,8 +3544,8 @@
 "2026-11-29"
 ],
 "wine-library/": [
-"98204b79afa8af76",
-"2026-11-30"
+"1132bbcda1329f7d",
+"2026-12-01"
 ],
 "wine-library/a-a-badenhorst-kalmoesfontein-white/": [
 "d401d12a59c96948",
@@ -3642,6 +3642,10 @@
 "wine-library/ameztoi-rubentis/": [
 "8993390400e6464e",
 "2026-11-29"
+],
+"wine-library/ancre-hill-estates-blanc-de-noirs/": [
+"93e60e306b866cac",
+"2026-12-01"
 ],
 "wine-library/andre-and-michel-quenard-chignin-bergeron-les-terrasses/": [
 "cb26a36068c14792",
@@ -4011,6 +4015,10 @@
 "611d2604b60b8ffb",
 "2026-12-01"
 ],
+"wine-library/bolney-wine-estate-lychgate-red/": [
+"6f839c749ea0a29e",
+"2026-12-01"
+],
 "wine-library/bond-melbury/": [
 "7092abf7f4ba45a7",
 "2026-11-30"
@@ -4172,8 +4180,8 @@
 "2026-12-01"
 ],
 "wine-library/chapel-down-bacchus/": [
-"f42c18511150c5a3",
-"2026-11-30"
+"e8132aefa21142f4",
+"2026-12-01"
 ],
 "wine-library/chapel-down-kits-coty-coeur-de-cuvee/": [
 "d9cec58f405a11f5",
@@ -4563,8 +4571,12 @@
 "e4942c2998beed26",
 "2026-11-29"
 ],
+"wine-library/danbury-ridge-chardonnay/": [
+"221c70084b72227e",
+"2026-12-01"
+],
 "wine-library/danbury-ridge-pinot-noir/": [
-"340aa6c8882a982c",
+"0356b7be577ad79e",
 "2026-12-01"
 ],
 "wine-library/daniel-ramos-zerberos-llano-toledo/": [
@@ -5835,6 +5847,10 @@
 "ab057de358d7e7df",
 "2026-11-29"
 ],
+"wine-library/lyme-bay-winery-bacchus/": [
+"f9d89d2722e0c5c3",
+"2026-12-01"
+],
 "wine-library/lyme-bay-winery-classic-cuvee/": [
 "00c8755396b993e7",
 "2026-12-01"
@@ -6030,6 +6046,10 @@
 "wine-library/nyetimber-1086-rose-prestige-cuvee/": [
 "f6f97e4655b191d2",
 "2026-11-30"
+],
+"wine-library/nyetimber-blanc-de-blancs/": [
+"71145e7f5cbe6edf",
+"2026-12-01"
 ],
 "wine-library/odfjell-orzada-carignan/": [
 "46bd7abe9113da53",
@@ -6332,16 +6352,16 @@
 "2026-12-01"
 ],
 "wine-library/renegade-urban-winery-jamie-bacchus-nat-fizz/": [
-"5a3e1e8384e84140",
-"2026-11-30"
+"57ee2ecbc7d4ea52",
+"2026-12-01"
 ],
 "wine-library/renegade-urban-winery-oxo-sauvignon-blanc/": [
 "a920a529bbeb1892",
 "2026-12-01"
 ],
 "wine-library/renegade-urban-winery-sherika/": [
-"47b87296a98f4cf8",
-"2026-11-30"
+"d4c764ae16c2bdb9",
+"2026-12-01"
 ],
 "wine-library/restless-river-chardonnay/": [
 "2999098efc70a9b4",
@@ -6824,8 +6844,8 @@
 "2026-11-30"
 ],
 "wine-library/white-castle-vineyard-pinot-noir-precoce/": [
-"c6605472cae95c0e",
-"2026-11-30"
+"9a4fcd27e80c9cbf",
+"2026-12-01"
 ],
 "wine-library/william-fevre-chablis-grand-cru-bougros/": [
 "73c3d27ae209a974",
