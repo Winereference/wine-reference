@@ -2,10 +2,12 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://thewinereference.co.uk/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/og-wine-reference-douro-vineyards.jpg</image:loc><image:title>The Wine Reference</image:title></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/kremstal-krems-church-silhouette-danube-austria.webp</image:loc><image:title>Kremstal</image:title><image:caption>Church spire and flock of birds above Krems an der Donau, Kremstal, Austria</image:caption></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/paso-robles-vineyard-aerial-sunrise-california.webp</image:loc><image:title>Paso Robles</image:title><image:caption>Aerial view of vineyard rows on rolling hills at sunrise, Paso Robles, California</image:caption></image:image>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/roditis-patras-rio-antirrio-bridge-greece.webp</image:loc><image:title>Roditis</image:title><image:caption>Rio-Antirrio bridge and lighthouse near Patras, Greece, Roditis country</image:caption></image:image>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/ciliegiolo-pitigliano-medieval-alley-tuscany.webp</image:loc><image:title>Ciliegiolo</image:title><image:caption>Narrow medieval alley in Pitigliano, Maremma, Tuscany, home of Ciliegiolo</image:caption></image:image>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/baco-noir-prince-edward-county-lake-shore-ontario.webp</image:loc><image:title>Baco Noir</image:title><image:caption>Lake shore under a cloudy sky in Prince Edward County, Ontario, Baco Noir country</image:caption></image:image>
