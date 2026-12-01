@@ -348,7 +348,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -403,7 +403,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/spirits/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -487,13 +487,19 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/bellini/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/between-the-sheets/</loc>
     <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://thewinereference.co.uk/cocktails/black-russian/</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -505,7 +511,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/bloody-mary/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -571,7 +577,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/cosmopolitan/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -607,7 +613,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/espresso-martini/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -637,7 +643,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/gin-fizz/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -685,7 +691,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/kamikaze/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -721,7 +727,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/martinez/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -751,7 +757,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/moscow-mule/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -805,7 +811,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/pisco-punch/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -931,13 +937,13 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/white-lady/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/white-russian/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5650,7 +5656,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/spirits/canada/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5734,7 +5740,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/spirits/ireland/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/ireland-old-bushmills-distillery-county-antrim.webp</image:loc></image:image>
@@ -5782,7 +5788,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/spirits/kentucky/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/kentucky-rye-whiskey-barrels-ageing-louisville-usa.webp</image:loc></image:image>
@@ -5870,7 +5876,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/spirits/scottish-islands/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/scottish-islands-quiraing-isle-of-skye-sunrise-scotland.webp</image:loc></image:image>
@@ -5883,7 +5889,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/spirits/speyside/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/speyside-craigellachie-bridge-river-spey-scotland.webp</image:loc></image:image>

@@ -1,6 +1,6 @@
 {
 "about/": [
-"98946da6bfe9bdb6",
+"4e5605bb0dc81152",
 "2026-12-01"
 ],
 "careers/": [
@@ -24,8 +24,8 @@
 "2026-11-29"
 ],
 "cocktails/": [
-"b9777ec025cfcf4d",
-"2026-11-30"
+"50dc56b0cdddf92b",
+"2026-12-01"
 ],
 "cocktails/absinthe-drip/": [
 "42bb95925119a683",
@@ -56,20 +56,24 @@
 "2026-11-30"
 ],
 "cocktails/bellini/": [
-"eda642817b51df10",
-"2026-11-30"
+"bee3ef71a0d3c44b",
+"2026-12-01"
 ],
 "cocktails/between-the-sheets/": [
 "6e0456d3b48699cc",
 "2026-11-29"
+],
+"cocktails/black-russian/": [
+"e30d659fddc106be",
+"2026-12-01"
 ],
 "cocktails/blood-and-sand/": [
 "7ce77a29e4967708",
 "2026-11-29"
 ],
 "cocktails/bloody-mary/": [
-"4718f40d16a64192",
-"2026-11-29"
+"7046f9b6b2374b4c",
+"2026-12-01"
 ],
 "cocktails/bobby-burns/": [
 "01462d82af2348db",
@@ -112,8 +116,8 @@
 "2026-11-30"
 ],
 "cocktails/cosmopolitan/": [
-"b075be9b788a40fd",
-"2026-11-29"
+"315dfdaeda973c99",
+"2026-12-01"
 ],
 "cocktails/cuba-libre/": [
 "4f0a7806856ebb11",
@@ -136,8 +140,8 @@
 "2026-11-30"
 ],
 "cocktails/espresso-martini/": [
-"af0ced2cbedc02c9",
-"2026-11-29"
+"c31816eb56370367",
+"2026-12-01"
 ],
 "cocktails/french-75/": [
 "0379adec4c85553b",
@@ -156,8 +160,8 @@
 "2026-11-30"
 ],
 "cocktails/gin-fizz/": [
-"677afb48f38c34bc",
-"2026-11-30"
+"31870a6a48849753",
+"2026-12-01"
 ],
 "cocktails/gold-rush/": [
 "95bacc3a06f72d2d",
@@ -188,8 +192,8 @@
 "2026-11-29"
 ],
 "cocktails/kamikaze/": [
-"a76360141086a928",
-"2026-11-29"
+"7cc78947b92ef973",
+"2026-12-01"
 ],
 "cocktails/kir-royale/": [
 "3b12e2455908617f",
@@ -212,8 +216,8 @@
 "2026-11-29"
 ],
 "cocktails/martinez/": [
-"79b2628b1c857848",
-"2026-11-30"
+"f199c737dde37bf9",
+"2026-12-01"
 ],
 "cocktails/mary-pickford/": [
 "768b0b0f656b5604",
@@ -232,8 +236,8 @@
 "2026-11-30"
 ],
 "cocktails/moscow-mule/": [
-"d47ffb1e577a5ae8",
-"2026-11-29"
+"239b23d89f5418f7",
+"2026-12-01"
 ],
 "cocktails/naked-and-famous/": [
 "1ca44464804327cc",
@@ -268,8 +272,8 @@
 "2026-11-29"
 ],
 "cocktails/pisco-punch/": [
-"52efe5d2094c5f2f",
-"2026-11-29"
+"16ff8e785be57a96",
+"2026-12-01"
 ],
 "cocktails/pisco-sour/": [
 "6eae81a79075ff0f",
@@ -352,12 +356,12 @@
 "2026-11-29"
 ],
 "cocktails/white-lady/": [
-"be403ca49bf82352",
-"2026-11-30"
+"fa9c5fa691ddc70c",
+"2026-12-01"
 ],
 "cocktails/white-russian/": [
-"4def42aeeb6d3a18",
-"2026-11-29"
+"514c0bae42f254b2",
+"2026-12-01"
 ],
 "cocktails/zombie/": [
 "72086494c67592a5",
@@ -1416,7 +1420,7 @@
 "2026-11-30"
 ],
 "grapes/aglianico/": [
-"a116a2d90c379d06",
+"d1c68278b44fca02",
 "2026-12-01"
 ],
 "grapes/airen/": [
@@ -1564,7 +1568,7 @@
 "2026-11-29"
 ],
 "grapes/cesanese/": [
-"02211886b656e34c",
+"440868af65ce7a5f",
 "2026-12-01"
 ],
 "grapes/chambourcin/": [
@@ -1652,7 +1656,7 @@
 "2026-11-29"
 ],
 "grapes/falanghina/": [
-"e57f4bf4f1616b86",
+"e1f66dacc55acf31",
 "2026-12-01"
 ],
 "grapes/fer-servadou/": [
@@ -1672,7 +1676,7 @@
 "2026-11-30"
 ],
 "grapes/fiano/": [
-"7b3b185191d22a92",
+"932526b6487add58",
 "2026-12-01"
 ],
 "grapes/folle-blanche/": [
@@ -1732,11 +1736,11 @@
 "2026-12-01"
 ],
 "grapes/grechetto/": [
-"61c4be4991b8a515",
+"3aeb4cc31e6b2469",
 "2026-12-01"
 ],
 "grapes/greco/": [
-"f62c17856319c9e9",
+"ec751110b2b6c9ac",
 "2026-12-01"
 ],
 "grapes/grenache-rose/": [
@@ -1848,7 +1852,7 @@
 "2026-12-01"
 ],
 "grapes/malvasia/": [
-"45d0e52bd8867900",
+"0592c949d265c44d",
 "2026-12-01"
 ],
 "grapes/mandilaria/": [
@@ -1900,7 +1904,7 @@
 "2026-11-29"
 ],
 "grapes/montepulciano/": [
-"ea8fadef801b75b3",
+"3d39cb9df4139b91",
 "2026-12-01"
 ],
 "grapes/moschofilero/": [
@@ -2028,7 +2032,7 @@
 "2026-11-29"
 ],
 "grapes/piedirosso/": [
-"240678de283115ed",
+"9a6be51c3a903500",
 "2026-12-01"
 ],
 "grapes/pigato/": [
@@ -2084,7 +2088,7 @@
 "2026-11-29"
 ],
 "grapes/primitivo/": [
-"f3e67306616130ad",
+"3572d98246b61d02",
 "2026-12-01"
 ],
 "grapes/prokupac/": [
@@ -2288,7 +2292,7 @@
 "2026-11-30"
 ],
 "grapes/trebbiano/": [
-"1e0f1a6332d992bd",
+"b148de66f70baf13",
 "2026-12-01"
 ],
 "grapes/treixadura/": [
@@ -2324,7 +2328,7 @@
 "2026-12-01"
 ],
 "grapes/vermentino/": [
-"808d97cac5ae8cde",
+"17c796826f3713d1",
 "2026-12-01"
 ],
 "grapes/vernaccia/": [
@@ -3252,8 +3256,8 @@
 "2026-11-29"
 ],
 "spirits/": [
-"47406d84757060d0",
-"2026-11-30"
+"19736b2ecc4c09cd",
+"2026-12-01"
 ],
 "spirits/armagnac/": [
 "931ba79c77b0d0c6",
@@ -3280,8 +3284,8 @@
 "2026-11-29"
 ],
 "spirits/canada/": [
-"0e09863403e4bc49",
-"2026-11-29"
+"3a801821ac93723c",
+"2026-12-01"
 ],
 "spirits/cognac/": [
 "22fe0493187275bd",
@@ -3332,8 +3336,8 @@
 "2026-11-29"
 ],
 "spirits/ireland/": [
-"5ea80a184c527949",
-"2026-11-30"
+"51180008f926d00b",
+"2026-12-01"
 ],
 "spirits/islay/": [
 "1abb13c515222e4b",
@@ -3360,8 +3364,8 @@
 "2026-11-30"
 ],
 "spirits/kentucky/": [
-"e5a67fb58920d43e",
-"2026-11-30"
+"7a2148783399d80c",
+"2026-12-01"
 ],
 "spirits/lebanon/": [
 "48fa2ae8172b7374",
@@ -3412,16 +3416,16 @@
 "2026-11-29"
 ],
 "spirits/scottish-islands/": [
-"7b96c5da77b691d4",
-"2026-11-30"
+"b23e4d3711e3163e",
+"2026-12-01"
 ],
 "spirits/sichuan/": [
 "2afa0246885d15ee",
 "2026-11-29"
 ],
 "spirits/speyside/": [
-"ebe33df2f200af28",
-"2026-11-30"
+"d2237c1af573ef15",
+"2026-12-01"
 ],
 "spirits/sweden/": [
 "cfb65c6d0f652c3b",
