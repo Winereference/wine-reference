@@ -2,10 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://thewinereference.co.uk/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/og-wine-reference-douro-vineyards.jpg</image:loc><image:title>The Wine Reference</image:title></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/valais-visperterminen-terraced-vineyards-switzerland.webp</image:loc><image:title>Valais</image:title><image:caption>Autumn vineyard terraces with dry-stone walls at Visperterminen, Valais, Switzerland</image:caption></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/baden-kaiserstuhl-terraced-vineyards-dusk-germany.webp</image:loc><image:title>Baden</image:title><image:caption>Terraced Kaiserstuhl vineyards and a winding road at dusk, Baden, Germany</image:caption></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/solaris-grape-meersburg-lake-constance-vineyard.webp</image:loc><image:title>Solaris</image:title><image:caption>Pruned winter vines on a grassy slope at Meersburg on Lake Constance, Germany</image:caption></image:image>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/kremstal-krems-church-silhouette-danube-austria.webp</image:loc><image:title>Kremstal</image:title><image:caption>Church spire and flock of birds above Krems an der Donau, Kremstal, Austria</image:caption></image:image>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/paso-robles-vineyard-aerial-sunrise-california.webp</image:loc><image:title>Paso Robles</image:title><image:caption>Aerial view of vineyard rows on rolling hills at sunrise, Paso Robles, California</image:caption></image:image>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/roditis-patras-rio-antirrio-bridge-greece.webp</image:loc><image:title>Roditis</image:title><image:caption>Rio-Antirrio bridge and lighthouse near Patras, Greece, Roditis country</image:caption></image:image>
