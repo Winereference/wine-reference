@@ -47,6 +47,9 @@ async function loadData(){
 let NL={},ASID='',CF='',HUB={},LLX={};
 // Structured data (SEO d, 29 Nov 2026): every Article/Recipe gets publisher, image (falls back to the page's og:image) and
 // dateModified from tools/page-dates.json (the sitemap's real last-change date); region Places get geo coordinates.
+// SEO d (2 Dec 2026): datePublished comes from the third field of page-dates.json (the date the page first appeared,
+// back-filled from git history); a brand-new page uses today for both dates. Diego's author entry links to the About page.
+const TODAY=new Date().toISOString().slice(0,10);
 let PDATES={};try{PDATES=JSON.parse(fs.readFileSync(path.join(ROOT,'tools/page-dates.json'),'utf8'))}catch(e){}
 const PUB={"@type":"Organization","name":"The Wine Reference","url":"https://thewinereference.co.uk/","logo":{"@type":"ImageObject","url":"https://thewinereference.co.uk/assets/icon-192.png","width":192,"height":192}};
 // Extra sections written by the daily tasks to make short pages fuller: "xs":[[heading, paragraph], ...] on WL, DP and CK items.
@@ -65,7 +68,8 @@ function page({rel,title,desc,keywords,h1,crumbs,body,img,imgAlt,jsonld}){
   const og=img?SITE+img:SITE+'img/og-wine-reference-douro-vineyards.jpg';
   const bc={"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Wine Reference","item":SITE}].concat(crumbs.map((c,i)=>({"@type":"ListItem","position":i+2,"name":c[0],"item":SITE+c[1]})))};
   const il=HUB[rel]?(()=>{const seen=new Set(),it=[];const re=new RegExp('href="(?:\\.\\./)?('+rel.replace(/[-/]/g,m=>'\\'+m)+'[^"/#]+/)"','g');let m;while((m=re.exec(body))&&it.length<50){if(!seen.has(m[1])){seen.add(m[1]);it.push({"@type":"ListItem","position":it.length+1,"url":SITE+m[1]})}}return it.length?{"@type":"ItemList","name":h1,"numberOfItems":it.length,"itemListElement":it}:null})():null;
-  if(jsonld&&/^(Article|Recipe)$/.test(jsonld['@type'])){jsonld={...jsonld};if(!jsonld.image)jsonld.image=og;if(jsonld['@type']=='Article'&&!jsonld.publisher)jsonld.publisher=PUB;const dm=PDATES[rel]&&PDATES[rel][1];if(dm&&!jsonld.dateModified)jsonld.dateModified=dm;}
+  if(jsonld&&/^(Article|Recipe)$/.test(jsonld['@type'])){jsonld={...jsonld};if(!jsonld.image)jsonld.image=og;if(jsonld['@type']=='Article'&&!jsonld.publisher)jsonld.publisher=PUB;const pd=PDATES[rel]||[],dm=pd[1]||TODAY;if(!jsonld.dateModified)jsonld.dateModified=dm;if(!jsonld.datePublished)jsonld.datePublished=pd[2]||dm;
+    if(jsonld.author&&jsonld.author.name=='Diego Muntoni'&&!jsonld.author.url)jsonld.author={...jsonld.author,"url":SITE+'about/'};}
   if(jsonld&&jsonld['@type']=='Place'){const nm=String(jsonld.name||'').replace(/ wine region$/,'');const ll=LLX[nm];if(ll&&!jsonld.geo){jsonld={...jsonld,geo:{"@type":"GeoCoordinates","latitude":ll[0],"longitude":ll[1]}}}if(!jsonld.image)jsonld={...jsonld,image:og};}
   const ld={"@context":"https://schema.org","@graph":[bc].concat(jsonld?[jsonld]:[]).concat(il?[il]:[])};
   return `<!DOCTYPE html>
@@ -377,7 +381,7 @@ ${cats.map(t=>`<h2>${esc(t)}</h2><div class="grid">${SPR.filter(x=>x.t==t).map(x
     const title=TT(`${c.n} Cocktail Recipe: Ingredients & Method`,`${c.n} Cocktail Recipe & Method`,`${c.n} Recipe`,c.n);
     const cd=splitS(c.d);
     const desc=DS(cd.length?`${c.n} – ${cd[0]}`:`${c.n} cocktail recipe`,...cd.slice(1),[`How to make ${an(c.n)} ${c.n}: ingredients in ml, method, glass and garnish, plus a little history`,`How to make ${an(c.n)} ${c.n}: ingredients in ml, method and garnish`,`How to make ${an(c.n)} ${c.n}`,'Full recipe']);
-    const kw=uniq([`${c.n} recipe`,`${c.n} cocktail`,`how to make a ${c.n}`,c.n,`${c.s} cocktails`,'classic cocktails','cocktail recipe']);
+    const kw=uniq([`${c.n} recipe`,`${c.n} cocktail`,`how to make ${an(c.n)} ${c.n}`,c.n,`${c.s} cocktails`,'classic cocktails','cocktail recipe']);
     let body=`<p class="meta">${esc(c.t)} · ${esc(c.m)}</p><p class="lead">${esc(c.d)}</p>
 <div class="facts"><div><b>Base</b>${esc(c.s)}</div><div><b>Method</b>${esc(c.m)}</div><div><b>Glass</b>${esc(c.g)}</div>${c.gn?`<div><b>Garnish</b>${esc(c.gn)}</div>`:''}</div>
 <h2>Ingredients</h2><ul class="list">${c.i.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>

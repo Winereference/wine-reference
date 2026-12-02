@@ -19,14 +19,17 @@ urls=[f'''  <url>
     <image:image><image:loc>{U}img/og-wine-reference-douro-vineyards.jpg</image:loc><image:title>The Wine Reference</image:title></image:image>{imgs}
   </url>''']
 pages=[]
-# Real last-modified dates: tools/page-dates.json keeps {page: [content hash, date]}; the date only moves when the page changes.
+# Real last-modified dates: tools/page-dates.json keeps {page: [content hash, last-change date, first-seen date]};
+# the date only moves when the page changes; the first-seen date (JSON-LD datePublished) never moves.
 DF='tools/page-dates.json'
 try: PD=json.load(open(DF,encoding='utf-8'))
 except Exception: PD={}
 def lastmod(rel):
     h=hashlib.sha1(open(os.path.join(rel,'index.html'),'rb').read()).hexdigest()[:16]
     old=PD.get(rel)
-    if not old or old[0]!=h: PD[rel]=[h,today]
+    if not old: PD[rel]=[h,today,today]
+    elif old[0]!=h: PD[rel]=[h,today,old[2] if len(old)>2 else old[1]]
+    elif len(old)<3: PD[rel]=old+[old[1]]
     return PD[rel][1]
 for root,dirs,files in os.walk('.'):
     dirs[:]=[d for d in dirs if not d.startswith('.') and d not in ('node_modules','img','tools','assets')]
@@ -34,6 +37,7 @@ for root,dirs,files in os.walk('.'):
         pages.append(root[2:].replace(os.sep,'/')+'/')
 for rel in sorted(pages,key=lambda r:(r.count('/'),r)):
     h=open(os.path.join(rel,'index.html'),encoding='utf-8').read()
+    lm=lastmod(rel)  # recorded for noindex pages too, so their JSON-LD dates stay stable
     if 'content="noindex' in h: continue  # thin pages hidden from Google until they grow
     # Image entries (SEO b, 30 Nov 2026): every content photo on the page (hero first; the About page lists all its photos),
     # falling back to a page-specific og:image. The logo/badge icon and the site-wide default og image are left out.
@@ -49,7 +53,7 @@ for rel in sorted(pages,key=lambda r:(r.count('/'),r)):
     hub=rel.count('/')==1
     urls.append(f'''  <url>
     <loc>{U}{escape(rel)}</loc>
-    <lastmod>{lastmod(rel)}</lastmod>
+    <lastmod>{lm}</lastmod>
     <changefreq>{'daily' if hub else 'weekly'}</changefreq>
     <priority>{'0.8' if hub else '0.6'}</priority>{im}
   </url>''')
