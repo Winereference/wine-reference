@@ -1,7 +1,7 @@
 {
 "about/": [
-"4e5605bb0dc81152",
-"2026-12-01"
+"3065ba07011591f1",
+"2026-12-02"
 ],
 "careers/": [
 "97aed14c8f443bb6",
@@ -540,8 +540,8 @@
 "2026-12-01"
 ],
 "food-pairing/cheese-fondue/": [
-"343470d2b47184a0",
-"2026-12-01"
+"608188afe1bf9ce4",
+"2026-12-02"
 ],
 "food-pairing/cheese-scones/": [
 "b59b678a3bc4c3c4",
@@ -1412,8 +1412,8 @@
 "2026-12-01"
 ],
 "grapes/acolon/": [
-"fd96e43d4ad1d94f",
-"2026-11-30"
+"9b9cab87bb28fc3c",
+"2026-12-02"
 ],
 "grapes/agiorgitiko/": [
 "c6b6a218037cd9b8",
@@ -1504,8 +1504,8 @@
 "2026-11-29"
 ],
 "grapes/blaufrankisch/": [
-"500625e5eb867a54",
-"2026-11-29"
+"61bbe469546b8b72",
+"2026-12-02"
 ],
 "grapes/bobal/": [
 "f685455100fd1e24",
@@ -1580,12 +1580,12 @@
 "2026-12-01"
 ],
 "grapes/chardonnay/": [
-"c0a5d60b2acbbcdf",
-"2026-12-01"
+"faa5e2a0d3e9131a",
+"2026-12-02"
 ],
 "grapes/chasselas/": [
-"41fd87c19b536226",
-"2026-12-01"
+"cb8fe25caf47a588",
+"2026-12-02"
 ],
 "grapes/chenin-blanc/": [
 "c1058ec96da4ba81",
@@ -1632,8 +1632,8 @@
 "2026-11-30"
 ],
 "grapes/dornfelder/": [
-"fe6e13aaa0e73775",
-"2026-11-29"
+"231a56061af89cc1",
+"2026-12-02"
 ],
 "grapes/dunkelfelder/": [
 "f7f6ddf98ba4ffb2",
@@ -1708,8 +1708,8 @@
 "2026-11-29"
 ],
 "grapes/gamay/": [
-"6f3f5f1d1b0ffd8d",
-"2026-12-01"
+"fdcacdedc1376e94",
+"2026-12-02"
 ],
 "grapes/garganega/": [
 "44a403387d06e0a7",
@@ -1760,8 +1760,8 @@
 "2026-11-29"
 ],
 "grapes/gruner-veltliner/": [
-"4d577c9127542f21",
-"2026-11-30"
+"a524513e36196ed7",
+"2026-12-02"
 ],
 "grapes/harslevelu/": [
 "6bca524b8a779df1",
@@ -1800,8 +1800,8 @@
 "2026-11-29"
 ],
 "grapes/kerner/": [
-"699aeb3bc9025849",
-"2026-12-01"
+"21380cba8ff36dd0",
+"2026-12-02"
 ],
 "grapes/kisi/": [
 "a5d1d3df3133d01d",
@@ -1892,8 +1892,8 @@
 "2026-11-29"
 ],
 "grapes/merlot/": [
-"7de41e1a91491e70",
-"2026-12-01"
+"a90c110514194a26",
+"2026-12-02"
 ],
 "grapes/monastrell/": [
 "08ec9725d2747f66",
@@ -1920,8 +1920,8 @@
 "2026-11-29"
 ],
 "grapes/muller-thurgau/": [
-"3cf1493e5fa3a913",
-"2026-12-01"
+"d8d3158ef992ede8",
+"2026-12-02"
 ],
 "grapes/muscadelle/": [
 "67e1a68cc2ab2492",
@@ -2052,16 +2052,16 @@
 "2026-11-30"
 ],
 "grapes/pinot-meunier/": [
-"26b446a671f9c9ce",
-"2026-11-30"
+"9d12a5bb3d77967e",
+"2026-12-02"
 ],
 "grapes/pinot-noir-precoce/": [
 "5f9d3844e5d84ce3",
 "2026-11-30"
 ],
 "grapes/pinot-noir/": [
-"2718b2c1db48c376",
-"2026-12-01"
+"39c5e9bf574e8023",
+"2026-12-02"
 ],
 "grapes/pinotage/": [
 "4f51a36f81bf5f2a",
@@ -2116,8 +2116,8 @@
 "2026-11-30"
 ],
 "grapes/riesling/": [
-"a0a344380c6c18c4",
-"2026-12-01"
+"ad5eaa682f0c207a",
+"2026-12-02"
 ],
 "grapes/rkatsiteli/": [
 "d7da1728feb27092",
@@ -2144,8 +2144,8 @@
 "2026-12-01"
 ],
 "grapes/roter-veltliner/": [
-"438ed4f0dfecd2c3",
-"2026-11-30"
+"70657189f265beec",
+"2026-12-02"
 ],
 "grapes/rotgipfler/": [
 "a79166ccb3000429",
@@ -2192,8 +2192,8 @@
 "2026-11-29"
 ],
 "grapes/schiava/": [
-"94bf8d881e340799",
-"2026-11-29"
+"4620cd8931ac6600",
+"2026-12-02"
 ],
 "grapes/schioppettino/": [
 "450869795e1742be",
@@ -2228,8 +2228,8 @@
 "2026-12-01"
 ],
 "grapes/solaris/": [
-"5f67021bd5ef6f36",
-"2026-12-01"
+"6b7ca5fd3e93bc28",
+"2026-12-02"
 ],
 "grapes/sparkling-shiraz/": [
 "983a27fb3ce7aac8",
@@ -2384,8 +2384,8 @@
 "2026-12-01"
 ],
 "grapes/zweigelt/": [
-"2fca5336f45a0c41",
-"2026-11-30"
+"14b01e0ceb72b1b9",
+"2026-12-02"
 ],
 "newsletter/": [
 "ff2ca3de6ce2e69d",
@@ -2400,8 +2400,8 @@
 "2026-11-29"
 ],
 "regions/": [
-"f875930e980dad94",
-"2026-12-01"
+"c767052e4e9514ea",
+"2026-12-02"
 ],
 "regions/abona/": [
 "ac223da4b441ac3c",
@@ -2456,8 +2456,8 @@
 "2026-11-29"
 ],
 "regions/baden/": [
-"890dd96478a3152d",
-"2026-12-01"
+"81d22ae09ce31653",
+"2026-12-02"
 ],
 "regions/bairrada/": [
 "5552dc498a4a1b1c",
@@ -2504,8 +2504,8 @@
 "2026-11-29"
 ],
 "regions/burgenland/": [
-"6ac107f9139ec90d",
-"2026-11-30"
+"4adb4e1bedc95148",
+"2026-12-02"
 ],
 "regions/burgundy/": [
 "9466a6e1d166f181",
@@ -2672,8 +2672,8 @@
 "2026-12-01"
 ],
 "regions/franken/": [
-"bb9de7f79e2592b3",
-"2026-12-01"
+"3c8a046e710bc0c1",
+"2026-12-02"
 ],
 "regions/franschhoek/": [
 "9982d1cbebef3236",
@@ -2744,16 +2744,16 @@
 "2026-11-29"
 ],
 "regions/kamptal/": [
-"02830da283e8f8b9",
-"2026-11-30"
+"1b73ec027b0509e4",
+"2026-12-02"
 ],
 "regions/kent/": [
 "d3df3ff782eeebe1",
 "2026-11-30"
 ],
 "regions/kremstal/": [
-"a4dd63cf08fb62c6",
-"2026-12-01"
+"3332aa198f3a2537",
+"2026-12-02"
 ],
 "regions/la-gomera/": [
 "e5266c364c9b5c62",
@@ -2916,16 +2916,16 @@
 "2026-11-29"
 ],
 "regions/mosel/": [
-"adc556617b9195eb",
-"2026-12-01"
+"27477bad19b8c2a7",
+"2026-12-02"
 ],
 "regions/nagambie-lakes/": [
 "5db3f2939528999a",
 "2026-12-01"
 ],
 "regions/nahe/": [
-"6e92a3c32d02c626",
-"2026-12-01"
+"e22dd9c98bce70c1",
+"2026-12-02"
 ],
 "regions/naoussa/": [
 "a50281f7f6bc096d",
@@ -2968,8 +2968,8 @@
 "2026-11-29"
 ],
 "regions/pfalz/": [
-"d9ac8faf1f994d7c",
-"2026-12-01"
+"e981eb184ecdad44",
+"2026-12-02"
 ],
 "regions/piedmont/": [
 "5824e5dad4099fbc",
@@ -2996,12 +2996,12 @@
 "2026-11-30"
 ],
 "regions/rheingau/": [
-"6a669ee819e248f9",
-"2026-12-01"
+"ad05848bf9ce636a",
+"2026-12-02"
 ],
 "regions/rheinhessen/": [
-"1ee1733b6e2d73c5",
-"2026-12-01"
+"9693a2d318720256",
+"2026-12-02"
 ],
 "regions/rhone-valley/": [
 "fad9729200ee1851",
@@ -3172,8 +3172,8 @@
 "2026-11-29"
 ],
 "regions/valais/": [
-"77071a09b9a7bdc1",
-"2026-12-01"
+"eced35d2d84328c3",
+"2026-12-02"
 ],
 "regions/valdejalon/": [
 "415b93abef926119",
@@ -3211,13 +3211,17 @@
 "431885bdd93f7cc2",
 "2026-11-29"
 ],
+"regions/vaud/": [
+"e93de8f28c6507bc",
+"2026-12-02"
+],
 "regions/veneto/": [
 "a93d386c93577c69",
 "2026-11-30"
 ],
 "regions/vienna/": [
-"7e7750ad38615e38",
-"2026-11-30"
+"44f3c68f07f5230c",
+"2026-12-02"
 ],
 "regions/vinho-verde/": [
 "b2d9f8692872ac3a",
@@ -3228,8 +3232,12 @@
 "2026-11-29"
 ],
 "regions/wachau/": [
-"95561056d6334bb5",
-"2026-11-30"
+"e2338ce42c429652",
+"2026-12-02"
+],
+"regions/wagram/": [
+"105821e698ff32b5",
+"2026-12-02"
 ],
 "regions/wales/": [
 "f889a6bf955feb01",
@@ -3242,6 +3250,10 @@
 "regions/willamette-valley/": [
 "3c03f8d315e39fc6",
 "2026-12-01"
+],
+"regions/wurttemberg/": [
+"852c8ccf3c700db4",
+"2026-12-02"
 ],
 "regions/yarra-valley/": [
 "af84531f4f5e43fd",
