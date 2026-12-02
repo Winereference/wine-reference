@@ -285,6 +285,14 @@ html.big :is(section,header.hero,footer,#home,.hgrid){zoom:1.15}
 .aw{display:flex;flex-wrap:wrap;gap:18px;align-items:center}.awsvg{width:100%;max-width:340px;margin:0 auto;display:block}.awsvg path{cursor:pointer;transition:opacity .15s}.awsvg path:hover,.awsvg path:focus{opacity:.85;outline:none}.awsvg path.on{stroke:var(--text);stroke-width:2.5}.awout{flex:1 1 240px;min-width:0}
 .hinst{margin-top:14px;padding:8px 16px;border:1px solid rgba(255,255,255,.7);border-radius:999px;background:rgba(255,255,255,.14);color:#fff;font:600 14px Inter,system-ui,sans-serif;cursor:pointer;backdrop-filter:blur(4px)}.hinst:hover{background:rgba(255,255,255,.26)}.hinsth{font-size:14px;margin:10px 0 0;max-width:30em}
 #insth{font-size:13px;color:var(--muted);padding:10px 20px;margin:0;border-bottom:1px solid var(--line)}
+/* Whole-site search in the menu (suggestion 2026-11-21-1) */
+#mdr .msq{padding:12px 16px 6px;border-bottom:1px solid var(--line)}#mdr .msq input[type=search]{margin:0;padding:10px 14px;font-size:15px}
+#msr{padding:2px 0 8px}#msr:empty{display:none}#msr h4{margin:12px 0 4px;font:600 11px Inter,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+#msr .msi{display:block;width:100%;text-align:left;background:none;border:0;border-radius:10px;padding:8px 10px;color:var(--text);font:inherit;font-size:15px;cursor:pointer}
+#msr .msi small{display:block;color:var(--muted);font-size:12px;line-height:1.35;margin-top:1px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#msr .msi:hover,#msr .msi:focus-visible{background:var(--chip);color:var(--accent)}#msr .msi mark{background:none;color:var(--accent);font-weight:600}
+#msr .msa{display:inline-block;margin:2px 10px 0;padding:0;border:0;background:none;color:var(--accent);font:inherit;font-size:13px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+#msr .msn{margin:10px 10px 0;color:var(--muted);font-size:14px}
 </style>
 <link rel="manifest" href="manifest.webmanifest"><link rel="alternate" type="application/rss+xml" title="The Wine Reference: wine stories" href="https://thewinereference.co.uk/feed.xml">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5125574046117246" crossorigin="anonymous"></script>
@@ -6094,6 +6102,46 @@ function add(){if(o.querySelector(".tnw"))return;const h3=o.querySelector("h3");
 new MutationObserver(add).observe(o,{childList:true});add();
 ["wn","wp","wv"].forEach(i=>{const e=$(i);if(e)e.addEventListener("input",()=>{const w=o.querySelector(".tnw");if(w){w.remove();add()}})});
 })();
+})();
+// Whole-site search in the menu (suggestion 2026-11-21-1): grapes, regions, glossary terms, stories and Wine Library wines, grouped by type.
+(function(){
+const d=document.getElementById("mdr");if(!d)return;
+const Q=x=>String(x==null?"":x).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const N=x=>String(x==null?"":x).normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
+const box=document.createElement("div");box.className="msq";
+box.innerHTML='<label class="vh" for="msq">Search the whole site</label><input id="msq" type="search" placeholder="Search the whole site…" autocomplete="off" enterkeyhint="search"><div id="msr" aria-live="polite"></div>';
+const mh=d.querySelector(".mh");mh?mh.after(box):d.prepend(box);
+const inp=box.querySelector("#msq"),out=box.querySelector("#msr");
+const hl=(t,q)=>{const n=N(t),i=n.indexOf(q);return i<0||n.length!==String(t).length?Q(t):Q(t.slice(0,i))+"<mark>"+Q(t.slice(i,i+q.length))+"</mark>"+Q(t.slice(i+q.length))};
+// score: 3 = name starts with the search, 2 = a word in the name starts with it, 1 = name contains it, 0.5 = other text contains it
+const sc=(name,other,q)=>{const n=N(name);if(n===q)return 4;if(n.startsWith(q))return /[a-z0-9]/.test(n.charAt(q.length))?3:3.5;if(new RegExp("(^|[^a-z0-9])"+q.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")).test(n))return 2;if(n.includes(q))return 1;return other&&N(other).includes(q)?.5:0};
+const rank=(arr,f,q)=>arr.map(x=>{const r=f(x);return {x,s:sc(r[0],r[1],q),l:String(r[0]).length}}).filter(o=>o.s>0).sort((a,b)=>b.s-a.s||a.l-b.l);
+let last=[];
+function groups(q){const today=new Date().toISOString().slice(0,10),gs=[];
+ if(typeof G!=="undefined"){const GDx=typeof GD!=="undefined"?GD:{};const r=rank(G,g=>[g[0],[(GDx[g[0]]||{}).k,g[4],g[5]].join(" ")],q);
+  gs.push({h:"Grapes",n:r.length,it:r.slice(0,5).map(o=>({t:o.x[0],s:[o.x[1],o.x[5]].filter(Boolean).join(" · "),go:()=>clickData("xg",o.x[0])})),all:()=>clickData("xg",inp.value.trim()),lab:"grapes"})}
+ if(typeof R!=="undefined"){const r=rank(R,g=>[g[0],[g[1],g[3],typeof SUB!=="undefined"?SUB[g[0]]:"",typeof E!=="undefined"&&E[g[0]]?E[g[0]][1]:""].join(" ")],q);
+  gs.push({h:"Wine regions",n:r.length,it:r.slice(0,5).map(o=>({t:o.x[0],s:[o.x[1],o.x[3]].filter(Boolean).join(" · "),go:()=>clickData("xr",o.x[0])})),all:()=>{const e=document.getElementById("rq");if(e){e.value=inp.value.trim();e.dispatchEvent(new Event("input"))}nav("regions")},lab:"regions"})}
+ const dts=[...document.querySelectorAll("#az dt[data-s]")];if(dts.length){const r=rank(dts,t=>[t.textContent,t.nextElementSibling?t.nextElementSibling.textContent:""],q);
+  gs.push({h:"Glossary terms",n:r.length,it:r.slice(0,5).map(o=>({t:o.x.textContent.trim(),s:o.x.nextElementSibling?o.x.nextElementSibling.textContent:"",go:()=>nav("az/"+o.x.dataset.s)})),all:()=>{nav("az");setTimeout(()=>{const e=document.getElementById("aq");if(e){e.value=inp.value.trim();e.dispatchEvent(new Event("input"))}},80)},lab:"glossary terms"})}
+ if(typeof ST!=="undefined"){const r=rank(ST.filter(x=>x.d<=today),x=>[x.t,[x.c,x.s].join(" ")],q);
+  gs.push({h:"Wine stories",n:r.length,it:r.slice(0,5).map(o=>({t:o.x.t,s:[o.x.c,new Date(o.x.d+"T12:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"})].join(" · "),go:()=>nav("stories/"+o.x.id)})),all:null})}
+ if(typeof WL!=="undefined"){const r=rank(WL,w=>[w.p+" "+w.w,[w.r,w.a,w.c,w.s,(w.g||[]).join(" ")].join(" ")],q);
+  gs.push({h:"The Wine Library",n:r.length,it:r.slice(0,5).map(o=>({t:o.x.p===o.x.w?o.x.w:o.x.p+" "+o.x.w,s:[o.x.s,o.x.r,o.x.c].filter(Boolean).join(" · "),go:()=>nav("library/w/"+encodeURIComponent(o.x.p+" "+o.x.w))})),all:()=>nav("library/w/"+encodeURIComponent(inp.value.trim())),lab:"wines"})}
+ return gs.filter(g=>g.n)}
+function close(){const c=document.getElementById("mcl");if(c&&d.classList.contains("open"))c.click()}
+function nav(h){close();if(location.hash==="#"+h)dispatchEvent(new HashChangeEvent("hashchange"));else location.hash=h}
+function clickData(k,v){close();const b=document.createElement("button");b.dataset[k]=v;b.hidden=true;document.body.appendChild(b);b.click();b.remove()}
+function draw(){const raw=inp.value.trim(),q=N(raw);last=[];
+ if(q.length<2){out.innerHTML="";return}
+ const gs=groups(q);
+ if(!gs.length){out.innerHTML=`<p class="msn">Nothing found for “${Q(raw)}”. Try a grape, a region or a wine word.</p>`;return}
+ out.innerHTML=gs.map((g,gi)=>`<h4>${g.h} <span style="font-weight:400">(${g.n})</span></h4>`+g.it.map((x,ii)=>{last.push(x);return `<button type="button" class="msi" data-k="${last.length-1}">${hl(x.t,q)}${x.s?`<small>${Q(x.s)}</small>`:""}</button>`}).join("")+(g.all&&g.n>g.it.length?`<button type="button" class="msa" data-a="${gi}">See all ${g.n} ${g.lab}</button>`:"")).join("");
+ out._g=gs}
+let tm;inp.addEventListener("input",()=>{clearTimeout(tm);tm=setTimeout(draw,120)});
+inp.addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();clearTimeout(tm);draw();if(last[0])pick(last[0])}});
+function pick(x){try{window.gtag&&gtag("event","search",{search_term:inp.value.trim()})}catch(e){}x.go()}
+out.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;e.stopPropagation();if(b.dataset.k!=null){const x=last[+b.dataset.k];if(x)pick(x)}else if(b.dataset.a!=null&&out._g){const g=out._g[+b.dataset.a];if(g&&g.all){try{window.gtag&&gtag("event","search",{search_term:inp.value.trim()})}catch(e){}g.all()}}});
 })();
 </script>
 <script>
