@@ -1,6 +1,6 @@
 {
 "about/": [
-"3065ba07011591f1",
+"725e28b1925140be",
 "2026-12-02"
 ],
 "careers/": [
@@ -540,7 +540,7 @@
 "2026-12-01"
 ],
 "food-pairing/cheese-fondue/": [
-"608188afe1bf9ce4",
+"59f0b96fbb203260",
 "2026-12-02"
 ],
 "food-pairing/cheese-scones/": [
@@ -1408,11 +1408,11 @@
 "2026-12-01"
 ],
 "grapes/": [
-"5af33e951dc26faf",
-"2026-12-01"
+"bb0a339931979641",
+"2026-12-02"
 ],
 "grapes/acolon/": [
-"9b9cab87bb28fc3c",
+"4f1d29e95992ed2d",
 "2026-12-02"
 ],
 "grapes/agiorgitiko/": [
@@ -1504,7 +1504,7 @@
 "2026-11-29"
 ],
 "grapes/blaufrankisch/": [
-"61bbe469546b8b72",
+"0828ad3f0b78da77",
 "2026-12-02"
 ],
 "grapes/bobal/": [
@@ -1580,11 +1580,11 @@
 "2026-12-01"
 ],
 "grapes/chardonnay/": [
-"faa5e2a0d3e9131a",
+"92612aa6438a8120",
 "2026-12-02"
 ],
 "grapes/chasselas/": [
-"cb8fe25caf47a588",
+"b93d0afcfab4a1fe",
 "2026-12-02"
 ],
 "grapes/chenin-blanc/": [
@@ -1632,7 +1632,7 @@
 "2026-11-30"
 ],
 "grapes/dornfelder/": [
-"231a56061af89cc1",
+"82e24ffb2d6e2ddb",
 "2026-12-02"
 ],
 "grapes/dunkelfelder/": [
@@ -1708,7 +1708,7 @@
 "2026-11-29"
 ],
 "grapes/gamay/": [
-"fdcacdedc1376e94",
+"7f8ff6966b88f81e",
 "2026-12-02"
 ],
 "grapes/garganega/": [
@@ -1760,7 +1760,7 @@
 "2026-11-29"
 ],
 "grapes/gruner-veltliner/": [
-"a524513e36196ed7",
+"c3dec70e82666761",
 "2026-12-02"
 ],
 "grapes/harslevelu/": [
@@ -1800,7 +1800,7 @@
 "2026-11-29"
 ],
 "grapes/kerner/": [
-"21380cba8ff36dd0",
+"9064f9998489e1e3",
 "2026-12-02"
 ],
 "grapes/kisi/": [
@@ -1892,7 +1892,7 @@
 "2026-11-29"
 ],
 "grapes/merlot/": [
-"a90c110514194a26",
+"a6b6ffc5b8af55a6",
 "2026-12-02"
 ],
 "grapes/monastrell/": [
@@ -1920,7 +1920,7 @@
 "2026-11-29"
 ],
 "grapes/muller-thurgau/": [
-"d8d3158ef992ede8",
+"e1706df2b1eb0d6d",
 "2026-12-02"
 ],
 "grapes/muscadelle/": [
@@ -1979,9 +1979,13 @@
 "c1f8967567fa9fcb",
 "2026-11-29"
 ],
+"grapes/optima/": [
+"fbb668b9575b1920",
+"2026-12-02"
+],
 "grapes/orion/": [
-"8de12fbbd5280958",
-"2026-11-30"
+"8c98e2b742fd42dd",
+"2026-12-02"
 ],
 "grapes/ortega/": [
 "049e4e33a9a08bb6",
@@ -2027,6 +2031,10 @@
 "09d570e77c10c1b9",
 "2026-12-01"
 ],
+"grapes/phoenix/": [
+"61a58c4d760d0048",
+"2026-12-02"
+],
 "grapes/picpoul/": [
 "20d51970b0fc0abb",
 "2026-11-29"
@@ -2052,7 +2060,7 @@
 "2026-11-30"
 ],
 "grapes/pinot-meunier/": [
-"9d12a5bb3d77967e",
+"ab111d04d14d2de9",
 "2026-12-02"
 ],
 "grapes/pinot-noir-precoce/": [
@@ -2060,7 +2068,7 @@
 "2026-11-30"
 ],
 "grapes/pinot-noir/": [
-"39c5e9bf574e8023",
+"e4e6daf5ecfffefa",
 "2026-12-02"
 ],
 "grapes/pinotage/": [
@@ -2104,8 +2112,8 @@
 "2026-11-29"
 ],
 "grapes/regent/": [
-"e1d99988598f680d",
-"2026-11-30"
+"d940425474f1210b",
+"2026-12-02"
 ],
 "grapes/reichensteiner/": [
 "16747ff63fb2ce3e",
@@ -2116,7 +2124,7 @@
 "2026-11-30"
 ],
 "grapes/riesling/": [
-"ad5eaa682f0c207a",
+"c613b87d5c227b74",
 "2026-12-02"
 ],
 "grapes/rkatsiteli/": [
@@ -2144,7 +2152,7 @@
 "2026-12-01"
 ],
 "grapes/roter-veltliner/": [
-"70657189f265beec",
+"7d93f1bb892c79da",
 "2026-12-02"
 ],
 "grapes/rotgipfler/": [
@@ -2192,12 +2200,16 @@
 "2026-11-29"
 ],
 "grapes/schiava/": [
-"4620cd8931ac6600",
+"cd53ca3efed3fa65",
 "2026-12-02"
 ],
 "grapes/schioppettino/": [
 "450869795e1742be",
 "2026-11-29"
+],
+"grapes/schonburger/": [
+"536a3470fefdf529",
+"2026-12-02"
 ],
 "grapes/sciaccarellu/": [
 "ccef64f4190ae15c",
@@ -2228,7 +2240,11 @@
 "2026-12-01"
 ],
 "grapes/solaris/": [
-"6b7ca5fd3e93bc28",
+"f17a33a34d26c95e",
+"2026-12-02"
+],
+"grapes/souvignier-gris/": [
+"a9af2b43eca2a0a4",
 "2026-12-02"
 ],
 "grapes/sparkling-shiraz/": [
@@ -2307,6 +2323,10 @@
 "da26001e7ffd2d01",
 "2026-11-29"
 ],
+"grapes/triomphe/": [
+"d24da7dfc469f1a7",
+"2026-12-02"
+],
 "grapes/trousseau/": [
 "3dc786b631c32ed7",
 "2026-11-29"
@@ -2384,7 +2404,7 @@
 "2026-12-01"
 ],
 "grapes/zweigelt/": [
-"14b01e0ceb72b1b9",
+"c0528851ebdbafef",
 "2026-12-02"
 ],
 "newsletter/": [
