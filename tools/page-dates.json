@@ -1,6 +1,6 @@
 {
 "about/": [
-"725e28b1925140be",
+"6cba1c2aa0442f50",
 "2026-12-02"
 ],
 "careers/": [
@@ -372,12 +372,12 @@
 "2026-11-29"
 ],
 "english-wine/": [
-"cbbbfbac8f1e7e2b",
-"2026-12-01"
+"022fa0df7a9387df",
+"2026-12-02"
 ],
 "food-pairing/": [
-"4267be3faa51a1b0",
-"2026-12-01"
+"fa98724fcd319862",
+"2026-12-02"
 ],
 "food-pairing/aligot/": [
 "2d30b8786ddfbe58",
@@ -1126,6 +1126,10 @@
 "food-pairing/raclette/": [
 "dc204860ad0df650",
 "2026-11-29"
+],
+"food-pairing/raised-game-pie/": [
+"85b6c95b9ec9d492",
+"2026-12-02"
 ],
 "food-pairing/ratatouille/": [
 "11c62c7f83664e53",
