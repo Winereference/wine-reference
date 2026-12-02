@@ -1,6 +1,6 @@
 {
 "about/": [
-"6cba1c2aa0442f50",
+"2042ad330b3a829e",
 "2026-12-02"
 ],
 "careers/": [
@@ -372,7 +372,7 @@
 "2026-11-29"
 ],
 "english-wine/": [
-"818aa1677cfd8c50",
+"942df27ad1e11318",
 "2026-12-02"
 ],
 "food-pairing/": [
@@ -1584,7 +1584,7 @@
 "2026-12-01"
 ],
 "grapes/chardonnay/": [
-"92612aa6438a8120",
+"0a3c1d8803edf198",
 "2026-12-02"
 ],
 "grapes/chasselas/": [
@@ -1988,7 +1988,7 @@
 "2026-12-02"
 ],
 "grapes/orion/": [
-"6ce211af58c12d2f",
+"6b43b79f06377d24",
 "2026-12-02"
 ],
 "grapes/ortega/": [
@@ -2036,7 +2036,7 @@
 "2026-12-01"
 ],
 "grapes/phoenix/": [
-"6d445dfad08cd3ba",
+"62fce9a99349020e",
 "2026-12-02"
 ],
 "grapes/picpoul/": [
@@ -2064,15 +2064,15 @@
 "2026-11-30"
 ],
 "grapes/pinot-meunier/": [
-"ab111d04d14d2de9",
+"f39f6708f84a57d7",
 "2026-12-02"
 ],
 "grapes/pinot-noir-precoce/": [
-"5f9d3844e5d84ce3",
-"2026-11-30"
+"817628b8d14ea6e5",
+"2026-12-02"
 ],
 "grapes/pinot-noir/": [
-"e4e6daf5ecfffefa",
+"7d42bfa1536037ff",
 "2026-12-02"
 ],
 "grapes/pinotage/": [
@@ -2656,8 +2656,8 @@
 "2026-11-29"
 ],
 "regions/dorset/": [
-"6f29ddd386939c0c",
-"2026-11-29"
+"6e2b856b3440238b",
+"2026-12-02"
 ],
 "regions/douro-valley/": [
 "b0668cee2e5551b3",
@@ -2724,8 +2724,8 @@
 "2026-11-29"
 ],
 "regions/hampshire/": [
-"c94830fb11567741",
-"2026-11-30"
+"c8aaeb514477faa8",
+"2026-12-02"
 ],
 "regions/hawkes-bay/": [
 "90c53ff2bd6f39da",
@@ -3128,12 +3128,12 @@
 "2026-11-29"
 ],
 "regions/surrey/": [
-"656eff84698e6f03",
-"2026-11-29"
+"0cffd25993365581",
+"2026-12-02"
 ],
 "regions/sussex/": [
-"57a18c827e870b7e",
-"2026-12-01"
+"e59f69c89ead09d1",
+"2026-12-02"
 ],
 "regions/swartland/": [
 "c29f456229bcf64f",
@@ -3264,8 +3264,8 @@
 "2026-12-02"
 ],
 "regions/wales/": [
-"f889a6bf955feb01",
-"2026-12-01"
+"e1cc0390a3978711",
+"2026-12-02"
 ],
 "regions/washington-state/": [
 "d2b50a2c02c9cf1b",
@@ -3588,8 +3588,8 @@
 "2026-11-29"
 ],
 "wine-library/": [
-"1132bbcda1329f7d",
-"2026-12-01"
+"67cee7ed45ac2073",
+"2026-12-02"
 ],
 "wine-library/a-a-badenhorst-kalmoesfontein-white/": [
 "d401d12a59c96948",
@@ -3638,6 +3638,10 @@
 "wine-library/alban-vineyards-reva-syrah/": [
 "3ba86f9d0d746bda",
 "2026-11-30"
+],
+"wine-library/albury-organic-vineyard-silent-pool-rose/": [
+"41066d2353d85ad2",
+"2026-12-02"
 ],
 "wine-library/alfredo-maestro-la-cosa-moscatel/": [
 "f0639ce342231043",
@@ -3688,8 +3692,8 @@
 "2026-11-29"
 ],
 "wine-library/ancre-hill-estates-blanc-de-noirs/": [
-"3c750057d9690207",
-"2026-12-01"
+"3dc2a58be2de9eb0",
+"2026-12-02"
 ],
 "wine-library/andre-and-michel-quenard-chignin-bergeron-les-terrasses/": [
 "cb26a36068c14792",
@@ -3824,8 +3828,8 @@
 "2026-11-29"
 ],
 "wine-library/black-chalk-wild-rose/": [
-"91bb1f4a2d58ac96",
-"2026-11-30"
+"1ca601f2692ba0d8",
+"2026-12-02"
 ],
 "wine-library/blandys-10-year-old-malmsey-madeira/": [
 "e0668738f72436d8",
@@ -4081,6 +4085,10 @@
 ],
 "wine-library/boutari-naoussa/": [
 "b2ba1423e5f47747",
+"2026-12-02"
+],
+"wine-library/bride-valley-vineyard-blanc-de-blancs/": [
+"f2c0daf84bfa43d5",
 "2026-12-02"
 ],
 "wine-library/brokenwood-ilr-reserve-semillon/": [
@@ -4547,6 +4555,10 @@
 "d589193fcc5d883e",
 "2026-11-29"
 ],
+"wine-library/coates-and-seely-rose-nv/": [
+"eebb46ff64f75bd0",
+"2026-12-02"
+],
 "wine-library/codorniu-anna-blanc-de-blancs/": [
 "6e33c1cac6833031",
 "2026-12-01"
@@ -4920,8 +4932,8 @@
 "2026-11-30"
 ],
 "wine-library/denbies-wine-estate-greenfields-cuvee/": [
-"e356880dd13898c5",
-"2026-12-01"
+"84c5c1d8467642c4",
+"2026-12-02"
 ],
 "wine-library/descendientes-de-j-palacios-petalos/": [
 "51a32ff89ade2e2d",
@@ -5340,8 +5352,8 @@
 "2026-11-29"
 ],
 "wine-library/exton-park-blanc-de-blancs-brut/": [
-"4e68b60a20888024",
-"2026-11-30"
+"b44aaeda1ad24753",
+"2026-12-02"
 ],
 "wine-library/f-x-pichler-gruner-veltliner-ried-klostersatz/": [
 "e4d0d87866f7c1d9",
@@ -5548,8 +5560,8 @@
 "2026-11-30"
 ],
 "wine-library/hambledon-vineyard-classic-cuvee/": [
-"2f735359c4f46af3",
-"2026-11-30"
+"019e13277c468bce",
+"2026-12-02"
 ],
 "wine-library/hamilton-russell-vineyards-pinot-noir/": [
 "19b869bce8b253de",
@@ -5564,8 +5576,8 @@
 "2026-11-30"
 ],
 "wine-library/hattingley-valley-classic-reserve/": [
-"f3333ca284853986",
-"2026-11-30"
+"aa60e41e7be58e72",
+"2026-12-02"
 ],
 "wine-library/hatzidakis-assyrtiko-de-mylos/": [
 "195d5313bb972592",
@@ -5768,8 +5780,8 @@
 "2026-11-30"
 ],
 "wine-library/langham-wine-estate-culver-classic-cuvee/": [
-"80feab701ef526a7",
-"2026-12-01"
+"045c42936df0bde7",
+"2026-12-02"
 ],
 "wine-library/lapostolle-clos-apalta/": [
 "9a9ffd593d69ddf9",
@@ -5827,6 +5839,10 @@
 "57a362624ab1293e",
 "2026-11-30"
 ],
+"wine-library/llaethliw-vineyard-white/": [
+"165d99ff1acdc99d",
+"2026-12-02"
+],
 "wine-library/louis-jadot-bourgogne-cote-dor-pinot-noir/": [
 "2a7294697e2358cf",
 "2026-11-30"
@@ -5840,12 +5856,12 @@
 "2026-11-30"
 ],
 "wine-library/louis-pommery-england-brut-rose/": [
-"d5900ea2f51bbcfa",
-"2026-11-30"
+"936e5d6e28779ce5",
+"2026-12-02"
 ],
 "wine-library/louis-pommery-england-brut/": [
-"73a6f552d2b20f6e",
-"2026-11-30"
+"45865643b36e8d4d",
+"2026-12-02"
 ],
 "wine-library/louis-roederer-blanc-de-blancs/": [
 "5a9febd71a4c3cae",
@@ -6106,6 +6122,10 @@
 "wine-library/oremus-mandolas-dry-furmint/": [
 "13515bd4677067f5",
 "2026-11-29"
+],
+"wine-library/oxney-organic-estate-woodhouse-pinot/": [
+"97a9914d603646df",
+"2026-12-02"
 ],
 "wine-library/p-and-m-jacqueson-rully-les-chaponnieres/": [
 "f2a030a4e83a0d0d",
@@ -6888,8 +6908,8 @@
 "2026-11-30"
 ],
 "wine-library/white-castle-vineyard-pinot-noir-precoce/": [
-"5e7debcd72aa9872",
-"2026-12-01"
+"ecd3d68472503f47",
+"2026-12-02"
 ],
 "wine-library/william-fevre-chablis-grand-cru-bougros/": [
 "73c3d27ae209a974",
