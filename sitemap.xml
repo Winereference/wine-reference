@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://thewinereference.co.uk/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/og-wine-reference-douro-vineyards.jpg</image:loc><image:title>The Wine Reference</image:title></image:image>
@@ -322,6 +322,17 @@
     <image:image><image:loc>https://thewinereference.co.uk/img/p/seyval-blanc-wye-valley-bluebell-woodland-wales.webp</image:loc><image:title>Seyval Blanc</image:title><image:caption>Bluebell woodland in the Wye Valley near Monmouth on the Wales-England border, Seyval Blanc country</image:caption></image:image>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/ribolla-gialla-cividale-del-friuli-railway-station-italy.webp</image:loc><image:title>Ribolla Gialla</image:title><image:caption>Old regional train at Cividale del Friuli station, Friuli, Italy, home of Ribolla Gialla</image:caption></image:image>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/savagnin-jura-waterfall-misty-forest-france.webp</image:loc><image:title>Savagnin</image:title><image:caption>Waterfall tumbling down a rock face in misty forest in the Jura, France, Savagnin country</image:caption></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/vaud-lavaux-vineyard-terraces-lake-geneva-switzerland.webp</image:loc><image:title>Vaud</image:title><image:caption>Lavaux vineyard terraces above Lake Geneva with snowy Alps, Vaud, Switzerland</image:caption></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/wurttemberg-esslingen-neckar-town-hills-germany.webp</image:loc><image:title>Württemberg</image:title><image:caption>Esslingen am Neckar rooftops below wooded hills, Württemberg, Germany</image:caption></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/cabaret-noir-aigle-vineyard-alps-switzerland.webp</image:loc><image:title>Cabaret Noir</image:title><image:caption>Green vineyard near Aigle below Alpine peaks, Switzerland, Cabaret Noir country</image:caption></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/pinotin-cully-vineyard-lake-geneva-switzerland.webp</image:loc><image:title>Pinotin</image:title><image:caption>Vineyard above Cully and Lake Geneva with snowy mountains, Switzerland, Pinotin country</image:caption></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/optima-mosel-river-loop-bremm-germany.webp</image:loc><image:title>Optima</image:title><image:caption>Mosel river loop at Bremm under stormy clouds, Germany, home of Optima</image:caption></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/elbling-mosel-valley-river-bend-vineyards-germany.webp</image:loc><image:title>Elbling</image:title><image:caption>Vineyards and villages along a Mosel river bend, Germany, Elbling's home river</image:caption></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/sauvignon-gris-bordeaux-vineyard-stone-chateau-france.webp</image:loc><image:title>Sauvignon Gris</image:title><image:caption>Old stone château behind vines under a blue sky, Bordeaux, France, Sauvignon Gris country</image:caption></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/altesse-savoie-lac-aiguebelette-hills-france.webp</image:loc><image:title>Altesse</image:title><image:caption>Turquoise Lac d'Aiguebelette among green hills, Savoie, France, home of Altesse</image:caption></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/acolon-bad-kreuznach-nahe-town-autumn-germany.webp</image:loc><image:title>Acolon</image:title><image:caption>Bad Kreuznach houses and autumn trees by the Nahe river, Germany, Acolon country</image:caption></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/dunkelfelder-rotenfels-cliffs-ebernburg-nahe-germany.webp</image:loc><image:title>Dunkelfelder</image:title><image:caption>Rotenfels cliffs above the rooftops of Ebernburg, Nahe, Germany, Dunkelfelder country</image:caption></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/cabernet-cortis-cochem-castle-mosel-germany.webp</image:loc><image:title>Cabernet Cortis</image:title><image:caption>Reichsburg Cochem castle above the Mosel river town, Germany, Cabernet Cortis country</image:caption></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/about/</loc>
