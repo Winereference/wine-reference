@@ -387,7 +387,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/glossary/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -423,7 +423,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/stories/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -3057,7 +3057,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/furmint/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/furmint-tokaj-wine-cellar-barrel-hungary.webp</image:loc></image:image>
@@ -4830,7 +4830,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/jura/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/jura-church-clock-tower-fog-france.webp</image:loc></image:image>
@@ -5522,7 +5522,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/tokaj/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/tokaj-town-main-street-hungary.webp</image:loc></image:image>
@@ -6189,6 +6189,13 @@
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/s/speyer-cathedral-roman-wine-bottle-germany.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://thewinereference.co.uk/stories/tokaji-aszu-hungarian-christmas-wine-of-kings/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/s/amber-tokaji-aszu-sweet-wine-glass-christmas.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/stories/twelve-grapes-of-luck-spain-new-years-eve/</loc>
