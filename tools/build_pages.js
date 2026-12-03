@@ -40,7 +40,7 @@ async function loadData(){
   await p.goto('file://'+path.join(ROOT,'index.html'));await p.waitForTimeout(500);
   const d=await p.evaluate(()=>{const g=n=>{try{return eval(n)}catch(e){return null}};
     const gl=[...document.querySelectorAll('#az dt')].map(dt=>{const dd=dt.nextElementSibling;return [dt.textContent.trim(),dd&&dd.tagName=='DD'?dd.textContent.trim():'']});
-    return {DPH:g('DPH')||{},LL:g('LL')||{},E:g('E')||{},R:g('R'),G:g('G'),G0:g('G0').map(x=>x[0]),GD:g('GD'),K:g('K'),SUB:g('SUB'),CI:g('CI'),AP:g('AP'),PH:g('PH'),WL:g('WL'),DP:g('DP'),PC:g('PC'),
+    return {CPH:g('CPH')||{},DPH:g('DPH')||{},LL:g('LL')||{},E:g('E')||{},R:g('R'),G:g('G'),G0:g('G0').map(x=>x[0]),GD:g('GD'),K:g('K'),SUB:g('SUB'),CI:g('CI'),AP:g('AP'),PH:g('PH'),WL:g('WL'),DP:g('DP'),PC:g('PC'),
       SPR:g('SPR'),SPB:g('SPB'),SPD:g('SPD')||{},SPH:g('SPH')||{},SPC:g('SPC'),CK:g('CK')||[],ST:g('ST'),CG:g('CG')||[],NL:(window.MONEY||{}).newsletter||{},AS:(window.MONEY||{}).adsense||'',CF:(window.MONEY||{}).contactForm||'',GW:(typeof wsGrapeBlock=='function'?Object.fromEntries(G.map(x=>[x[0],wsGrapeBlock(x)])):{}),gl}});
   await b.close();return d}
 
@@ -382,10 +382,11 @@ ${cats.map(t=>`<h2>${esc(t)}</h2><div class="grid">${SPR.filter(x=>x.t==t).map(x
     const cd=splitS(c.d);
     const desc=DS(cd.length?`${c.n} – ${cd[0]}`:`${c.n} cocktail recipe`,...cd.slice(1),[`How to make ${an(c.n)} ${c.n}: ingredients in ml, method, glass and garnish, plus a little history`,`How to make ${an(c.n)} ${c.n}: ingredients in ml, method and garnish`,`How to make ${an(c.n)} ${c.n}`,'Full recipe']);
     const kw=uniq([`${c.n} recipe`,`${c.n} cocktail`,`how to make ${an(c.n)} ${c.n}`,c.n,`${c.s} cocktails`,'classic cocktails','cocktail recipe']);
-    let body=`<p class="meta">${esc(c.t)} · ${esc(c.m)}</p><p class="lead">${esc(c.d)}</p>
+    const cph=(D.CPH||{})[c.n];
+    let body=`${cph?`<img class="hero" src="${up}img/c/${esc(cph[0])}" alt="${esc(cph[3]||c.n)}" width="800" height="1000" fetchpriority="high" decoding="async"><p class="credit">Photo: <a href="https://unsplash.com/@${esc(cph[2])}?utm_source=wine_reference&amp;utm_medium=referral" target="_blank" rel="noopener noreferrer">${esc(cph[1])}</a> on Unsplash</p>`:''}<p class="meta">${esc(c.t)} · ${esc(c.m)}</p><p class="lead">${esc(c.d)}</p>
 <div class="facts"><div><b>Base</b>${esc(c.s)}</div><div><b>Method</b>${esc(c.m)}</div><div><b>Glass</b>${esc(c.g)}</div>${c.gn?`<div><b>Garnish</b>${esc(c.gn)}</div>`:''}</div>
 <h2>Ingredients</h2><ul class="list">${c.i.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
-<h2>How to make it</h2><p>${esc(c.st)}</p>
+<h2 id="method">How to make it</h2><p>${esc(c.st)}</p>
 ${c.h?`<h2>History</h2><p>${esc(c.h)}</p>`:''}
 ${c.r&&SN[c.r]?`<p>Learn about the spirit: <a href="${up}spirits/${slug(c.r)}/">${esc(c.r)} guide</a>.</p>`:''}
 ${same.length?`<h2>More ${esc(c.t.toLowerCase())} cocktails</h2><div class="chips">${same.map(y=>`<a class="chip" href="${up}cocktails/${slug(y.n)}/">${esc(y.n)}</a>`).join('')}</div>`:''}
@@ -393,7 +394,10 @@ ${same.length?`<h2>More ${esc(c.t.toLowerCase())} cocktails</h2><div class="chip
 <p><a class="btn" href="${up}cocktails/">All cocktails</a></p>`;
     body+=XS(c,up,rel);
     pages.push([rel,page({rel,title,desc,keywords:kw,h1:`${c.n}`,crumbs:[['Cocktails','cocktails/'],[c.n,rel]],body,
-      jsonld:{"@type":"Recipe","name":c.n,"description":c.d,"recipeCategory":"Cocktail","keywords":kw.join(', '),"recipeIngredient":c.i,"recipeInstructions":[{"@type":"HowToStep","text":c.st}],"recipeYield":"1 drink","author":{"@type":"Person","name":"Diego Muntoni"},"mainEntityOfPage":SITE+rel}})]);
+      ...(cph?{img:'img/c/'+cph[0],imgAlt:cph[3]}:{}),
+      // Google Recipe rich results need a real photo of the drink: until a cocktail has one (CPH), describe the page as an Article.
+      jsonld:cph?{"@type":"Recipe","image":SITE+'img/c/'+cph[0],"name":c.n,"description":c.d,"recipeCategory":"Cocktail","recipeCuisine":"Cocktails","keywords":kw.join(', '),"recipeIngredient":c.i,"recipeInstructions":splitS(c.st).map((t,i)=>({"@type":"HowToStep","name":`Step ${i+1}`,"text":t,"url":SITE+rel+'#method'})),"recipeYield":"1 drink","author":{"@type":"Person","name":"Diego Muntoni"},"mainEntityOfPage":SITE+rel}
+        :{"@type":"Article","headline":`${c.n} cocktail recipe`,"description":c.d,"keywords":kw.join(', '),"author":{"@type":"Person","name":"Diego Muntoni"},"mainEntityOfPage":SITE+rel}})]);
    }
    const rel='cocktails/',up='../';
    const body=`<p class="lead">${CK.length} classic cocktails, from the Martini and Negroni to the Margarita and Mai Tai: ingredients in ml, method, glass, garnish and a little history for each.</p>
