@@ -432,7 +432,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -3720,7 +3720,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/pinot-meunier/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/pinot-meunier-champagne-vineyard-chavot-france.webp</image:loc></image:image>
@@ -4005,7 +4005,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/seyval-blanc/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/seyval-blanc-wye-valley-bluebell-woodland-wales.webp</image:loc></image:image>
@@ -4025,7 +4025,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/solaris/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/solaris-grape-meersburg-lake-constance-vineyard.webp</image:loc></image:image>
@@ -4708,7 +4708,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/dorset/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/dorset-durdle-door-limestone-arch-coast-england.webp</image:loc></image:image>
@@ -4908,7 +4908,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/kent/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/kent-white-chalk-cliffs-coast-england.webp</image:loc></image:image>
@@ -5532,7 +5532,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/sussex/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/sussex-seven-sisters-chalk-cliffs-england.webp</image:loc></image:image>
@@ -5774,7 +5774,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/wales/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/wales-usk-valley-misty-sunrise-monmouthshire.webp</image:loc></image:image>
@@ -6491,7 +6491,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/ancre-hill-estates-blanc-de-noirs/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/wales-usk-valley-misty-sunrise-monmouthshire.webp</image:loc></image:image>
@@ -6625,6 +6625,13 @@
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/alentejo-monsaraz-hilltop-castle-village-portugal.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://thewinereference.co.uk/wine-library/balfour-winery-leslies-rose-nv/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/kent-white-chalk-cliffs-coast-england.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/balnaves-cabernet-sauvignon/</loc>
@@ -7169,8 +7176,15 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://thewinereference.co.uk/wine-library/breaky-bottom-cuvee-minnie-charlotte-seyval-blanc/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/sussex-seven-sisters-chalk-cliffs-england.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://thewinereference.co.uk/wine-library/bride-valley-vineyard-blanc-de-blancs/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/dorset-durdle-door-limestone-arch-coast-england.webp</image:loc></image:image>
@@ -7233,7 +7247,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/camel-valley-camel-valley-brut/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/cornwall-wheal-coates-engine-house-coast-england.webp</image:loc></image:image>
@@ -7419,6 +7433,13 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/chapel-down-bacchus/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/kent-white-chalk-cliffs-coast-england.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://thewinereference.co.uk/wine-library/chapel-down-kits-coty-chardonnay/</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -9547,6 +9568,13 @@
     <image:image><image:loc>https://thewinereference.co.uk/img/p/penedes-vineyard-el-vendrell-catalonia-spain.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://thewinereference.co.uk/wine-library/furleigh-estate-blanc-de-noirs/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/dorset-durdle-door-limestone-arch-coast-england.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://thewinereference.co.uk/wine-library/g-d-vajra-barolo-albe/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
@@ -9731,6 +9759,13 @@
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/kent-white-chalk-cliffs-coast-england.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://thewinereference.co.uk/wine-library/gwinllan-conwy-solaris/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/wales-usk-valley-misty-sunrise-monmouthshire.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/hambledon-vineyard-classic-cuvee/</loc>
@@ -10115,7 +10150,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/langham-wine-estate-culver-classic-cuvee/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/dorset-durdle-door-limestone-arch-coast-england.webp</image:loc></image:image>
@@ -10220,14 +10255,14 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/llaethliw-vineyard-white/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/wales-usk-valley-misty-sunrise-monmouthshire.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/llanerch-vineyard-cariad-sparkling-brut/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/wales-usk-valley-misty-sunrise-monmouthshire.webp</image:loc></image:image>
@@ -12070,7 +12105,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/white-castle-vineyard-pinot-noir-precoce/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/wales-usk-valley-misty-sunrise-monmouthshire.webp</image:loc></image:image>
