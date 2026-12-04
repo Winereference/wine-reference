@@ -215,6 +215,11 @@ section.lkd>*:not(h2):not(.gate){display:none!important}
 #minfo #mzo{margin-left:6px;vertical-align:baseline}
 /* Written tasting note (suggestion 2026-11-17-2) */
 .tnw{margin:10px 0 14px;padding:14px 16px;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:12px;background:var(--chip)}.tnw p{margin:0 0 8px;line-height:1.6}.tnw .tnh{font:600 12px Inter,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}.tnw .tnn{font:600 20px "Cormorant Garamond",Georgia,serif;margin-bottom:6px;color:var(--text)}.tnw .tne{color:var(--muted);font-size:14px}.tnw .chips{margin:6px 0 0}.tnw .tnm{font-size:13px;color:var(--muted);margin:6px 0 0;min-height:1em}.tnw .tnh2{margin:16px -16px -14px;padding:10px 16px 0;border-top:1px solid var(--line);color:var(--muted);background:var(--surface);border-radius:0 0 12px 12px;padding-bottom:6px}
+/* Glossary pronunciation (suggestion 2026-11-21-5) */
+.azsp{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;margin:0 0 0 6px;padding:0;border:0;border-radius:50%;background:none;color:var(--accent);cursor:pointer;vertical-align:-6px;opacity:.75;transition:opacity .15s,background .15s}
+.azsp svg{width:16px;height:16px}.azsp:hover,.azsp:focus-visible{opacity:1;background:var(--chip)}.azsp.azspo{opacity:1;background:var(--chip);animation:azspp 1s ease-in-out infinite}
+@keyframes azspp{50%{box-shadow:0 0 0 4px color-mix(in srgb,var(--accent) 18%,transparent)}}@media(prefers-reduced-motion:reduce){.azsp.azspo{animation:none}}
+.azsp+.azcp{margin-left:0}
 /* Glossary term links (suggestion 2026-11-15-3) */
 .azcp{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;margin:0 0 0 4px;padding:0;border:0;border-radius:50%;background:none;color:var(--muted);cursor:pointer;vertical-align:-6px;opacity:.6;transition:opacity .15s,background .15s,color .15s}
 .azcp svg{width:15px;height:15px}.azcp:hover,.azcp:focus-visible{opacity:1;color:var(--accent);background:var(--chip)}
@@ -6148,6 +6153,35 @@ az.addEventListener("click",e=>{const b=e.target.closest(".azcp");if(!b)return;e
  d.classList.add("hit");setTimeout(()=>d.classList.remove("hit"),1500);
  copy(u).then(()=>say("Link to \u2018"+t+"\u2019 copied")).catch(()=>{try{prompt("Copy this link:",u)}catch(x){}});
  try{window.gtag&&gtag("event","glossary_link_copy",{term:t})}catch(x){}});
+})();
+/* ---------- Glossary: hear how foreign wine terms sound (suggestion 2026-11-21-5) ---------- */
+(function(){const az=document.getElementById("az");if(!az||!("speechSynthesis" in window)||typeof SpeechSynthesisUtterance==="undefined")return;const SS=window.speechSynthesis;
+const LN={French:"fr-FR",German:"de-DE",Austrian:"de-AT",Italian:"it-IT",Spanish:"es-ES",Portuguese:"pt-PT",Hungarian:"hu-HU",Catalan:"ca-ES"};
+const NM={"fr-FR":"French","de-DE":"German","de-AT":"German","it-IT":"Italian","es-ES":"Spanish","pt-PT":"Portuguese","hu-HU":"Hungarian","ca-ES":"Catalan"};
+// Terms whose definition doesn't start with "French for…" etc.
+const M={"fr-FR":"Assemblage|Bâtonnage|Barrique|Blanc de Blancs|Blanc de Noirs|Brut|Château|Clairet|Clavelin|Climat|Clos|Coulure|Crémant|Cru Bourgeois|Cuvaison|Cuvée|Demi-sec|Domaine|Dosage|Élevage|En primeur|Extra brut|Grand Cru|Grand vin|Gyropalette|Lieu-dit|Liqueur de tirage|Liqueur d’expédition|Marie-Jeanne|Méthode ancestrale|Méthode traditionnelle|Millerandage|Mis en bouteille au château|Mistelle|Monopole|Mousse|Muselet|Mutage|Négociant|Nouveau|Passerillage|Pét-Nat|Pétillant|Pigeage|Pineau des Charentes|Rancio|Sabrage|Saignée|Sélection de Grains Nobles|Sur lie|Tastevin|Terroir|Tirage|Vin de France|Vin doux naturel|Vin jaune",
+"de-DE":"Beerenauslese|Fuder|Gutswein|Kabinett|Landwein|Oechsle|Ortswein|Prädikat|Sekt|Trockenbeerenauslese|Weissherbst","de-AT":"Federspiel|Smaragd|Steinfeder",
+"it-IT":"Amarone|Appassimento|Governo|Passito|Recioto|Ripasso","es-ES":"Albariza|Amontillado|Bodega|Cava|Crianza|Fino|Gran Reserva|Manzanilla|Oloroso|Palo Cortado|Pedro Ximénez (PX)|Solera|Vino de Pago",
+"pt-PT":"Canteiro|Estufagem|Frasqueira|Lagar|Quinta|Vinho Regional","hu-HU":"Puttonyos","ca-ES":"Xarel·lo"};
+const TM=new Map();Object.keys(M).forEach(l=>M[l].split("|").forEach(t=>TM.set(t.toLowerCase(),l)));
+// Spoken text where the term itself isn't what should be read
+const SAY={"reserva / riserva":[["Reserva","es-ES"],["Riserva","it-IT"]],"mga (menzione geografica aggiuntiva)":[["Menzione Geografica Aggiuntiva","it-IT"]],"rosado":[["Rosado","es-ES"]],"tinto":[["Tinto","es-ES"]]};
+const RX=/\b(French|German|Austrian|Italian|Spanish|Portuguese|Hungarian|Catalan)\b(?:\s+[\w-]+){0,2}\s+(?:for|term|word|name)\b/;
+const SVG='<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg>';
+let vs=[];const lv=()=>{try{vs=SS.getVoices()||[]}catch(e){vs=[]}};lv();try{SS.addEventListener("voiceschanged",lv)}catch(e){}
+function voice(l){const a=vs.filter(v=>v.lang&&v.lang.replace("_","-").toLowerCase()===l.toLowerCase());if(a.length)return a.find(v=>v.localService)||a[0];const p=l.slice(0,2).toLowerCase();const b=vs.filter(v=>v.lang&&v.lang.toLowerCase().startsWith(p));return b.find(v=>v.localService)||b[0]||null}
+function langOf(t,dd){const k=t.toLowerCase();if(SAY[k])return SAY[k][0][1];if(TM.has(k))return TM.get(k);const m=RX.exec((dd||"").slice(0,140));return m?LN[m[1]]:null}
+let on=null;
+function speak(b){const d=b.parentElement,t=d.textContent.trim(),k=t.toLowerCase(),parts=SAY[k]||[[t.replace(/\s*\(.*?\)/g,"").replace(/\s*\/\s*/g,", "),b.dataset.l]];
+ try{SS.cancel()}catch(e){}if(on)on.classList.remove("azspo");on=b;b.classList.add("azspo");
+ parts.forEach((p,i)=>{const u=new SpeechSynthesisUtterance(p[0]);u.lang=p[1];const v=voice(p[1]);if(v)u.voice=v;u.rate=.8;if(i===parts.length-1){u.onend=u.onerror=()=>{b.classList.remove("azspo");if(on===b)on=null}}SS.speak(u)});
+ try{window.gtag&&gtag("event","glossary_listen",{term:t,lang:b.dataset.l})}catch(x){}}
+function add(){az.querySelectorAll("dt").forEach(d=>{if(d.querySelector(".azsp"))return;const dd=d.nextElementSibling,t=d.textContent.trim(),l=langOf(t,dd&&dd.tagName==="DD"?dd.textContent:"");if(!l)return;
+ const b=document.createElement("button");b.type="button";b.className="azsp";b.dataset.l=l;const nm=NM[l]||"its own language";b.setAttribute("aria-label","Hear how ‘"+t+"’ sounds in "+nm);b.title="Hear it in "+nm;b.innerHTML=SVG;
+ const c=d.querySelector(".azcp");c?d.insertBefore(b,c):d.appendChild(b)})}
+add();
+az.addEventListener("click",e=>{const b=e.target.closest(".azsp");if(!b)return;e.preventDefault();e.stopPropagation();speak(b)});
+window.addEventListener("pagehide",()=>{try{SS.cancel()}catch(e){}});
 })();
 // Written tasting note (suggestion 2026-11-17-2): turns the Tasting grid taps into a tidy prose note.
 (function(){const o=$("tgo");if(!o)return;
