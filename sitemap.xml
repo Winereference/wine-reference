@@ -396,7 +396,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2629,7 +2629,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/alfrocheiro/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/alfrocheiro-dao-viseu-old-town-street-portugal.webp</image:loc></image:image>
@@ -2848,9 +2848,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/cava/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/cava-oak-barrels-sant-sadurni-cellar-spain.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/cesanese/</loc>
@@ -3211,7 +3212,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/huxelrebe/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/huxelrebe-mainz-rhine-bridge-rheinhessen-germany.webp</image:loc></image:image>
@@ -3794,7 +3795,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/reichensteiner/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4127,7 +4128,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/treixadura/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4238,6 +4239,12 @@
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/welschriesling-grape-vineyard-bratislava-slovakia.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://thewinereference.co.uk/grapes/wurzer/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/xarello/</loc>
@@ -4568,9 +4575,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/cava/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/cava-oak-barrels-sant-sadurni-cellar-spain.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/cebreros/</loc>
@@ -5380,9 +5388,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/rueda/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/rueda-medina-del-campo-castillo-de-la-mota-spain.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/rutherglen/</loc>
@@ -5560,6 +5569,7 @@
     <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/ticino-losone-vineyard-rows-aerial-switzerland.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/tierra-del-vino-de-zamora/</loc>
@@ -6935,9 +6945,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/bodegas-jose-pariente-verdejo/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/rueda-medina-del-campo-castillo-de-la-mota-spain.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/bodegas-juan-gil-juan-gil-monastrell/</loc>
@@ -7955,9 +7966,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/codorniu-anna-blanc-de-blancs/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/cava-oak-barrels-sant-sadurni-cellar-spain.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/comando-g-la-bruja-de-rozas/</loc>
@@ -9962,9 +9974,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/juve-and-camps-reserva-de-la-familia/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/cava-oak-barrels-sant-sadurni-cellar-spain.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/kanonkop-pinotage/</loc>
@@ -10388,9 +10401,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/martinsancho-verdejo/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/rueda-medina-del-campo-castillo-de-la-mota-spain.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/mas-amiel-maury-vintage/</loc>
