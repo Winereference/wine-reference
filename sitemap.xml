@@ -480,9 +480,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/aperol-spritz/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/c/aperol-spritz-orange-slice-wine-glass.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/aviation/</loc>
@@ -531,6 +532,7 @@
     <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/c/bloody-mary-highball-lemon-olive-garnish.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/bobby-burns/</loc>
@@ -621,6 +623,7 @@
     <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/c/dry-martini-olives-cocktail-glass-bar.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/el-diablo/</loc>
@@ -639,6 +642,7 @@
     <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/c/espresso-martini-coffee-beans-coupe.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/french-75/</loc>
@@ -777,6 +781,7 @@
     <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/c/mojito-mint-lime-crushed-ice-highball.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/monkey-gland/</loc>
@@ -789,6 +794,7 @@
     <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/c/moscow-mule-copper-mug-lime-wheel.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/naked-and-famous/</loc>
@@ -801,6 +807,7 @@
     <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/c/negroni-cocktail-orange-peel-rocks-glass.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/oaxaca-old-fashioned/</loc>
@@ -813,6 +820,7 @@
     <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/c/old-fashioned-cocktail-orange-peel-crystal-tumbler.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/paloma/</loc>
@@ -849,6 +857,7 @@
     <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/c/pisco-sour-foam-angostura-drops-coupe.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/planters-punch/</loc>
@@ -1089,9 +1098,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/beef-tacos/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/d/beef-tacos-onion-coriander-corn-tortillas.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/beef-wellington/</loc>
@@ -1152,9 +1162,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/buffalo-chicken-wings/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/d/buffalo-chicken-wings-celery-ranch-dip.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/burrata-with-grilled-peaches/</loc>
@@ -1558,9 +1569,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/fish-tacos/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/d/fish-taco-mango-salsa-lime-radish.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/french-onion-soup/</loc>
@@ -1955,9 +1967,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/panna-cotta/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/d/coconut-passion-fruit-panna-cotta-glasses.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/pappardelle-with-duck-ragu/</loc>
@@ -2111,9 +2124,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/pulled-pork/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/d/pulled-pork-sandwich-coleslaw-checked-paper.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/pumpkin-ravioli-with-sage-butter/</loc>
