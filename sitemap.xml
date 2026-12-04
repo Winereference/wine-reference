@@ -377,20 +377,20 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/english-wine/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/seven-sisters-chalk-cliffs-sunset-sussex-england-1600.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/glossary/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1134,6 +1134,12 @@
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/broccoli-and-stilton-soup/</loc>
     <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://thewinereference.co.uk/food-pairing/bubble-and-squeak/</loc>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2705,7 +2711,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/bacchus/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/bacchus-grape-rheinhessen-vineyard-sunrise-germany.webp</image:loc></image:image>
@@ -3081,7 +3087,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/friulano/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/friulano-rosazzo-villa-terraced-vineyards-friuli-italy.webp</image:loc></image:image>
@@ -3579,7 +3585,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/ortega/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/ortega-grape-rhineland-palatinate-vineyards-aerial.webp</image:loc></image:image>
@@ -3992,7 +3998,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/siegerrebe/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -7392,7 +7398,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/chapel-down-bacchus/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/kent-white-chalk-cliffs-coast-england.webp</image:loc></image:image>
@@ -11193,7 +11199,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/renegade-urban-winery-jamie-bacchus-nat-fizz/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -12036,7 +12042,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/westwell-ortega/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/kent-white-chalk-cliffs-coast-england.webp</image:loc></image:image>
