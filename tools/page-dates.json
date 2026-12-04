@@ -2085,8 +2085,8 @@
 "2026-11-07"
 ],
 "grapes/english-sparkling-wine/": [
-"debcf59e90036792",
-"2026-12-02",
+"358db2df58f279e7",
+"2026-12-04",
 "2026-11-07"
 ],
 "grapes/erbaluce/": [
@@ -2240,8 +2240,8 @@
 "2026-11-07"
 ],
 "grapes/hondarrabi-zuri/": [
-"15d3a2086439a0f7",
-"2026-12-02",
+"196596ef633513e8",
+"2026-12-04",
 "2026-11-14"
 ],
 "grapes/huxelrebe/": [
@@ -3285,8 +3285,8 @@
 "2026-11-07"
 ],
 "regions/champagne/": [
-"92a6f4747745088f",
-"2026-12-01",
+"fe2cc66a8e7621bf",
+"2026-12-04",
 "2026-11-07"
 ],
 "regions/cigales/": [
@@ -3600,8 +3600,8 @@
 "2026-11-21"
 ],
 "regions/madeira/": [
-"014c59a6a111ccd8",
-"2026-11-30",
+"f89ea32cd3a0181f",
+"2026-12-04",
 "2026-11-19"
 ],
 "regions/maipo-valley/": [
@@ -4435,8 +4435,8 @@
 "2026-11-11"
 ],
 "stories/": [
-"694793efcc621ac3",
-"2026-12-03",
+"11455db2ccc1234d",
+"2026-12-04",
 "2026-11-07"
 ],
 "stories/cabernet-sauvignon-parents-dna-discovery/": [
@@ -4463,6 +4463,11 @@
 "f38a05d2f6ee3824",
 "2026-12-02",
 "2026-11-27"
+],
+"stories/fortnum-and-mason-history-of-the-christmas-hamper/": [
+"9338b19d1f911651",
+"2026-12-04",
+"2026-12-04"
 ],
 "stories/georgia-qvevri-8000-years-of-wine-in-clay/": [
 "fd4f57076b893c29",
