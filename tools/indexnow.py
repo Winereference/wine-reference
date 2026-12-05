@@ -11,7 +11,8 @@ import datetime, json, re, subprocess, sys, urllib.request
 
 HOST = 'thewinereference.co.uk'
 KEY = '5213b8206923510c66264cdcdf688b2f'
-API = 'https://api.indexnow.org/indexnow'
+# Send to the shared endpoint and to Bing's own (Bing's dashboard credits direct submissions sooner).
+APIS = ['https://api.indexnow.org/indexnow', 'https://www.bing.com/indexnow']
 
 
 def pairs(xml):
@@ -49,17 +50,24 @@ def main():
             urls = [u for u, d in now.items() if d in recent]
     urls = [u for u in urls if u.startswith(f'https://{HOST}/')]
     print(f'IndexNow: {len(urls)} changed page(s) of {len(now)}')
-    for i in range(0, len(urls), 10000):
-        body = json.dumps({'host': HOST, 'key': KEY, 'keyLocation': f'https://{HOST}/{KEY}.txt',
-                           'urlList': urls[i:i + 10000]}).encode()
-        req = urllib.request.Request(API, data=body, headers={'Content-Type': 'application/json; charset=utf-8'})
-        try:
-            with urllib.request.urlopen(req, timeout=30) as r:
-                print('IndexNow response:', r.status)
-        except urllib.error.HTTPError as e:
-            print('IndexNow HTTP error:', e.code, e.read()[:200])
-        except Exception as e:
-            print('IndexNow failed:', e)
+    try:
+        with urllib.request.urlopen(f'https://{HOST}/{KEY}.txt', timeout=20) as r:
+            body = r.read().decode().strip()
+            print('key file:', r.status, 'matches' if body == KEY else f'MISMATCH ({body[:40]!r})')
+    except Exception as e:
+        print('key file check failed:', e)
+    for API in (APIS if urls else []):
+      for i in range(0, len(urls), 10000):
+          body = json.dumps({'host': HOST, 'key': KEY, 'keyLocation': f'https://{HOST}/{KEY}.txt',
+                             'urlList': urls[i:i + 10000]}).encode()
+          req = urllib.request.Request(API, data=body, headers={'Content-Type': 'application/json; charset=utf-8'})
+          try:
+              with urllib.request.urlopen(req, timeout=30) as r:
+                  print('IndexNow response:', API.split('/')[2], r.status)
+          except urllib.error.HTTPError as e:
+              print('IndexNow HTTP error:', e.code, e.read()[:200])
+          except Exception as e:
+              print('IndexNow failed:', e)
 
 
 if __name__ == '__main__':
