@@ -2,11 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://thewinereference.co.uk/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/og-wine-reference-douro-vineyards.jpg</image:loc><image:title>The Wine Reference</image:title></image:image>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/ticino-losone-vineyard-rows-aerial-switzerland.webp</image:loc><image:title>Ticino</image:title><image:caption>Aerial view of vineyard rows beside a parkland course at Losone, Ticino, Switzerland</image:caption></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/mittelrhein-kaub-pfalzgrafenstein-castle-vineyards-germany.webp</image:loc><image:title>Mittelrhein</image:title><image:caption>Pfalzgrafenstein castle on the Rhine at Kaub below terraced vineyards, Mittelrhein, Germany</image:caption></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/neuchatel-castle-old-town-lake-switzerland.webp</image:loc><image:title>Neuchâtel</image:title><image:caption>Neuchâtel castle and collegiate church above the old town and lake, Switzerland</image:caption></image:image>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/cava-oak-barrels-sant-sadurni-cellar-spain.webp</image:loc><image:title>Cava</image:title><image:caption>Stacked oak barrels in a Cava cellar at Sant Sadurní d'Anoia, Spain</image:caption></image:image>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/rueda-medina-del-campo-castillo-de-la-mota-spain.webp</image:loc><image:title>Rueda</image:title><image:caption>Brick keep of Castillo de la Mota in Medina del Campo, Rueda, Spain</image:caption></image:image>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/valais-visperterminen-terraced-vineyards-switzerland.webp</image:loc><image:title>Valais</image:title><image:caption>Autumn vineyard terraces with dry-stone walls at Visperterminen, Valais, Switzerland</image:caption></image:image>
