@@ -398,7 +398,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -3076,7 +3076,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/fiano/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3225,8 +3225,14 @@
     <image:image><image:loc>https://thewinereference.co.uk/img/p/gruner-veltliner-wachau-terraces-danube-austria.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://thewinereference.co.uk/grapes/gutenborner/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://thewinereference.co.uk/grapes/harslevelu/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/harslevelu-tokaj-river-black-white-hungary.webp</image:loc></image:image>
@@ -3896,7 +3902,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/roussanne/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4283,7 +4289,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/xinomavro/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/xinomavro-kastoria-lake-town-macedonia-greece.webp</image:loc></image:image>
