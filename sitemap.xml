@@ -428,7 +428,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/stories/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -3652,7 +3652,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/pedro-ximenez/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/pedro-ximenez-cordoba-roman-bridge-mezquita-spain.webp</image:loc></image:image>
@@ -6300,6 +6300,13 @@
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/s/foie-gras-terrine-with-toast-and-cherries.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://thewinereference.co.uk/stories/sherry-trifle-and-mince-pies-britains-christmas-wine/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/s/mince-pies-star-pastry-lids-baking-tin-mincemeat.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/stories/smoking-bishop-charles-dickens-christmas-port-punch/</loc>
