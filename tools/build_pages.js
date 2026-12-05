@@ -267,7 +267,7 @@ ${XM.courses.map(c=>{const xs=items.filter(it=>it[0]==c);return xs.length?`<h2>$
 <h2>Planning the wines for Christmas Day</h2><p>If you want to keep it simple, three bottles cover the whole meal: an English traditional-method sparkling wine for the canapés and starters, an English Pinot Noir for the turkey, goose or ham, and a bottle of Port or Madeira for the Stilton and the puddings. Chill the sparkling wine for a few hours, serve the Pinot Noir slightly cool, and open the Port an hour before the cheese.</p>
 <p><a class="btn" href="${up}english-wine/">Explore English and Welsh wine</a> <a class="btn" href="${up}food-pairing/">All food and wine pairings</a></p>`;
     pages.push([rel,page({rel,title:TT('Traditional English Christmas Food: 20 Dishes and Their Perfect Wines','English Christmas Food and Wine: 20 Pairings','English Christmas Food and Wine'),
-      desc:'20 traditional English Christmas dishes, from smoked salmon and roast turkey to Stilton and Christmas pudding, with the perfect wine and an English or Welsh bottle for each.',
+      desc:'20 traditional English Christmas dishes, from roast turkey to Stilton and Christmas pudding, with the perfect wine and an English or Welsh bottle for each.',
       keywords:['English Christmas food','Christmas dinner wine pairing','what wine with Christmas dinner','traditional British Christmas food','English wine Christmas','wine with turkey','Port and Stilton','wine with Christmas pudding'],
       h1:'A Traditional English Christmas: 20 Festive Dishes and Their Perfect Wines',crumbs:[['Food pairing','food-pairing/'],['English Christmas food',rel]],body,
       ...(hero?{img:'img/d/'+hero[0],imgAlt:hero[3]}:{}),
