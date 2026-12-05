@@ -184,3 +184,10 @@ video.clip{display:block;width:100%;height:auto;border-radius:16px;background:va
 .xm img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:12px;display:block}
 .xm .credit{margin:4px 0 10px}
 @media(max-width:560px){.toc ol{columns:1}}
+
+/* Wine Library hub compact list (5 Dec 2026) */
+.wl-compact{list-style:none;padding:0;margin:8px 0 18px;columns:2;column-gap:28px}
+.wl-compact li{break-inside:avoid;padding:5px 0;border-bottom:1px solid #f0e8ea;line-height:1.35}
+.wl-compact .muted{display:block;font-size:.85em}
+h2 small{font-size:.6em;color:#8a7a7e;font-weight:400}
+@media(max-width:640px){.wl-compact{columns:1}}
