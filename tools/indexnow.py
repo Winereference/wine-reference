@@ -32,6 +32,17 @@ def main():
                 print('previous sitemap not available:', str(e)[:120])
         if old:
             urls = [u for u, d in now.items() if old.get(u) != d]
+            # Same-day edits keep the same <lastmod>, so also compare the content fingerprints in tools/page-dates.json.
+            try:
+                pd_now = json.load(open('tools/page-dates.json', encoding='utf-8'))
+                pd_old = json.loads(subprocess.run(['git', 'show', f'{arg}:tools/page-dates.json'], capture_output=True, text=True, check=True).stdout)
+                base = f'https://{HOST}/'
+                for rel, v in pd_now.items():
+                    u = base + rel
+                    if u in now and u not in urls and (pd_old.get(rel) or [None])[0] != v[0]:
+                        urls.append(u)
+            except Exception as e:
+                print('page fingerprints not compared:', str(e)[:120])
         else:
             day = datetime.date.today()
             recent = {str(day), str(day - datetime.timedelta(days=1))}
