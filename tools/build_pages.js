@@ -115,7 +115,7 @@ ${/^https:\/\//.test(NL.action||'')?`<div class="support nl"><h2>The Wine Refere
 <div class="support"><h2>Support The Wine Reference</h2><p>This guide is free, with no paywall. If it helped you choose a bottle, you can buy me a glass and keep it growing.</p><a class="btn" href="https://ko-fi.com/winereference" target="_blank" rel="noopener">🍷 Buy me a glass</a></div>
 </main>
 <footer><div class="in"><div class="cols"><div><b>The Wine Reference</b><p>A free wine guide by Diego Muntoni, head of bars and beverage, WSET Diploma, Graham's Port Ambassador.</p><p><a href="${up}">Open the interactive guide →</a></p></div>
-<nav aria-label="Learn"><h4>Learn</h4><a href="${up}grapes/">Grape varieties</a><a href="${up}regions/">Wine regions</a><a href="${up}english-wine/">English and Welsh wine</a><a href="${up}glossary/">Wine glossary</a><a href="${up}careers/">Sommelier careers</a></nav>
+<nav aria-label="Learn"><h4>Learn</h4><a href="${up}grapes/">Grape varieties</a><a href="${up}regions/">Wine regions</a><a href="${up}english-wine/">English and Welsh wine</a><a href="${up}english-christmas-food/">English Christmas food and wine</a><a href="${up}glossary/">Wine glossary</a><a href="${up}careers/">Sommelier careers</a></nav>
 <nav aria-label="Explore"><h4>Explore</h4><a href="${up}wine-library/">Wine Library</a><a href="${up}food-pairing/">Food and wine pairing</a><a href="${up}spirits/">Spirits</a><a href="${up}cocktails/">Cocktails</a><a href="${up}stories/">Wine stories</a></nav>
 <nav aria-label="About"><h4>About</h4><a href="${up}about/">About Diego</a><a href="${up}contact/">Contact</a><a href="${up}newsletter/">Newsletter</a><a href="${up}privacy/">Privacy policy</a></nav></div>
 <p>For reference only. Please enjoy responsibly. Over 18s only (21 in the USA).</p></div></footer>
@@ -249,6 +249,29 @@ ${dp.length?`<h2>British food with English and Welsh wine</h2>${dishList(dp,up)}
       keywords:['English wine','Welsh wine','English sparkling wine','English wine regions','Bacchus','Sussex wine','Kent wine','Welsh vineyards','wine made in England'],
       h1:'Made in England and Wales',crumbs:[['English and Welsh wine',rel]],body,img:'img/p/seven-sisters-chalk-cliffs-sunset-sussex-england-1600.webp',imgAlt:'Seven Sisters chalk cliffs glowing at sunset on the Sussex coast, England',
       jsonld:{"@type":"Article","headline":"Made in England and Wales: a guide to English and Welsh wine","description":"English and Welsh wine regions, grapes, labels and wines to try.","author":{"@type":"Person","name":"Diego Muntoni","jobTitle":"Head of Bars and Beverage"},"mainEntityOfPage":SITE+rel}})]);}
+  // ---- A Traditional English Christmas: 20 festive dishes and their wines (5 Dec 2026): english-christmas-food/ ----
+  {const XM=require('./xmas_menu.js'),rel='english-christmas-food/',up='../',DPHX=D.DPH||{};
+    const byD=new Map(DP.map(x=>[x.d,x])),wByPW=new Map(WL.map(w=>[w.p+'|'+w.w,w]));
+    const items=XM.items.filter(it=>byD.has(it[1])&&DPHX[it[1]]);
+    if(items.length!=XM.items.length)console.error('xmas menu: missing dish or photo for',XM.items.filter(it=>!items.includes(it)).map(it=>it[1]).join(', '));
+    let n=0;const card=it=>{const [course,d,t,desc,pair,pick,why]=it,x=byD.get(d),ph=DPHX[d];n++;
+      const w=pick&&wByPW.get(pick[0]+'|'+pick[1]);
+      const pk=pick?`<p><b>From England or Wales:</b> ${w?`<a href="${up}wine-library/${WSL.get(w)}/">${esc(pick[0])} ${esc(pick[1])}</a>`:`${esc(pick[0])} ${esc(pick[1])}`} (${esc(pick[2])})</p>`:'';
+      return `<section class="xm" id="${slug(t)}"><h3>${n}. ${esc(t)}</h3><img src="${up}img/d/${esc(ph[0])}" alt="${esc(ph[3]||t)}" width="800" height="533" loading="lazy" decoding="async"><p class="credit">Photo: <a href="https://unsplash.com/@${esc(ph[2])}?utm_source=wine_reference&amp;utm_medium=referral" target="_blank" rel="noopener noreferrer">${esc(ph[1])}</a> on Unsplash</p>
+<p>${esc(desc)}</p><p><b>Perfect pairing:</b> ${esc(pair)}</p>${pk}<p>${linkStory([why],up,rel).html[0]}</p><p><a href="${up}food-pairing/${DSL.get(x)}/">More on ${esc(t.toLowerCase())} and wine →</a></p></section>`};
+    const hero=DPHX['Roast turkey'];
+    const body=`${hero?`<img class="hero" src="${up}img/d/${esc(hero[0])}" alt="${esc(hero[3])}" width="800" height="533" fetchpriority="high" decoding="async"><p class="credit">Photo: <a href="https://unsplash.com/@${esc(hero[2])}?utm_source=wine_reference&amp;utm_medium=referral" target="_blank" rel="noopener noreferrer">${esc(hero[1])}</a> on Unsplash</p>`:''}
+<p class="lead">${esc(XM.intro[0])}</p><p>${esc(XM.intro[1])}</p>
+<nav class="toc" aria-label="Dishes"><ol>${items.map(it=>`<li><a href="#${slug(it[2])}">${esc(it[2])}</a></li>`).join('')}</ol></nav>
+${XM.courses.map(c=>{const xs=items.filter(it=>it[0]==c);return xs.length?`<h2>${esc(c)}</h2>${xs.map(card).join('\n')}`:''}).join('\n')}
+<h2>Planning the wines for Christmas Day</h2><p>If you want to keep it simple, three bottles cover the whole meal: an English traditional-method sparkling wine for the canapés and starters, an English Pinot Noir for the turkey, goose or ham, and a bottle of Port or Madeira for the Stilton and the puddings. Chill the sparkling wine for a few hours, serve the Pinot Noir slightly cool, and open the Port an hour before the cheese.</p>
+<p><a class="btn" href="${up}english-wine/">Explore English and Welsh wine</a> <a class="btn" href="${up}food-pairing/">All food and wine pairings</a></p>`;
+    pages.push([rel,page({rel,title:TT('Traditional English Christmas Food: 20 Dishes and Their Perfect Wines','English Christmas Food and Wine: 20 Pairings','English Christmas Food and Wine'),
+      desc:'20 traditional English Christmas dishes, from smoked salmon and roast turkey to Stilton and Christmas pudding, with the perfect wine and an English or Welsh bottle for each.',
+      keywords:['English Christmas food','Christmas dinner wine pairing','what wine with Christmas dinner','traditional British Christmas food','English wine Christmas','wine with turkey','Port and Stilton','wine with Christmas pudding'],
+      h1:'A Traditional English Christmas: 20 Festive Dishes and Their Perfect Wines',crumbs:[['Food pairing','food-pairing/'],['English Christmas food',rel]],body,
+      ...(hero?{img:'img/d/'+hero[0],imgAlt:hero[3]}:{}),
+      jsonld:{"@type":"Article","headline":XM.title,"description":"20 traditional English Christmas dishes with the perfect wine for each.","author":{"@type":"Person","name":"Diego Muntoni"},"mainEntityOfPage":SITE+rel}})]);}
 
   // ---------- GRAPES ----------
   const typeWord=t=>({Red:'red grape',White:'white grape',Sparkling:'sparkling wine style',Rosé:'rosé style'}[t]||'wine style');
