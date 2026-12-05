@@ -367,7 +367,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -422,7 +422,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/spirits/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -464,7 +464,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/absinthe-drip/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -562,7 +562,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/brandy-crusta/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -616,7 +616,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/death-in-the-afternoon/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -685,6 +685,12 @@
   <url>
     <loc>https://thewinereference.co.uk/cocktails/gold-rush/</loc>
     <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://thewinereference.co.uk/cocktails/grasshopper/</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -806,7 +812,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/naked-and-famous/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -819,7 +825,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/oaxaca-old-fashioned/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -875,7 +881,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/ramos-gin-fizz/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -899,7 +905,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/sherry-cobbler/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5965,7 +5971,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/spirits/highlands/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/highlands-glencoe-valley-and-stream-scotland.webp</image:loc></image:image>
@@ -6134,7 +6140,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/spirits/speyside/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/speyside-craigellachie-bridge-river-spey-scotland.webp</image:loc></image:image>
