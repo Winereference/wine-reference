@@ -362,7 +362,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/careers/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -492,6 +492,12 @@
   <url>
     <loc>https://thewinereference.co.uk/careers/sommelier-qualifications-cms-vs-wset/</loc>
     <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://thewinereference.co.uk/careers/sommelier-salary-pay-tips-tronc-progression/</loc>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
