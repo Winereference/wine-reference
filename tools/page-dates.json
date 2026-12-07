@@ -155,8 +155,8 @@
 "2026-11-12"
 ],
 "cocktails/daiquiri/": [
-"dfbda77a78cde16e",
-"2026-12-06",
+"c176555813151253",
+"2026-12-07",
 "2026-11-12"
 ],
 "cocktails/death-in-the-afternoon/": [
@@ -195,8 +195,8 @@
 "2026-11-12"
 ],
 "cocktails/gin-and-tonic/": [
-"95f80c4c5b38922a",
-"2026-12-06",
+"6c738ce9ef9d3ad9",
+"2026-12-07",
 "2026-11-12"
 ],
 "cocktails/gin-basil-smash/": [
@@ -240,8 +240,8 @@
 "2026-11-18"
 ],
 "cocktails/irish-coffee/": [
-"3014c5f682543ee8",
-"2026-12-06",
+"b1ed3617de2271ef",
+"2026-12-07",
 "2026-11-12"
 ],
 "cocktails/jack-rose/": [
@@ -275,13 +275,13 @@
 "2026-11-12"
 ],
 "cocktails/manhattan/": [
-"bc70d79a073c3635",
-"2026-12-06",
+"82d113f21c40ce05",
+"2026-12-07",
 "2026-11-12"
 ],
 "cocktails/margarita/": [
-"2a8e3cebb600b70a",
-"2026-12-06",
+"57cdac0519e9d729",
+"2026-12-07",
 "2026-11-12"
 ],
 "cocktails/martinez/": [
@@ -300,8 +300,8 @@
 "2026-12-03"
 ],
 "cocktails/mint-julep/": [
-"690b29593fb486d9",
-"2026-12-06",
+"d081b6cef8459f1f",
+"2026-12-07",
 "2026-11-12"
 ],
 "cocktails/mojito/": [
@@ -355,8 +355,8 @@
 "2026-11-12"
 ],
 "cocktails/pina-colada/": [
-"c55953d66464b909",
-"2026-12-06",
+"02222a6d171c9821",
+"2026-12-07",
 "2026-11-12"
 ],
 "cocktails/pisco-punch/": [
@@ -455,8 +455,8 @@
 "2026-11-12"
 ],
 "cocktails/whiskey-sour/": [
-"0104057502f9be26",
-"2026-12-06",
+"c17cfa3bd9a26e5a",
+"2026-12-07",
 "2026-11-12"
 ],
 "cocktails/whisky-highball/": [
@@ -490,7 +490,7 @@
 "2026-12-05"
 ],
 "english-wine/": [
-"53d596a01f03b9e9",
+"543af01df994a6ee",
 "2026-12-07",
 "2026-11-29"
 ],
@@ -560,8 +560,8 @@
 "2026-11-19"
 ],
 "food-pairing/beef-bourguignon/": [
-"48b7569880490ec6",
-"2026-12-06",
+"319ec8b613e650bb",
+"2026-12-07",
 "2026-11-19"
 ],
 "food-pairing/beef-bulgogi/": [
@@ -710,8 +710,8 @@
 "2026-11-19"
 ],
 "food-pairing/cheese-fondue/": [
-"b9a8eb378f09cdbb",
-"2026-12-06",
+"bd9f1fb8dfbf63b7",
+"2026-12-07",
 "2026-11-19"
 ],
 "food-pairing/cheese-scones/": [
@@ -755,8 +755,8 @@
 "2026-11-19"
 ],
 "food-pairing/chicken-caesar-salad/": [
-"cc54a6852c951d2e",
-"2026-12-06",
+"894af13797c4032f",
+"2026-12-07",
 "2026-11-19"
 ],
 "food-pairing/chicken-chasseur/": [
@@ -840,8 +840,8 @@
 "2026-11-19"
 ],
 "food-pairing/chilli-con-carne/": [
-"1fedecb751cbfe38",
-"2026-12-06",
+"9d3875d8c05916a1",
+"2026-12-07",
 "2026-11-19"
 ],
 "food-pairing/chocolate-brownies/": [
@@ -1230,8 +1230,8 @@
 "2026-11-19"
 ],
 "food-pairing/mushroom-risotto/": [
-"b413e0fc6da82e09",
-"2026-12-06",
+"1892e49f23a63d10",
+"2026-12-07",
 "2026-11-19"
 ],
 "food-pairing/mushroom-stroganoff/": [
@@ -1550,8 +1550,8 @@
 "2026-11-19"
 ],
 "food-pairing/salmon/": [
-"e6b78b12ba61ea05",
-"2026-12-06",
+"87f6b0c8f8939046",
+"2026-12-07",
 "2026-11-19"
 ],
 "food-pairing/salt-and-pepper-squid/": [
@@ -2585,7 +2585,7 @@
 "2026-11-29"
 ],
 "grapes/ortega/": [
-"ade5269b5bd354c4",
+"34d869a2a77394a4",
 "2026-12-07",
 "2026-11-15"
 ],
@@ -8895,7 +8895,7 @@
 "2026-11-15"
 ],
 "wine-library/westwell-ortega/": [
-"fa21486e8b74a530",
+"afdaec27bf12cd60",
 "2026-12-07",
 "2026-11-30"
 ],

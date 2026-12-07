@@ -643,9 +643,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/daiquiri/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/c/daiquiri-lime-twist-stemmed-glass.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/death-in-the-afternoon/</loc>
@@ -693,9 +694,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/gin-and-tonic/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/c/gin-and-tonic-copa-glass-lime-wedges.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/gin-basil-smash/</loc>
@@ -747,9 +749,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/irish-coffee/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/c/irish-coffee-cream-topped-footed-glass.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/jack-rose/</loc>
@@ -789,15 +792,17 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/manhattan/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/c/manhattan-cocktail-coupe-cherries.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/margarita/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/c/margarita-salt-rim-lime-wheel-seaside.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/martinez/</loc>
@@ -819,9 +824,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/mint-julep/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/c/mint-julep-metal-cup-crushed-ice-mint.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/mojito/</loc>
@@ -889,9 +895,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/pina-colada/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/c/pina-colada-hurricane-glass-cherry-pineapple.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/pisco-punch/</loc>
@@ -1010,9 +1017,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/whiskey-sour/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/c/whiskey-sour-foam-orange-peel-rocks-glass.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/whisky-highball/</loc>
@@ -1114,9 +1122,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/beef-bourguignon/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/d/beef-bourguignon-red-wine-stew-bowl.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/beef-bulgogi/</loc>
@@ -1304,9 +1313,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/cheese-fondue/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/d/cheese-fondue-bread-cube-fork-pot.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/cheese-scones/</loc>
@@ -1358,9 +1368,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/chicken-caesar-salad/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/d/chicken-caesar-salad-romaine-white-platter.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/chicken-chasseur/</loc>
@@ -1462,9 +1473,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/chilli-con-carne/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/d/chilli-con-carne-beans-ceramic-bowl.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/chocolate-brownies/</loc>
@@ -1946,9 +1958,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/mushroom-risotto/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/d/mushroom-risotto-parsley-dark-bowl.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/mushroom-stroganoff/</loc>
@@ -2352,9 +2365,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/salmon/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/d/seared-salmon-fillet-greens-dark-plate.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/salt-and-pepper-squid/</loc>
