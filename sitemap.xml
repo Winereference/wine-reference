@@ -425,7 +425,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2842,7 +2842,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/baco-noir/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/baco-noir-prince-edward-county-lake-shore-ontario.webp</image:loc></image:image>
@@ -3801,7 +3801,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/piedirosso/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/piedirosso-grape-mount-vesuvius-volcanic-slope.webp</image:loc></image:image>
@@ -3890,7 +3890,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/prieto-picudo/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/prieto-picudo-leon-old-town-hall-plaza-spain.webp</image:loc></image:image>
@@ -3930,6 +3930,12 @@
     <image:image><image:loc>https://thewinereference.co.uk/img/p/regent-baden-yellow-vineyard-rows-freiburg-germany.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://thewinereference.co.uk/grapes/regner/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://thewinereference.co.uk/grapes/reichensteiner/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
@@ -3951,14 +3957,14 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/rkatsiteli/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/rkatsiteli-grapes-vine-stone-wall-tbilisi-georgia.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/robola/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/robola-kefalonia-assos-village-bay-greece.webp</image:loc></image:image>
