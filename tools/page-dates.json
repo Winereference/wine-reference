@@ -2080,8 +2080,8 @@
 "2026-11-07"
 ],
 "grapes/ciliegiolo/": [
-"54045f2c913f4e7c",
-"2026-12-06",
+"341d4f456b70825d",
+"2026-12-07",
 "2026-11-19"
 ],
 "grapes/cinsault/": [
@@ -2125,8 +2125,8 @@
 "2026-11-29"
 ],
 "grapes/dolcetto/": [
-"947b9a334e9bf77e",
-"2026-12-06",
+"e9f2db1c4ba65cef",
+"2026-12-07",
 "2026-11-07"
 ],
 "grapes/dornfelder/": [
@@ -2210,8 +2210,8 @@
 "2026-11-07"
 ],
 "grapes/freisa/": [
-"981b6aed55c31f04",
-"2026-12-06",
+"6b9dd2eadd373abc",
+"2026-12-07",
 "2026-11-15"
 ],
 "grapes/friulano/": [
@@ -2280,8 +2280,8 @@
 "2026-11-07"
 ],
 "grapes/grignolino/": [
-"fa7d89d746f957c3",
-"2026-12-06",
+"575b5a0f270f223b",
+"2026-12-07",
 "2026-11-14"
 ],
 "grapes/grillo/": [
@@ -2665,7 +2665,7 @@
 "2026-11-16"
 ],
 "grapes/pinot-blanc/": [
-"c09b580a4010bfd8",
+"19bf927bb4155333",
 "2026-12-07",
 "2026-11-07"
 ],
@@ -2675,7 +2675,7 @@
 "2026-11-07"
 ],
 "grapes/pinot-meunier/": [
-"0aeb6719013a20f5",
+"4076c82454ecdf37",
 "2026-12-07",
 "2026-11-07"
 ],
@@ -2790,7 +2790,7 @@
 "2026-11-29"
 ],
 "grapes/rondo/": [
-"785b79ddc80389c3",
+"3e1759cfa9471960",
 "2026-12-07",
 "2026-11-29"
 ],
@@ -2855,8 +2855,8 @@
 "2026-11-07"
 ],
 "grapes/schiava/": [
-"b3118d06c5c85b88",
-"2026-12-06",
+"27b59599a13f122e",
+"2026-12-07",
 "2026-11-07"
 ],
 "grapes/schioppettino/": [
@@ -2925,7 +2925,7 @@
 "2026-11-07"
 ],
 "grapes/syrah-shiraz/": [
-"a85262ce9929109f",
+"65445627330c3679",
 "2026-12-07",
 "2026-11-07"
 ],
@@ -3040,8 +3040,8 @@
 "2026-11-07"
 ],
 "grapes/vermentino/": [
-"b2378276df3742b6",
-"2026-12-06",
+"bcf0deb35fe536b6",
+"2026-12-07",
 "2026-11-07"
 ],
 "grapes/vernaccia/": [
@@ -3655,8 +3655,8 @@
 "2026-11-07"
 ],
 "regions/liguria/": [
-"6759a1e486e07d1a",
-"2026-12-06",
+"2241ea80fb5c8967",
+"2026-12-07",
 "2026-11-07"
 ],
 "regions/limari-valley/": [
@@ -3675,8 +3675,8 @@
 "2026-11-07"
 ],
 "regions/lombardy/": [
-"9ae32013889b428d",
-"2026-12-06",
+"43880f62d73eef75",
+"2026-12-07",
 "2026-11-07"
 ],
 "regions/lujan-de-cuyo/": [
@@ -3885,8 +3885,8 @@
 "2026-11-25"
 ],
 "regions/piedmont/": [
-"96602856958a5a36",
-"2026-12-06",
+"cbc9fd1d548d3f34",
+"2026-12-07",
 "2026-11-07"
 ],
 "regions/pla-de-bages/": [
@@ -4135,8 +4135,8 @@
 "2026-11-07"
 ],
 "regions/tuscany/": [
-"4104e1e568101b89",
-"2026-12-06",
+"4d11a4ecd20e32c8",
+"2026-12-07",
 "2026-11-07"
 ],
 "regions/ucles/": [
@@ -4215,8 +4215,8 @@
 "2026-12-02"
 ],
 "regions/veneto/": [
-"0be1194c68143b14",
-"2026-12-06",
+"49fd0d71d40d2c15",
+"2026-12-07",
 "2026-11-07"
 ],
 "regions/vienna/": [
@@ -4745,7 +4745,7 @@
 "2026-11-08"
 ],
 "wine-library/albury-organic-vineyard-silent-pool-rose/": [
-"e9cfd4342a13f21f",
+"e22eba6a8efd636e",
 "2026-12-07",
 "2026-12-02"
 ],
@@ -4810,7 +4810,7 @@
 "2026-11-09"
 ],
 "wine-library/ancre-hill-estates-blanc-de-noirs/": [
-"4f7b2726a29b7633",
+"ef308bab731a07a4",
 "2026-12-07",
 "2026-12-01"
 ],
@@ -5285,7 +5285,7 @@
 "2026-11-08"
 ],
 "wine-library/bolney-wine-estate-lychgate-red/": [
-"267dcc21ddbca956",
+"68b6db49ba5cbe82",
 "2026-12-07",
 "2026-12-01"
 ],
@@ -5370,12 +5370,12 @@
 "2026-11-08"
 ],
 "wine-library/camel-valley-bacchus-dry/": [
-"4c2c26283a554bbb",
+"371ee3aa67206736",
 "2026-12-07",
 "2026-12-05"
 ],
 "wine-library/camel-valley-camel-valley-brut/": [
-"38450b6cf745e740",
+"40d0c1b316c0a3a8",
 "2026-12-07",
 "2026-11-09"
 ],
@@ -5385,7 +5385,7 @@
 "2026-12-07"
 ],
 "wine-library/camel-valley-pinot-noir-rose-brut/": [
-"37b791fc17f0a388",
+"4a7e9ad546c7f371",
 "2026-12-07",
 "2026-11-21"
 ],
@@ -5515,7 +5515,7 @@
 "2026-11-17"
 ],
 "wine-library/chapel-down-bacchus/": [
-"001440956ce64f8c",
+"4eaa5250293d26de",
 "2026-12-07",
 "2026-11-30"
 ],
@@ -6400,7 +6400,7 @@
 "2026-11-08"
 ],
 "wine-library/denbies-wine-estate-greenfields-cuvee/": [
-"1d4ce9fc4b6f04ad",
+"2a27afa1cc324820",
 "2026-12-07",
 "2026-11-09"
 ],
@@ -7205,12 +7205,12 @@
 "2026-12-07"
 ],
 "wine-library/gwinllan-conwy-rondo/": [
-"72cfdacff914e31d",
+"18627ae5843b892b",
 "2026-12-07",
 "2026-12-05"
 ],
 "wine-library/gwinllan-conwy-solaris/": [
-"6a2f2a06fbadb276",
+"55b8f71f8c2f3797",
 "2026-12-07",
 "2026-12-04"
 ],
@@ -7575,12 +7575,12 @@
 "2026-11-08"
 ],
 "wine-library/llaethliw-vineyard-white/": [
-"f7ef8415ced40259",
+"bb31939afbd00e20",
 "2026-12-07",
 "2026-12-02"
 ],
 "wine-library/llanerch-vineyard-cariad-sparkling-brut/": [
-"2c03661d2d72b2b5",
+"e2c4bfe5f286da97",
 "2026-12-07",
 "2026-12-03"
 ],
@@ -7665,7 +7665,7 @@
 "2026-11-17"
 ],
 "wine-library/lyme-bay-winery-bacchus/": [
-"28462015adda9a19",
+"b6ff816ab218e502",
 "2026-12-07",
 "2026-12-01"
 ],
@@ -8300,7 +8300,7 @@
 "2026-11-30"
 ],
 "wine-library/renegade-urban-winery-jamie-bacchus-nat-fizz/": [
-"192736a6d8791433",
+"365b82397d2a09f9",
 "2026-12-07",
 "2026-11-08"
 ],
@@ -8310,7 +8310,7 @@
 "2026-11-30"
 ],
 "wine-library/renegade-urban-winery-sherika/": [
-"bbcb6bfd43d147b1",
+"0280b8353ef48ebc",
 "2026-12-07",
 "2026-11-08"
 ],
@@ -8925,7 +8925,7 @@
 "2026-11-30"
 ],
 "wine-library/white-castle-vineyard-pinot-noir-precoce/": [
-"a8a3dd1174dc1173",
+"d66eeaedf5a16c99",
 "2026-12-07",
 "2026-11-30"
 ],
