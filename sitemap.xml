@@ -419,7 +419,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/glossary/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -455,7 +455,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/stories/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -3626,7 +3626,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/muscat/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/muscat-alsace-vineyard-misty-valley-france.webp</image:loc></image:image>
@@ -3748,7 +3748,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/pedro-ximenez/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/pedro-ximenez-cordoba-roman-bridge-mezquita-spain.webp</image:loc></image:image>
@@ -5185,7 +5185,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/madeira/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/madeira-seixal-vineyard-terraces-coast-portugal.webp</image:loc></image:image>
@@ -5841,7 +5841,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/valdepenas/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6330,6 +6330,13 @@
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/s/avignon-palais-des-papes-chateauneuf-du-pape-ufo-ban.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://thewinereference.co.uk/stories/christmas-pudding-and-brandy-history-of-the-flaming-pudding/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/s/brandy-snifter-glass-wooden-table-cheese-board.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/stories/christmas-truce-1914-beer-schnapps-and-plum-pudding/</loc>

@@ -1840,8 +1840,8 @@
 "2026-11-19"
 ],
 "glossary/": [
-"8b0cafd6d9ced591",
-"2026-12-06",
+"bfc5ea7705daa2e0",
+"2026-12-07",
 "2026-11-07"
 ],
 "grapes/": [
@@ -1940,7 +1940,7 @@
 "2026-11-07"
 ],
 "grapes/baco-noir/": [
-"d725bda6041df9a4",
+"45005062da5eae4b",
 "2026-12-07",
 "2026-11-18"
 ],
@@ -2515,8 +2515,8 @@
 "2026-11-17"
 ],
 "grapes/muscat/": [
-"57eb8bae273b514e",
-"2026-12-06",
+"2bec3e1583bdda84",
+"2026-12-07",
 "2026-11-07"
 ],
 "grapes/nebbiolo/": [
@@ -2605,8 +2605,8 @@
 "2026-11-07"
 ],
 "grapes/pedro-ximenez/": [
-"3c8df2e1ed6fa6ee",
-"2026-12-06",
+"cd9cd56b0efaa833",
+"2026-12-07",
 "2026-11-07"
 ],
 "grapes/pet-nat-petillant-naturel/": [
@@ -2645,7 +2645,7 @@
 "2026-11-10"
 ],
 "grapes/piedirosso/": [
-"788a1e0233546de7",
+"0115e4d6efd0f129",
 "2026-12-07",
 "2026-11-13"
 ],
@@ -2710,7 +2710,7 @@
 "2026-11-11"
 ],
 "grapes/prieto-picudo/": [
-"9604fb2df43a1e1d",
+"4b6fc61e50be5317",
 "2026-12-07",
 "2026-11-17"
 ],
@@ -2760,12 +2760,12 @@
 "2026-11-07"
 ],
 "grapes/rkatsiteli/": [
-"ae8abe0c42c701f7",
+"8ec3559e198a0203",
 "2026-12-07",
 "2026-11-07"
 ],
 "grapes/robola/": [
-"caef105be8a72cc8",
+"38e5af8e806a22d8",
 "2026-12-07",
 "2026-11-19"
 ],
@@ -3685,8 +3685,8 @@
 "2026-11-21"
 ],
 "regions/madeira/": [
-"fa602f4ca0a644d5",
-"2026-12-06",
+"3919369a48dfd4c6",
+"2026-12-07",
 "2026-11-19"
 ],
 "regions/maipo-valley/": [
@@ -3970,7 +3970,7 @@
 "2026-11-08"
 ],
 "regions/rutherglen/": [
-"8c7e38a62c75f8d0",
+"b6c4291500f2b016",
 "2026-12-07",
 "2026-11-17"
 ],
@@ -4170,8 +4170,8 @@
 "2026-11-08"
 ],
 "regions/valdepenas/": [
-"a28ef0b881ee6cad",
-"2026-12-06",
+"7421bbc2297ddd9b",
+"2026-12-07",
 "2026-11-08"
 ],
 "regions/vale-do-sao-francisco/": [
@@ -4535,8 +4535,8 @@
 "2026-11-11"
 ],
 "stories/": [
-"bda4046b29399c40",
-"2026-12-06",
+"6c4febb59e29cb74",
+"2026-12-07",
 "2026-11-07"
 ],
 "stories/cabernet-sauvignon-parents-dna-discovery/": [
@@ -4548,6 +4548,11 @@
 "6f589780086c95a3",
 "2026-12-06",
 "2026-11-13"
+],
+"stories/christmas-pudding-and-brandy-history-of-the-flaming-pudding/": [
+"4bfad48e32623990",
+"2026-12-07",
+"2026-12-07"
 ],
 "stories/christmas-truce-1914-beer-schnapps-and-plum-pudding/": [
 "5cdcc1e6717357cc",
