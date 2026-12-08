@@ -3280,8 +3280,8 @@
 "2026-11-08"
 ],
 "regions/bordeaux/": [
-"cd2f9402ceea9fae",
-"2026-12-07",
+"82e31a5c0e97f456",
+"2026-12-08",
 "2026-11-07"
 ],
 "regions/bullas/": [
@@ -4575,8 +4575,8 @@
 "2026-11-11"
 ],
 "stories/": [
-"6c4febb59e29cb74",
-"2026-12-07",
+"0eb7ff9f01fcb86d",
+"2026-12-08",
 "2026-11-07"
 ],
 "stories/cabernet-sauvignon-parents-dna-discovery/": [
@@ -4633,6 +4633,11 @@
 "0139d24323ad40a1",
 "2026-12-06",
 "2026-11-19"
+],
+"stories/hogmanay-auld-lang-syne-and-scotlands-love-of-claret/": [
+"5875bed829cd13d2",
+"2026-12-08",
+"2026-12-08"
 ],
 "stories/judgment-of-paris-1976/": [
 "6cc8c3e3c832dec8",
