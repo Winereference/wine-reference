@@ -428,7 +428,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2950,6 +2950,12 @@
     <image:image><image:loc>https://thewinereference.co.uk/img/p/saint-emilion-vineyard-cabernet-franc-bordeaux.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://thewinereference.co.uk/grapes/cabernet-jura/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://thewinereference.co.uk/grapes/cabernet-sauvignon/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
@@ -3062,7 +3068,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/ciliegiolo/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/ciliegiolo-pitigliano-medieval-alley-tuscany.webp</image:loc></image:image>
@@ -3239,7 +3245,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/freisa/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/freisa-grape-barolo-langhe-hills-piedmont.webp</image:loc></image:image>
@@ -4676,7 +4682,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/calabria/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/calabria-countryside-fields-cropani-italy.webp</image:loc></image:image>
@@ -5004,7 +5010,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/hampshire/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/hampshire-thatched-cottage-braishfield-test-valley-england.webp</image:loc></image:image>
@@ -5436,7 +5442,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/neuchatel/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/neuchatel-castle-old-town-lake-switzerland.webp</image:loc></image:image>
