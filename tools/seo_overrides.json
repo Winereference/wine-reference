@@ -1,0 +1,51 @@
+{
+ "_note": "Hand-written titles (t) and meta descriptions (d) for pages Google already shows but that get few clicks. Taken from Search Console data. Applied by page() in build_pages.js; the brand suffix is added automatically when it fits.",
+ "grapes/folle-blanche/": {
+  "t": "Folle Blanche Grape: Cognac, Armagnac & Gros Plant",
+  "d": "Folle Blanche, the sharp white grape behind old-style Cognac, Armagnac and Gros Plant du Pays Nantais: how it tastes, where it grows and food pairing."
+ },
+ "grapes/pedro-ximenez/": {
+  "t": "Pedro Ximénez (PX) Sherry: Grape, Taste & Pairing",
+  "d": "Pedro Ximénez makes PX, the sweetest sherry: sun-dried grapes give raisin, fig and toffee flavours. How it's made, how to serve it and what to pair."
+ },
+ "grapes/vidal-blanc/": {
+  "t": "Vidal Blanc: Canada's Ice Wine Grape, Taste & Pairing",
+  "d": "Vidal Blanc, the hardy hybrid behind most Canadian ice wine: peach, apricot and honey with fresh acidity. Where it grows, taste and food pairing."
+ },
+ "grapes/gros-manseng/": {
+  "t": "Gros Manseng: Jurançon & Gascony White Grape Guide",
+  "d": "Gros Manseng gives the dry and sweet whites of Jurançon and Gascony their pineapple, grapefruit and quince notes. Taste, regions and food pairing."
+ },
+ "grapes/sercial/": {
+  "t": "Sercial Madeira: The Driest Madeira Grape Explained",
+  "d": "Sercial makes the driest, most racy style of Madeira, with lemon peel, almond and walnut flavours. How it is made, how it ages and what to drink it with."
+ },
+ "grapes/aligote/": {
+  "t": "Aligoté: Burgundy's Other White Grape (and the Kir)",
+  "d": "Aligoté is Burgundy's second white grape: lemony, crisp and herbal, and the original wine for a Kir. Where it grows, how it tastes and what to eat with it."
+ },
+ "grapes/rkatsiteli/": {
+  "t": "Rkatsiteli: Georgia's Ancient White Grape & Qvevri",
+  "d": "Rkatsiteli is Georgia's great white grape, made both as fresh white wine and as amber wine in clay qvevri. Taste, history and food pairing."
+ },
+ "english-christmas-food/": {
+  "t": "Traditional English Christmas Food: 20 Dishes & Wines",
+  "d": "Roast turkey, pigs in blankets, Christmas pudding, mince pies, Stilton: 20 traditional English Christmas dishes, each with its perfect wine."
+ },
+ "stories/twelve-grapes-of-luck-spain-new-years-eve/": {
+  "t": "12 Grapes at Midnight: Spain's New Year's Eve Tradition",
+  "d": "Why Spaniards eat twelve grapes on the twelve chimes of midnight on New Year's Eve, where the tradition came from, and how to do it yourself."
+ },
+ "stories/glogg-history-swedish-christmas-mulled-wine/": {
+  "t": "What Is Glögg? The History of Swedish Mulled Wine",
+  "d": "Glögg is Sweden's spiced Christmas wine, served with almonds and raisins. Where it came from, how it became a ritual and how it differs from mulled wine."
+ },
+ "wine-library/krug-grande-cuvee/": {
+  "t": "Krug Grande Cuvée Champagne: Tasting Notes & Pairing",
+  "d": "Krug Grande Cuvée, the multi-vintage prestige Champagne built on many years of reserve wines: how it tastes, what makes it different and food pairing."
+ },
+ "regions/ahr/": {
+  "t": "Ahr Valley Wine: Germany's Pinot Noir Region",
+  "d": "The Ahr is one of Germany's smallest, most northerly wine regions, yet mostly red: steep slate slopes of Spätburgunder (Pinot Noir). Producers and wines."
+ }
+}

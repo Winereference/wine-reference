@@ -17,6 +17,7 @@ const cut=(s,n)=>{s=String(s).replace(/\s+/g,' ').trim();return s.length<=n?s:s.
 const uniq=a=>[...new Set(a.filter(Boolean))];
 // Titles: TT(candidate, shorter candidate, ...) keeps the main keyword first and returns the first candidate
 // that fits in 60 characters (also trying '&' for 'and'), adding the brand only when the whole title still fits.
+const SEOX=(()=>{try{return JSON.parse(require('fs').readFileSync(__dirname+'/seo_overrides.json','utf8'))}catch(e){return {}}})();
 const BRAND=' | The Wine Reference',TMAX=60;
 const amp=m=>m.replace(/ and /g,' & ');
 const TT=(...c)=>{c=c.filter(Boolean).map(m=>String(m).replace(/\s+/g,' ').trim());for(const m0 of c)for(const m of uniq([m0,amp(m0)]))if(m.length<=TMAX)return m.length+BRAND.length<=TMAX?m+BRAND:m;return cut(amp(c[c.length-1]),TMAX)};
@@ -64,6 +65,7 @@ const THIN_DIRS=/^(wine-library|food-pairing|grapes|regions|cocktails|spirits|gl
 const thinPage=(rel,body)=>THIN_DIRS.test(rel)&&String(body).replace(/<svg[\s\S]*?<\/svg>|<script[\s\S]*?<\/script>/g,'').replace(/<[^>]+>/g,' ').split(/\s+/).filter(Boolean).length<(/^grapes\//.test(rel)?175:/^wine-library\//.test(rel)?200:/^cocktails\//.test(rel)?120:250); // grape pages with a full ten-section profile are complete at ~175+ words
 const MENU=up=>[['grapes/','Grapes'],['regions/','Regions'],['wine-library/','Wine Library'],['food-pairing/','Food pairing'],['stories/','Stories'],['spirits/','Spirits'],['glossary/','Glossary']].map(([h,t])=>`<a href="${up}${h}">${t}</a>`).join('');
 function page({rel,title,desc,keywords,h1,crumbs,body,img,imgAlt,jsonld}){
+  {const ov=SEOX[rel];if(ov){if(ov.t)title=TT(ov.t);if(ov.d)desc=ov.d;if(jsonld&&jsonld.headline&&ov.t)jsonld.headline=ov.t}}
   const depth=rel.split('/').filter(Boolean).length, up='../'.repeat(depth), url=SITE+rel;
   const og=img?SITE+img:SITE+'img/og-wine-reference-douro-vineyards.jpg';
   const bc={"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Wine Reference","item":SITE}].concat(crumbs.map((c,i)=>({"@type":"ListItem","position":i+2,"name":c[0],"item":SITE+c[1]})))};
@@ -491,7 +493,7 @@ ${cs.map(c=>{const ws=WL.filter(w=>w.c==c);return `<h2 id="${slug(c)}">${esc(c)}
     const more=WL.filter(x=>x!==w&&x.r==w.r).slice(0,6), gr=w.g.map(x=>glink(x,up)).join(', ');
     const q=encodeURIComponent(nm);
     const wr=w.r.toLowerCase().includes(w.c.toLowerCase())?w.r:`${w.r}, ${w.c}`;
-    const title=TT(`${nm}: ${w.s} Wine from ${wr}`,`${nm}: ${w.s} Wine from ${w.r}`,`${nm}: ${w.r} ${w.s}`,`${nm}, ${w.r}`,`${nm}: ${w.s} Wine`,nm);
+    const title=TT(`${nm}: Tasting Notes & Food Pairing`,`${nm}: ${w.s} Wine from ${wr}`,`${nm}: ${w.s} Wine from ${w.r}`,`${nm}: ${w.r} ${w.s}`,`${nm}, ${w.r}`,`${nm}: ${w.s} Wine`,nm);
     const desc=DS([`${nm}: ${w.s.toLowerCase()} wine from ${wr}, made from ${w.g.join(', ')}`,`${nm}: ${w.s.toLowerCase()} wine from ${wr}`,`${nm}, ${w.r}`],...splitS(w.n),w.f?`Food match: ${w.f}`:'',['Tasting notes and food pairing','Tasting notes']);
     const WXS=Array.isArray(w.xs)?w.xs.filter(a=>Array.isArray(a)&&a[0]&&a[1]):[];
     const WLK=linkStory([w.n,...WXS.map(a=>a[1])],up,rel,{gmax:5}).html;
