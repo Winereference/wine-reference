@@ -1,6 +1,6 @@
 {
 "about/": [
-"3e238ddbb24cfdfb",
+"c82198f465a23654",
 "2026-12-08",
 "2026-11-20"
 ],
@@ -150,7 +150,7 @@
 "2026-11-12"
 ],
 "cocktails/cosmopolitan/": [
-"eb2389fd33cf5d34",
+"d63c8d7dbff6b139",
 "2026-12-08",
 "2026-11-12"
 ],
@@ -425,7 +425,7 @@
 "2026-11-18"
 ],
 "cocktails/tequila-sunrise/": [
-"bd23fdc9f029ab50",
+"a15e412ef8a6c1a6",
 "2026-12-08",
 "2026-11-19"
 ],
@@ -470,7 +470,7 @@
 "2026-11-12"
 ],
 "cocktails/whisky-highball/": [
-"da67ed1663bd4944",
+"acec0192021fd07a",
 "2026-12-08",
 "2026-11-12"
 ],
@@ -500,7 +500,7 @@
 "2026-12-05"
 ],
 "english-wine/": [
-"7b4e95add841c0e2",
+"47c8a6b449eaba4c",
 "2026-12-08",
 "2026-11-29"
 ],
@@ -1955,8 +1955,8 @@
 "2026-11-15"
 ],
 "grapes/bacchus/": [
-"3112cb834312e1b8",
-"2026-12-07",
+"1d9a832fca27ff16",
+"2026-12-08",
 "2026-11-07"
 ],
 "grapes/baco-noir/": [
@@ -2085,7 +2085,7 @@
 "2026-11-07"
 ],
 "grapes/chardonnay/": [
-"7a32cff1dee1e04f",
+"7e59ece153dd55ad",
 "2026-12-08",
 "2026-11-07"
 ],
@@ -2695,17 +2695,17 @@
 "2026-11-07"
 ],
 "grapes/pinot-meunier/": [
-"da2430238e757ce5",
-"2026-12-07",
+"510716174b22421e",
+"2026-12-08",
 "2026-11-07"
 ],
 "grapes/pinot-noir-precoce/": [
-"4af9bff7899a06d5",
+"b579c637d828877e",
 "2026-12-08",
 "2026-11-29"
 ],
 "grapes/pinot-noir/": [
-"bfd1aeee6f8fcd94",
+"e385ab185c911d78",
 "2026-12-08",
 "2026-11-07"
 ],
@@ -2760,7 +2760,7 @@
 "2026-11-07"
 ],
 "grapes/regent/": [
-"e238b5c3acf11816",
+"320a9eb13ad89438",
 "2026-12-08",
 "2026-11-29"
 ],
@@ -2910,7 +2910,7 @@
 "2026-11-12"
 ],
 "grapes/seyval-blanc/": [
-"5598297dc39ab5b4",
+"1da584f044bef684",
 "2026-12-08",
 "2026-11-13"
 ],
@@ -3550,7 +3550,7 @@
 "2026-12-08"
 ],
 "regions/hampshire/": [
-"2ec42a1373d0d874",
+"adaa83c13a6324de",
 "2026-12-08",
 "2026-11-08"
 ],
@@ -3615,8 +3615,8 @@
 "2026-11-20"
 ],
 "regions/kent/": [
-"d57e09354ca87aca",
-"2026-12-07",
+"af5e1e257e9cbc56",
+"2026-12-08",
 "2026-11-08"
 ],
 "regions/kremstal/": [
@@ -4100,8 +4100,8 @@
 "2026-11-08"
 ],
 "regions/sussex/": [
-"5e9a1d8883317972",
-"2026-12-07",
+"01502096dd92700b",
+"2026-12-08",
 "2026-11-08"
 ],
 "regions/swartland/": [
@@ -4280,8 +4280,8 @@
 "2026-12-02"
 ],
 "regions/wales/": [
-"d547d1487b86201a",
-"2026-12-07",
+"761400ae7af1b130",
+"2026-12-08",
 "2026-11-29"
 ],
 "regions/washington-state/": [
@@ -4720,8 +4720,8 @@
 "2026-12-06"
 ],
 "wine-library/": [
-"0004d2ba18a64f69",
-"2026-12-07",
+"8bf285974b2c8d17",
+"2026-12-08",
 "2026-11-07"
 ],
 "wine-library/a-a-badenhorst-kalmoesfontein-white/": [
@@ -5028,6 +5028,11 @@
 "b44f9f2bf630aa95",
 "2026-12-06",
 "2026-11-08"
+],
+"wine-library/black-chalk-dancer-in-pink-still-rose/": [
+"12e784723e716a13",
+"2026-12-08",
+"2026-12-08"
 ],
 "wine-library/black-chalk-wild-rose/": [
 "da0fae4b5c83e118",
@@ -5359,6 +5364,11 @@
 "2026-12-06",
 "2026-11-15"
 ],
+"wine-library/breaky-bottom-cuvee-brian-james-seyval-blanc/": [
+"f24af4dbf8e1604a",
+"2026-12-08",
+"2026-12-08"
+],
 "wine-library/breaky-bottom-cuvee-minnie-charlotte-seyval-blanc/": [
 "5d5c5cef7e2e1ab3",
 "2026-12-06",
@@ -5410,18 +5420,18 @@
 "2026-11-08"
 ],
 "wine-library/camel-valley-bacchus-dry/": [
-"371ee3aa67206736",
-"2026-12-07",
+"f4bdd97fcfde14e6",
+"2026-12-08",
 "2026-12-05"
 ],
 "wine-library/camel-valley-camel-valley-brut/": [
-"40d0c1b316c0a3a8",
-"2026-12-07",
+"c37065720777eb76",
+"2026-12-08",
 "2026-11-09"
 ],
 "wine-library/camel-valley-darnibole-bacchus/": [
-"6df487102be85e9f",
-"2026-12-07",
+"201fd18b63f25113",
+"2026-12-08",
 "2026-12-07"
 ],
 "wine-library/camel-valley-pinot-noir-rose-brut/": [
@@ -5558,6 +5568,11 @@
 "4eaa5250293d26de",
 "2026-12-07",
 "2026-11-30"
+],
+"wine-library/chapel-down-kits-coty-bacchus/": [
+"feedbb7993ba7cd6",
+"2026-12-08",
+"2026-12-08"
 ],
 "wine-library/chapel-down-kits-coty-chardonnay/": [
 "3cae1085eb3cea57",
@@ -6015,8 +6030,8 @@
 "2026-11-08"
 ],
 "wine-library/cradle-valley-pinot-noir-precoce/": [
-"45685871d0c6737e",
-"2026-12-06",
+"6c96f7cf27a21778",
+"2026-12-08",
 "2026-12-03"
 ],
 "wine-library/craggy-range-le-sol-syrah/": [
@@ -7620,8 +7635,8 @@
 "2026-12-02"
 ],
 "wine-library/llanerch-vineyard-cariad-sparkling-brut/": [
-"e2c4bfe5f286da97",
-"2026-12-07",
+"333ed106816d1911",
+"2026-12-08",
 "2026-12-03"
 ],
 "wine-library/louis-jadot-bourgogne-cote-dor-pinot-noir/": [
@@ -7958,6 +7973,11 @@
 "233f37fe4214cb48",
 "2026-12-06",
 "2026-12-01"
+],
+"wine-library/nyetimber-classic-cuvee-multi-vintage/": [
+"934e961daa848ead",
+"2026-12-08",
+"2026-12-08"
 ],
 "wine-library/odfjell-orzada-carignan/": [
 "3ca2b207a601e554",
@@ -8965,9 +8985,14 @@
 "2026-11-30"
 ],
 "wine-library/white-castle-vineyard-pinot-noir-precoce/": [
-"d66eeaedf5a16c99",
-"2026-12-07",
+"d5518806480cb2a1",
+"2026-12-08",
 "2026-11-30"
+],
+"wine-library/white-castle-vineyard-regent/": [
+"3cc4f29581a48464",
+"2026-12-08",
+"2026-12-08"
 ],
 "wine-library/william-fevre-chablis-grand-cru-bougros/": [
 "cf5b191b4f6b0487",
