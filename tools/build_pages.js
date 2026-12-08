@@ -236,7 +236,9 @@ fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/
   const dishesFor=names=>{const set=new Set(names);return (DP||[]).filter(x=>(x.g||[]).some(y=>set.has(gfind(y))))};
   const DSL=new Map();{const used=new Set();for(const x of (DP||[])){let b=slug(x.d)||'dish',k=b,i=2;while(used.has(k))k=b+'-'+(i++);used.add(k);DSL.set(x,k)}}
   const dishList=(xs,up)=>`<ul class="list">${xs.map(x=>`<li><a href="${up}food-pairing/${DSL.get(x)}/"><b>${esc(x.d)}</b></a>${x.n?`: ${esc(x.n)}`:''}</li>`).join('')}</ul>`;
-  const grapeLine=(n,up)=>{const g=GR[n];if(!g)return '';return `<li><a href="${up}grapes/${GS[n]}/"><b>${esc(n)}</b></a> (${esc(String(g[1]).toLowerCase())}): ${esc(String(g[4]||'').toLowerCase())}${g[5]?`. Best known in ${esc(g[5])}`:''}.</li>`};
+  // SEO Tue (8 Dec 2026): on dish pages (st=true) each of the first four grapes also shows its structure line from the grape
+  // profile (GD.st: body, tannin, acidity), which is what explains a food match; nothing is shown when a grape has no profile.
+  const grapeLine=(n,up,st)=>{const g=GR[n];if(!g)return '';const t=st&&((GD||{})[n]||{}).st;return `<li><a href="${up}grapes/${GS[n]}/"><b>${esc(n)}</b></a> (${esc(String(g[1]).toLowerCase())}): ${esc(String(g[4]||'').toLowerCase())}${g[5]?`. Best known in ${esc(g[5])}`:''}.${t?` <span class="muted">${esc(String(t).trim().replace(/([^.!?])$/,'$1.'))}</span>`:''}</li>`};
   // ---- Made in England and Wales page (29 Nov 2026): english-wine/ ----
   {const rel='english-wine/',up='../';
     const regs=R.filter(r=>r[1]=='England'||r[1]=='Wales');
@@ -527,7 +529,7 @@ ${more.length?`<h2>More wines from ${esc(w.r)}</h2>${wineList(more,up)}`:''}
     const dph=(D.DPH||{})[x.d];
     let body=`${dph?`<img class="hero" src="${up}img/d/${esc(dph[0])}" alt="${esc(dph[3]||x.d)}" width="800" height="533" fetchpriority="high" decoding="async"><p class="credit">Photo: <a href="https://unsplash.com/@${esc(dph[2])}?utm_source=wine_reference&amp;utm_medium=referral" target="_blank" rel="noopener noreferrer">${esc(dph[1])}</a> on Unsplash</p>`:''}<p class="meta">${esc(x.c)}</p>
 <p class="lead"><b>Best wines for ${esc(x.d.toLowerCase())}:</b> ${gnames.map(g=>glink(g,up)).join(', ')}.${x.n?` ${esc(x.n)}`:''}</p>
-${gs.length?`<h2>Why these grapes work</h2><ul class="list">${gs.map(g=>grapeLine(g,up)).join('')}</ul>`:''}
+${gs.length?`<h2>Why these grapes work</h2><ul class="list">${gs.map((g,i)=>grapeLine(g,up,i<4)).join('')}</ul>`:''}
 ${bottles?`<h2>Bottles to try with ${esc(x.d.toLowerCase())}</h2><ul class="list">${bottles}</ul>`:''}
 ${x.r?`<h2>Recipe</h2><p><a href="${esc(x.r[1])}" target="_blank" rel="noopener">${esc(x.r[0])}</a>${x.r[2]?` <span class="muted">(${esc(x.r[2])})</span>`:''}</p>`:''}
 ${lib.length?`<h2>More wines from The Wine Library that suit it</h2>${wineList(lib,up)}`:''}
