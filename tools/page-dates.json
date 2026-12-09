@@ -875,8 +875,8 @@
 "2026-11-19"
 ],
 "food-pairing/christmas-cake/": [
-"a7761b111c9ab4cb",
-"2026-12-08",
+"ab1e08a461608d51",
+"2026-12-09",
 "2026-12-05"
 ],
 "food-pairing/christmas-pudding/": [
@@ -1215,8 +1215,8 @@
 "2026-11-19"
 ],
 "food-pairing/mince-pies/": [
-"1ef804d7abf0aebc",
-"2026-12-08",
+"f1a1c5211ca21e75",
+"2026-12-09",
 "2026-11-20"
 ],
 "food-pairing/miso-baked-cod/": [
@@ -2920,8 +2920,8 @@
 "2026-11-07"
 ],
 "grapes/sercial/": [
-"b35e85f3c0522aa9",
-"2026-12-08",
+"7a8dc8b29b5dd08e",
+"2026-12-09",
 "2026-11-12"
 ],
 "grapes/seyval-blanc/": [
@@ -3065,8 +3065,8 @@
 "2026-11-07"
 ],
 "grapes/verdelho/": [
-"58ae38657ed0d3f3",
-"2026-12-08",
+"d541cc9661f0f8e0",
+"2026-12-09",
 "2026-11-07"
 ],
 "grapes/verdicchio/": [
@@ -3310,8 +3310,8 @@
 "2026-11-19"
 ],
 "regions/burgundy/": [
-"323dc8c5be4792f8",
-"2026-12-07",
+"ea1854c59156273c",
+"2026-12-09",
 "2026-11-07"
 ],
 "regions/cachapoal-valley/": [
@@ -3735,8 +3735,8 @@
 "2026-11-21"
 ],
 "regions/madeira/": [
-"1b0999a2333d3d69",
-"2026-12-07",
+"e6dfad92aa6ef322",
+"2026-12-09",
 "2026-11-19"
 ],
 "regions/maipo-valley/": [
@@ -4605,8 +4605,8 @@
 "2026-11-11"
 ],
 "stories/": [
-"0eb7ff9f01fcb86d",
-"2026-12-08",
+"f9826180f04c2b87",
+"2026-12-09",
 "2026-11-07"
 ],
 "stories/cabernet-sauvignon-parents-dna-discovery/": [
@@ -4643,6 +4643,11 @@
 "24d20f7bea5092cb",
 "2026-12-06",
 "2026-12-04"
+],
+"stories/george-washington-madeira-twelfth-night-wine-of-mount-vernon/": [
+"acbb1adea97d7e89",
+"2026-12-09",
+"2026-12-09"
 ],
 "stories/georges-duboeuf-beaujolais-nouveau-start-of-festive-season/": [
 "a84278fc14e3c596",

@@ -459,7 +459,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/stories/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1525,7 +1525,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/christmas-cake/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/d/christmas-fruit-cake-tartan-ribbon-pine.webp</image:loc></image:image>
@@ -1949,7 +1949,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/mince-pies/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/d/mince-pies-filling-pastry-cases-christmas-baking.webp</image:loc></image:image>
@@ -4199,7 +4199,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/sercial/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/sercial-seixal-terraced-village-north-coast-madeira.webp</image:loc></image:image>
@@ -4394,7 +4394,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/verdelho/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/verdelho-grape-harvested-white-grapes-barossa.webp</image:loc></image:image>
@@ -4705,7 +4705,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/burgundy/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/burgundy-vineyard-rows-yonne-france.webp</image:loc></image:image>
@@ -5276,7 +5276,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/madeira/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/madeira-seixal-vineyard-terraces-coast-portugal.webp</image:loc></image:image>
@@ -6482,6 +6482,13 @@
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/s/wicker-hamper-sparkling-wine-cheese-fruit-christmas.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://thewinereference.co.uk/stories/george-washington-madeira-twelfth-night-wine-of-mount-vernon/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/s/christmas-table-wine-glasses-fairy-lights-santa.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/stories/georges-duboeuf-beaujolais-nouveau-start-of-festive-season/</loc>
