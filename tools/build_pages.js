@@ -435,7 +435,7 @@ ${cats.map(t=>`<h2>${esc(t)}</h2><div class="grid">${SPR.filter(x=>x.t==t).map(x
     const s=slug(c.n),up='../../',rel=`cocktails/${s}/`,same=CK.filter(y=>y.t==c.t&&y.n!=c.n);
     const title=TT(`${c.n} Cocktail Recipe: Ingredients & Method`,`${c.n} Cocktail Recipe & Method`,`${c.n} Recipe`,c.n);
     const cd=splitS(c.d);
-    const desc=DS(cd.length?`${c.n} – ${cd[0]}`:`${c.n} cocktail recipe`,...cd.slice(1),[`How to make ${an(c.n)} ${c.n}: ingredients in ml, method, glass and garnish, plus a little history`,`How to make ${an(c.n)} ${c.n}: ingredients in ml, method and garnish`,`How to make ${an(c.n)} ${c.n}`,'Full recipe']);
+    const desc=DS(cd.length?`${c.n} – ${/^(Champagne|Cognac|Scotch|Bourbon|Prosecco|Campari|Cointreau|Aperol|Irish|French|Italian|Mexican|Cuban|English|American|I)\b/.test(cd[0])?cd[0]:cd[0].replace(/^[A-Z](?=[a-z])/,m=>m.toLowerCase())}`:`${c.n} cocktail recipe`,...cd.slice(1),[`How to make ${an(c.n)} ${c.n}: ingredients in ml, method, glass and garnish, plus a little history`,`How to make ${an(c.n)} ${c.n}: ingredients in ml, method and garnish`,`How to make ${an(c.n)} ${c.n}`,'Full recipe']);
     const kw=uniq([`${c.n} recipe`,`${c.n} cocktail`,`how to make ${an(c.n)} ${c.n}`,c.n,`${c.s} cocktails`,'classic cocktails','cocktail recipe']);
     const cph=(D.CPH||{})[c.n];
     let body=`${cph?`<img class="hero" src="${up}img/c/${esc(cph[0])}" alt="${esc(cph[3]||c.n)}" width="800" height="1000" fetchpriority="high" decoding="async"><p class="credit">Photo: <a href="https://unsplash.com/@${esc(cph[2])}?utm_source=wine_reference&amp;utm_medium=referral" target="_blank" rel="noopener noreferrer">${esc(cph[1])}</a> on Unsplash</p>`:''}<p class="meta">${esc(c.t)} · ${esc(c.m)}</p><p class="lead">${esc(c.d)}</p>
@@ -527,7 +527,15 @@ ${more.length?`<h2>More wines from ${esc(w.r)}</h2>${wineList(more,up)}`:''}
     const sameCat=(DP||[]).filter(y=>y!==x&&y.c==x.c).slice(0,12);
     const gnames=(x.g||[]).map(y=>y.trim());
     const tc=String(x.d).replace(/(^|[\s(-])([a-zà-ÿ])/g,(m,a,b)=>a+b.toUpperCase()).replace(/\b(And|With|Of|In|On|The|A|Au|Al|Alla|à|La|Le|De|Di)\b/g,(m,w,o)=>o?w.toLowerCase():w);const title=TT(`What Wine Goes With ${tc}? Best Pairings`,`What Wine Goes With ${tc}?`,`Wine With ${tc}: Best Pairings`,`Wine With ${tc}`,`${tc}: Wine Pairing`,tc);
-    const desc=DS(gnames.length?[`What wine to drink with ${x.d}: ${gnames.join(', ')}`,`What wine to drink with ${x.d}: ${gnames.slice(0,3).join(', ')}`,`Wine with ${x.d}: ${gnames[0]}`]:`What wine to drink with ${x.d}`,...splitS(x.n),['Bottles to try and a recipe, from a wine professional','Bottles to try and a recipe','Bottles to try']);
+    // Description: the dish name opens the sentence (so it keeps its own capitals), grape names without their
+    // bracketed detail, and the fewest grapes needed for the first sentence of the pairing note to fit whole.
+    const gsh=uniq(gnames.map(g=>g.replace(/\s*\(.*?\)/g,'').trim()).filter(Boolean)),lst=a=>a.length>1?a.slice(0,-1).join(', ')+' and '+a[a.length-1]:a[0];
+    const dn=splitS(x.n),dpre=gsh.length?[3,2,1].filter(k=>k<=gsh.length||k==1).map(k=>`${x.d} wine pairing: ${lst(gsh.slice(0,k))}`):[`What wine to drink with ${x.d.toLowerCase()}`];
+    // When the opening sentence is too long even with one grape, its first clause (up to ; : – or ", while/which/so")
+    // stands as a sentence of its own rather than being cut off mid-phrase.
+    const dcl=dn.length?(dn[0].match(/^(.{40,}?)(?:; | – |: |, (?:while|which|so|and its|but) )/)||[])[1]:null,fits=(a,b)=>(sen(a)+' '+sen(b)).length<=DMAX;
+    const dpick=!dn.length?[dpre,[]]:(()=>{for(const a of dpre)if(fits(a,dn[0]))return [a,dn];if(dcl&&!/[(“"‘]/.test(dcl.replace(/\([^)]*\)/g,'')))for(const a of dpre)if(fits(a,dcl))return [a,[dcl+'.',...dn.slice(1)]];return [dpre,dn]})();
+    const desc=DS(dpick[0],...dpick[1],['Bottles to try and a recipe, from a wine professional','Bottles to try and a recipe','Bottles to try']);
     const kw=uniq([`what wine goes with ${x.d.toLowerCase()}`,`wine with ${x.d.toLowerCase()}`,`${x.d.toLowerCase()} wine pairing`,`best wine for ${x.d.toLowerCase()}`,...gnames.map(g=>`${g} food pairing`),'food and wine pairing']);
     const dph=(D.DPH||{})[x.d];
     let body=`${dph?`<img class="hero" src="${up}img/d/${esc(dph[0])}" alt="${esc(dph[3]||x.d)}" width="800" height="533" fetchpriority="high" decoding="async"><p class="credit">Photo: <a href="https://unsplash.com/@${esc(dph[2])}?utm_source=wine_reference&amp;utm_medium=referral" target="_blank" rel="noopener noreferrer">${esc(dph[1])}</a> on Unsplash</p>`:''}<p class="meta">${esc(x.c)}</p>
