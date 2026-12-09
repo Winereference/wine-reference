@@ -193,7 +193,8 @@ fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/
   const AUTO=(()=>{const T=new Map(),add=(term,o)=>{term=String(term).trim();if(term.length<3)return;const k=term.toLowerCase();const a=T.get(k)||[];a.push({term,...o});T.set(k,a)};
     const VSKIP=new Set(['Hunter','Eden','Clare','Edna','Casablanca']);// 'X Valley' is also matched as 'X' unless X is a common word or name
     // priority: 1 region, 2 grape, 3 appellation, 4 glossary
-    R.forEach(r=>{add(r[0],{p:1,cs:1,kind:'r',name:r[0],href:`regions/${RS[r[0]]}/`});const h=r[0].replace(/\s*\(.*?\)\s*/g,'').trim();if(h!=r[0])add(h,{p:1.5,cs:1,kind:'r',name:r[0],href:`regions/${RS[r[0]]}/`});
+    const RSKIP=new Set(['Orange']);// region names that are also common words (orange bitters, Orange curaçao): never auto-linked
+    R.forEach(r=>{if(RSKIP.has(r[0]))return;add(r[0],{p:1,cs:1,kind:'r',name:r[0],href:`regions/${RS[r[0]]}/`});const h=r[0].replace(/\s*\(.*?\)\s*/g,'').trim();if(h!=r[0])add(h,{p:1.5,cs:1,kind:'r',name:r[0],href:`regions/${RS[r[0]]}/`});
       const v=h.replace(/ Valley$/,'');if(v!=h&&v.length>=4&&!VSKIP.has(v))add(v,{p:1.6,cs:1,kind:'r',name:r[0],href:`regions/${RS[r[0]]}/`})});
     G.forEach(g=>{const n=g[0],o={cs:1,kind:'g',name:n,href:`grapes/${GS[n]}/`};add(n,{p:2,...o});
       const base=n.replace(/\s*\(.*?\)/g,'').trim();base.split(/\s*\/\s*/).forEach(a=>{if(a!=n)add(a,{p:2.5,...o})});
