@@ -429,7 +429,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1230,14 +1230,14 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/brussels-sprouts/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/d/roasted-brussels-sprouts-blue-bowl.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/bubble-and-squeak/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1575,7 +1575,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/cranachan/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1782,7 +1782,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/honey-roast-parsnips/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2629,7 +2629,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/syllabub/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2728,7 +2728,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/turkey-curry/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2887,14 +2887,14 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/auxerrois/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/auxerrois-colmar-little-venice-canal-alsace.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/bacchus/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/bacchus-grape-rheinhessen-vineyard-sunrise-germany.webp</image:loc></image:image>
@@ -3460,10 +3460,16 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/kerner/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/kerner-wurttemberg-vineyards-weinstadt-germany.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://thewinereference.co.uk/grapes/kernling/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/kisi/</loc>
@@ -3781,7 +3787,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/ortega/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/ortega-grape-rhineland-palatinate-vineyards-aerial.webp</image:loc></image:image>
@@ -3902,7 +3908,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/pinot-meunier/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/pinot-meunier-champagne-vineyard-chavot-france.webp</image:loc></image:image>
@@ -4058,7 +4064,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/rondo/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4869,7 +4875,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/cornwall/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/cornwall-wheal-coates-engine-house-coast-england.webp</image:loc></image:image>
@@ -4910,7 +4916,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/dorset/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/dorset-durdle-door-limestone-arch-coast-england.webp</image:loc></image:image>
@@ -5040,7 +5046,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/hampshire/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/hampshire-thatched-cottage-braishfield-test-valley-england.webp</image:loc></image:image>
@@ -5128,7 +5134,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/kent/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/kent-white-chalk-cliffs-coast-england.webp</image:loc></image:image>
@@ -5533,7 +5539,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/pfalz/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5791,14 +5797,14 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/surrey/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/surrey-box-hill-woodland-path-stile-england.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/sussex/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/sussex-seven-sisters-chalk-cliffs-england.webp</image:loc></image:image>
@@ -6040,7 +6046,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/wales/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/wales-usk-valley-misty-sunrise-monmouthshire.webp</image:loc></image:image>
