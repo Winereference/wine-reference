@@ -1,6 +1,6 @@
 {
 "about/": [
-"1cefa53d69195655",
+"8c6ffd0e238b03e9",
 "2026-12-10",
 "2026-11-20"
 ],
@@ -510,13 +510,13 @@
 "2026-12-05"
 ],
 "english-wine/": [
-"09cb408d52687a2f",
-"2026-12-09",
+"fd392895b2405669",
+"2026-12-10",
 "2026-11-29"
 ],
 "food-pairing/": [
-"199a1b1d1d09a3d7",
-"2026-12-09",
+"871a47506898d3b7",
+"2026-12-10",
 "2026-11-07"
 ],
 "food-pairing/aligot/": [
@@ -1083,6 +1083,11 @@
 "2f2aa618994626b5",
 "2026-12-09",
 "2026-11-19"
+],
+"food-pairing/ham-hock-terrine/": [
+"5d6e8f8f6713b172",
+"2026-12-10",
+"2026-12-10"
 ],
 "food-pairing/honey-roast-parsnips/": [
 "4365d148de3d3eb2",
@@ -1970,8 +1975,8 @@
 "2026-11-15"
 ],
 "grapes/bacchus/": [
-"d413c073af6fc67d",
-"2026-12-09",
+"035feb15559f3bbb",
+"2026-12-10",
 "2026-11-07"
 ],
 "grapes/baco-noir/": [
@@ -2020,7 +2025,7 @@
 "2026-11-30"
 ],
 "grapes/cabernet-blanc/": [
-"9f16c41eefb6cf5c",
+"d01889df4c62ddb3",
 "2026-12-10",
 "2026-12-10"
 ],
@@ -5485,8 +5490,8 @@
 "2026-11-08"
 ],
 "wine-library/camel-valley-bacchus-dry/": [
-"cbcd69dd62bfa1cd",
-"2026-12-08",
+"fda8b07c7e47fdbd",
+"2026-12-10",
 "2026-12-05"
 ],
 "wine-library/camel-valley-camel-valley-brut/": [
@@ -5495,8 +5500,8 @@
 "2026-11-09"
 ],
 "wine-library/camel-valley-darnibole-bacchus/": [
-"c1a8df0e50af490e",
-"2026-12-08",
+"5d2e601d065d234c",
+"2026-12-10",
 "2026-12-07"
 ],
 "wine-library/camel-valley-pinot-noir-rose-brut/": [
@@ -5630,13 +5635,13 @@
 "2026-11-17"
 ],
 "wine-library/chapel-down-bacchus/": [
-"095688ef5763e6a1",
-"2026-12-08",
+"c982e7383768fcc1",
+"2026-12-10",
 "2026-11-30"
 ],
 "wine-library/chapel-down-kits-coty-bacchus/": [
-"92696cb4060c06f2",
-"2026-12-08",
+"36a729611fb3dfa3",
+"2026-12-10",
 "2026-12-08"
 ],
 "wine-library/chapel-down-kits-coty-chardonnay/": [
@@ -8445,8 +8450,8 @@
 "2026-11-30"
 ],
 "wine-library/renegade-urban-winery-jamie-bacchus-nat-fizz/": [
-"365b82397d2a09f9",
-"2026-12-07",
+"ffbe8004c76fe9ad",
+"2026-12-10",
 "2026-11-08"
 ],
 "wine-library/renegade-urban-winery-oxo-sauvignon-blanc/": [
