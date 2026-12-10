@@ -439,7 +439,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2993,6 +2993,12 @@
     <image:image><image:loc>https://thewinereference.co.uk/img/p/cabaret-noir-aigle-vineyard-alps-switzerland.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://thewinereference.co.uk/grapes/cabernet-blanc/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://thewinereference.co.uk/grapes/cabernet-cortis/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
@@ -3014,7 +3020,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/cabernet-sauvignon/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/cabernet-sauvignon-red-grapes-autumn-leaves-napa.webp</image:loc></image:image>
@@ -3773,7 +3779,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/nero-davola/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/nero-davola-noto-baroque-cathedral-sicily-italy.webp</image:loc></image:image>
@@ -3913,7 +3919,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/pigato/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/pigato-liguria-seaside-town-beach-italy.webp</image:loc></image:image>
@@ -3934,7 +3940,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/pinot-grigio/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/white-grapes-vine-alto-adige-pinot-grigio.webp</image:loc></image:image>
@@ -3954,7 +3960,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/pinot-noir/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/pinot-noir-grape-clusters-vineyard-oregon.webp</image:loc></image:image>
@@ -4030,7 +4036,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/regent/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/regent-baden-yellow-vineyard-rows-freiburg-germany.webp</image:loc></image:image>
@@ -4246,7 +4252,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/silvaner/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/silvaner-franken-vineyards-main-river-germany.webp</image:loc></image:image>
@@ -4946,7 +4952,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/devon/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/devon-dartmoor-valley-moorland-england.webp</image:loc></image:image>
@@ -5008,7 +5014,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/essex/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/essex-dedham-vale-fields-church-tower-england.webp</image:loc></image:image>
@@ -5184,7 +5190,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/kent/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/kent-white-chalk-cliffs-coast-england.webp</image:loc></image:image>
@@ -5864,7 +5870,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/sussex/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/sussex-seven-sisters-chalk-cliffs-england.webp</image:loc></image:image>
