@@ -90,7 +90,7 @@
 "2026-11-17"
 ],
 "cocktails/black-russian/": [
-"010b162d24757108",
+"d3ab5b5e7a4a3bb0",
 "2026-12-11",
 "2026-12-01"
 ],
@@ -170,8 +170,8 @@
 "2026-11-12"
 ],
 "cocktails/death-in-the-afternoon/": [
-"8b8d8b4f75eca356",
-"2026-12-09",
+"c5d224259559b53d",
+"2026-12-11",
 "2026-11-12"
 ],
 "cocktails/dry-martini/": [
@@ -205,8 +205,8 @@
 "2026-12-08"
 ],
 "cocktails/gimlet/": [
-"45011422517319ea",
-"2026-12-10",
+"bd6ad415fabd18e2",
+"2026-12-11",
 "2026-11-12"
 ],
 "cocktails/gin-and-tonic/": [
@@ -330,8 +330,8 @@
 "2026-11-12"
 ],
 "cocktails/monkey-gland/": [
-"e084871e6ecbb252",
-"2026-12-10",
+"a943f36020379621",
+"2026-12-11",
 "2026-11-30"
 ],
 "cocktails/moscow-mule/": [
@@ -430,8 +430,8 @@
 "2026-11-19"
 ],
 "cocktails/southside/": [
-"5d489d64bad14c56",
-"2026-12-10",
+"49e0f96ebfe3f9a7",
+"2026-12-11",
 "2026-11-12"
 ],
 "cocktails/stinger/": [
@@ -1095,8 +1095,8 @@
 "2026-12-10"
 ],
 "food-pairing/honey-roast-parsnips/": [
-"4365d148de3d3eb2",
-"2026-12-09",
+"6b47863a7f5c607e",
+"2026-12-11",
 "2026-12-06"
 ],
 "food-pairing/hungarian-goulash/": [
@@ -1840,13 +1840,13 @@
 "2026-11-19"
 ],
 "food-pairing/turkey-and-ham-pie/": [
-"b3b5521202bda002",
-"2026-12-09",
+"4db7b00db7c1573a",
+"2026-12-11",
 "2026-12-03"
 ],
 "food-pairing/turkey-curry/": [
-"d5544ced2e204af3",
-"2026-12-09",
+"fa8b78690a4b17be",
+"2026-12-11",
 "2026-12-05"
 ],
 "food-pairing/vegetable-samosas/": [
@@ -1885,8 +1885,8 @@
 "2026-11-19"
 ],
 "glossary/": [
-"56a7d8b3a5a440f3",
-"2026-12-10",
+"af95ada8377c4052",
+"2026-12-11",
 "2026-11-07"
 ],
 "grapes/": [
@@ -1945,18 +1945,18 @@
 "2026-11-19"
 ],
 "grapes/antao-vaz/": [
-"e9f2c1190c7aa3cc",
-"2026-12-08",
+"f5bec6575a0d125f",
+"2026-12-11",
 "2026-11-13"
 ],
 "grapes/areni/": [
-"e4d794cbe7f483fb",
-"2026-12-08",
+"0879327068804437",
+"2026-12-11",
 "2026-11-14"
 ],
 "grapes/arinto/": [
-"7242cab95a1144f3",
-"2026-12-10",
+"5485d6c0ecac0b0a",
+"2026-12-11",
 "2026-11-07"
 ],
 "grapes/arneis/": [
@@ -2240,8 +2240,8 @@
 "2026-11-10"
 ],
 "grapes/fiano/": [
-"b089cc2e46a9ed86",
-"2026-12-08",
+"26695cac33cb3411",
+"2026-12-11",
 "2026-11-07"
 ],
 "grapes/folle-blanche/": [
@@ -2300,7 +2300,7 @@
 "2026-11-07"
 ],
 "grapes/gewurztraminer/": [
-"b21a3bc1af13cedd",
+"2ee837890417917a",
 "2026-12-11",
 "2026-11-07"
 ],
@@ -2405,8 +2405,8 @@
 "2026-11-07"
 ],
 "grapes/kernling/": [
-"43415f453eeb646d",
-"2026-12-09",
+"e321bd5242b483ef",
+"2026-12-11",
 "2026-12-09"
 ],
 "grapes/kisi/": [
@@ -2505,8 +2505,8 @@
 "2026-11-12"
 ],
 "grapes/mavrud/": [
-"6b9da555b984ba7a",
-"2026-12-08",
+"06c44017fbc84ca6",
+"2026-12-11",
 "2026-11-11"
 ],
 "grapes/melon-de-bourgogne/": [
@@ -2530,8 +2530,8 @@
 "2026-11-07"
 ],
 "grapes/mondeuse/": [
-"462fff345e7aa995",
-"2026-12-08",
+"157555c9dea35dfa",
+"2026-12-11",
 "2026-11-12"
 ],
 "grapes/montepulciano/": [
@@ -2555,7 +2555,7 @@
 "2026-11-07"
 ],
 "grapes/muller-thurgau/": [
-"9153a3ded37a7f1c",
+"848d2ea55a749ff8",
 "2026-12-11",
 "2026-11-07"
 ],
@@ -2570,12 +2570,12 @@
 "2026-11-29"
 ],
 "grapes/muscat-bailey-a/": [
-"a0964db6e4bf6936",
+"2403d4fa4447bb90",
 "2026-12-11",
 "2026-11-17"
 ],
 "grapes/muscat/": [
-"3c0b203234d82b18",
+"a89fcf4184eb8742",
 "2026-12-11",
 "2026-11-07"
 ],
@@ -2625,7 +2625,7 @@
 "2026-11-12"
 ],
 "grapes/okuzgozu/": [
-"93d1872dde86800c",
+"92082b5f29b03283",
 "2026-12-11",
 "2026-11-14"
 ],
@@ -2835,7 +2835,7 @@
 "2026-11-19"
 ],
 "grapes/roditis/": [
-"07c99754bd89f8b9",
+"c9bda7739a036c9a",
 "2026-12-11",
 "2026-11-13"
 ],
@@ -3020,8 +3020,8 @@
 "2026-11-13"
 ],
 "grapes/tinta-negra/": [
-"cfdb59617a0df01a",
-"2026-12-08",
+"8ddcde195efd8181",
+"2026-12-11",
 "2026-11-16"
 ],
 "grapes/tintilia/": [
@@ -3030,8 +3030,8 @@
 "2026-11-07"
 ],
 "grapes/tinto-cao/": [
-"c69839a78db77bf3",
-"2026-12-08",
+"08a1d6a32985090e",
+"2026-12-11",
 "2026-11-20"
 ],
 "grapes/torrontes/": [
@@ -3115,7 +3115,7 @@
 "2026-11-07"
 ],
 "grapes/vidiano/": [
-"27c54a57922ce05b",
+"4144bf9152f898ef",
 "2026-12-11",
 "2026-11-15"
 ],
@@ -3130,8 +3130,8 @@
 "2026-11-07"
 ],
 "grapes/vranac/": [
-"b5189e5423aa5ff5",
-"2026-12-08",
+"5dd79ca72a1cce3c",
+"2026-12-11",
 "2026-11-10"
 ],
 "grapes/welschriesling/": [
@@ -3140,12 +3140,12 @@
 "2026-11-07"
 ],
 "grapes/wurzer/": [
-"3e542d221bac4027",
+"df87b4cb283a70d2",
 "2026-12-11",
 "2026-12-04"
 ],
 "grapes/xarello/": [
-"966deb82ebb973e3",
+"4a723cab13de7686",
 "2026-12-11",
 "2026-11-07"
 ],
@@ -3200,8 +3200,8 @@
 "2026-11-07"
 ],
 "regions/abona/": [
-"01eae64b37cbf9e8",
-"2026-12-07",
+"4756232f0e6b6468",
+"2026-12-11",
 "2026-11-08"
 ],
 "regions/abruzzo/": [
@@ -3220,8 +3220,8 @@
 "2026-11-13"
 ],
 "regions/ahr/": [
-"9a4cb2c77dbb7b7c",
-"2026-12-08",
+"d329cffd813f67d7",
+"2026-12-11",
 "2026-12-03"
 ],
 "regions/alella/": [
@@ -3325,13 +3325,13 @@
 "2026-11-08"
 ],
 "regions/bordeaux/": [
-"82e31a5c0e97f456",
-"2026-12-08",
+"adf9d1a19b449936",
+"2026-12-11",
 "2026-11-07"
 ],
 "regions/bullas/": [
-"1ba9a70aa4203fee",
-"2026-12-07",
+"3977e62b35ec88c7",
+"2026-12-11",
 "2026-11-08"
 ],
 "regions/burgenland/": [
@@ -3430,8 +3430,8 @@
 "2026-11-07"
 ],
 "regions/champagne/": [
-"05aba572e1a383d8",
-"2026-12-10",
+"59fb5fe31c7276d0",
+"2026-12-11",
 "2026-11-07"
 ],
 "regions/cigales/": [
@@ -3495,8 +3495,8 @@
 "2026-11-07"
 ],
 "regions/dao/": [
-"9656d7bd726eb55a",
-"2026-12-07",
+"30722053af87ff6f",
+"2026-12-11",
 "2026-11-29"
 ],
 "regions/devon/": [
@@ -3975,8 +3975,8 @@
 "2026-11-08"
 ],
 "regions/pfalz/": [
-"0d63459c37b30f40",
-"2026-12-10",
+"9cbe5fc45f9c4d77",
+"2026-12-11",
 "2026-11-25"
 ],
 "regions/piedmont/": [
@@ -4055,8 +4055,8 @@
 "2026-11-08"
 ],
 "regions/ribera-del-jucar/": [
-"e423b6e9196da946",
-"2026-12-07",
+"6952aa3be9556cae",
+"2026-12-11",
 "2026-11-08"
 ],
 "regions/rioja/": [
@@ -4080,8 +4080,8 @@
 "2026-12-07"
 ],
 "regions/sachsen/": [
-"f7522fd0331e53de",
-"2026-12-10",
+"eeb57f2fd0f5c425",
+"2026-12-11",
 "2026-12-08"
 ],
 "regions/salta-cafayate/": [
@@ -4660,8 +4660,8 @@
 "2026-11-11"
 ],
 "stories/": [
-"07a075d14b56e5b3",
-"2026-12-10",
+"26b82f64da368fd6",
+"2026-12-11",
 "2026-11-07"
 ],
 "stories/cabernet-sauvignon-parents-dna-discovery/": [
@@ -4670,8 +4670,8 @@
 "2026-11-10"
 ],
 "stories/chateauneuf-du-pape-flying-saucer-ban-1954/": [
-"6f589780086c95a3",
-"2026-12-06",
+"a8c0948650941fb5",
+"2026-12-11",
 "2026-11-13"
 ],
 "stories/christmas-in-the-champagne-cellars-reims-1914/": [
@@ -4715,8 +4715,8 @@
 "2026-12-06"
 ],
 "stories/georgia-qvevri-8000-years-of-wine-in-clay/": [
-"c1a33f859ac5c139",
-"2026-12-06",
+"e9b0daf357b35237",
+"2026-12-11",
 "2026-11-16"
 ],
 "stories/glogg-history-swedish-christmas-mulled-wine/": [
@@ -4733,6 +4733,11 @@
 "5875bed829cd13d2",
 "2026-12-08",
 "2026-12-08"
+],
+"stories/jeroboam-to-nebuchadnezzar-champagne-bottle-names/": [
+"3fb9ba5f380c2899",
+"2026-12-11",
+"2026-12-11"
 ],
 "stories/judgment-of-paris-1976/": [
 "6cc8c3e3c832dec8",
@@ -4850,18 +4855,18 @@
 "2026-11-10"
 ],
 "wine-library/achaval-ferrer-finca-altamira-malbec/": [
-"4dbd38fdb5af5054",
-"2026-12-06",
+"158adb2babaa1a75",
+"2026-12-11",
 "2026-11-17"
 ],
 "wine-library/acustic-celler-acustic-negre/": [
-"ef674f040be7df04",
-"2026-12-08",
+"13618f22d006c404",
+"2026-12-11",
 "2026-11-21"
 ],
 "wine-library/akitu-pinot-noir-blanc/": [
-"d587546161a97c4c",
-"2026-12-08",
+"88803f8e1ab5d811",
+"2026-12-11",
 "2026-11-08"
 ],
 "wine-library/alain-brumont-chateau-bouscasse/": [
@@ -4885,8 +4890,8 @@
 "2026-12-02"
 ],
 "wine-library/alfredo-maestro-la-cosa-moscatel/": [
-"1fdaafa615092a39",
-"2026-12-06",
+"c70be79c88c3ca4a",
+"2026-12-11",
 "2026-11-08"
 ],
 "wine-library/allegrini-amarone-della-valpolicella-classico/": [
@@ -4935,13 +4940,13 @@
 "2026-11-09"
 ],
 "wine-library/amalaya-torrontes-riesling/": [
-"ce4b43f682150272",
-"2026-12-08",
+"b4d43989955dca55",
+"2026-12-11",
 "2026-11-08"
 ],
 "wine-library/ameztoi-rubentis/": [
-"a2581c90125fbaaf",
-"2026-12-08",
+"47f96bd0d2e14ed7",
+"2026-12-11",
 "2026-11-09"
 ],
 "wine-library/ancre-hill-estates-blanc-de-noirs/": [
@@ -4990,8 +4995,8 @@
 "2026-11-08"
 ],
 "wine-library/arianna-occhipinti-sp68-rosso/": [
-"f0879ec79cc43033",
-"2026-12-08",
+"0f82993e9c44f552",
+"2026-12-11",
 "2026-11-13"
 ],
 "wine-library/armand-de-brignac-ace-of-spades-brut-rose/": [
@@ -5050,8 +5055,8 @@
 "2026-11-08"
 ],
 "wine-library/balfour-winery-leslies-rose-nv/": [
-"c88557700a72a8ab",
-"2026-12-06",
+"666814efca4c8f3e",
+"2026-12-11",
 "2026-12-04"
 ],
 "wine-library/balnaves-cabernet-sauvignon/": [
@@ -5150,8 +5155,8 @@
 "2026-11-18"
 ],
 "wine-library/bodega-bouza-albarino/": [
-"051ea780e0c6eadb",
-"2026-12-08",
+"6a80eb6e9e65b48d",
+"2026-12-11",
 "2026-11-15"
 ],
 "wine-library/bodega-chacra-barda-pinot-noir/": [
@@ -5170,8 +5175,8 @@
 "2026-11-08"
 ],
 "wine-library/bodega-colome-torrontes/": [
-"e1390d99f2ffaca5",
-"2026-12-08",
+"62b39e2472b5fe64",
+"2026-12-11",
 "2026-11-13"
 ],
 "wine-library/bodega-garzon-albarino-reserva/": [
@@ -5205,8 +5210,8 @@
 "2026-11-08"
 ],
 "wine-library/bodega-numanthia-numanthia/": [
-"717620ea7d0a77ab",
-"2026-12-08",
+"e7b0d24606ef2d8b",
+"2026-12-11",
 "2026-11-09"
 ],
 "wine-library/bodega-pintia-pintia/": [
@@ -5220,8 +5225,8 @@
 "2026-11-08"
 ],
 "wine-library/bodega-vagal-cuvee-joana/": [
-"fe5f0e5ee8f7448b",
-"2026-12-08",
+"ad4efa2fca2c82f0",
+"2026-12-11",
 "2026-11-18"
 ],
 "wine-library/bodega-weinert-tonel-unico-malbec/": [
@@ -5330,8 +5335,8 @@
 "2026-11-16"
 ],
 "wine-library/bodegas-los-bermejos-malvasia-volcanica-seco/": [
-"7707bf41af5e3d53",
-"2026-12-06",
+"1120c7c3611c9637",
+"2026-12-11",
 "2026-11-09"
 ],
 "wine-library/bodegas-margon-pricum/": [
@@ -5345,8 +5350,8 @@
 "2026-11-15"
 ],
 "wine-library/bodegas-peique-tinto-mencia/": [
-"b39f88d662018e6e",
-"2026-12-08",
+"3a52b0e9e1b6161a",
+"2026-12-11",
 "2026-11-15"
 ],
 "wine-library/bodegas-ribera-de-pelazas-abadengo-crianza/": [
@@ -5375,8 +5380,8 @@
 "2026-11-16"
 ],
 "wine-library/bodegas-volver-tarima-hill-old-vines-monastrell/": [
-"a1eb623817f83de3",
-"2026-12-06",
+"5419995840bfb675",
+"2026-12-11",
 "2026-11-17"
 ],
 "wine-library/bodegas-volver-volver-tempranillo/": [
@@ -5430,8 +5435,8 @@
 "2026-12-01"
 ],
 "wine-library/bolney-wine-estate-pinot-gris/": [
-"9a38698bab893afe",
-"2026-12-08",
+"9b114e86aac9816f",
+"2026-12-11",
 "2026-12-03"
 ],
 "wine-library/bond-melbury/": [
@@ -5460,8 +5465,8 @@
 "2026-11-15"
 ],
 "wine-library/breaky-bottom-cuvee-brian-james-seyval-blanc/": [
-"d0f89c8072197201",
-"2026-12-10",
+"f840e14417ee4ecd",
+"2026-12-11",
 "2026-12-08"
 ],
 "wine-library/breaky-bottom-cuvee-minnie-charlotte-seyval-blanc/": [
@@ -5710,8 +5715,8 @@
 "2026-11-08"
 ],
 "wine-library/chateau-beausejour-becot-saint-emilion-1er-grand-cru-classe/": [
-"b47ea85bd4bbdf20",
-"2026-12-06",
+"bff776d07acc4f6e",
+"2026-12-11",
 "2026-11-08"
 ],
 "wine-library/chateau-beausejour-duffau-lagarrosse-saint-emilion-1er-grand-cru-classe/": [
@@ -5895,8 +5900,8 @@
 "2026-11-08"
 ],
 "wine-library/chateau-lynch-bages-blanc-de-lynch-bages/": [
-"7ed85badbdcc4c0c",
-"2026-12-08",
+"e38a229543615296",
+"2026-12-11",
 "2026-11-08"
 ],
 "wine-library/chateau-lynch-bages-chateau-lynch-bages/": [
@@ -5915,8 +5920,8 @@
 "2026-11-08"
 ],
 "wine-library/chateau-minuty-blanc-et-or/": [
-"cee72c51e2ace498",
-"2026-12-08",
+"2df57259aa79f5b3",
+"2026-12-11",
 "2026-11-08"
 ],
 "wine-library/chateau-minuty-rose-et-or/": [
@@ -5990,8 +5995,8 @@
 "2026-11-08"
 ],
 "wine-library/chateau-smith-haut-lafitte-les-hauts-de-smith/": [
-"fdc212f960f8d52a",
-"2026-12-06",
+"fbb581f28f555898",
+"2026-12-11",
 "2026-11-08"
 ],
 "wine-library/chateau-ste-michelle-and-dr-loosen-eroica-riesling/": [
@@ -6025,8 +6030,8 @@
 "2026-11-08"
 ],
 "wine-library/chateau-troplong-mondot-saint-emilion-1er-grand-cru-classe/": [
-"6f817a3bf74b0c2e",
-"2026-12-06",
+"f38f4141db0e29df",
+"2026-12-11",
 "2026-11-08"
 ],
 "wine-library/chereau-carre-la-griffe-muscadet-sevre-et-maine-sur-lie/": [
@@ -6115,8 +6120,8 @@
 "2026-11-14"
 ],
 "wine-library/coto-de-gomariz-the-flower-and-the-bee-treixadura/": [
-"91ba075c151b3f7b",
-"2026-12-06",
+"a626683cc7b3a546",
+"2026-12-11",
 "2026-11-21"
 ],
 "wine-library/cradle-valley-chardonnay/": [
@@ -6150,8 +6155,8 @@
 "2026-11-08"
 ],
 "wine-library/cristom-mt-jefferson-cuvee-pinot-noir/": [
-"64e76687352fe385",
-"2026-12-06",
+"0c84c5f3f77db355",
+"2026-12-11",
 "2026-11-11"
 ],
 "wine-library/croft-vintage-port/": [
@@ -6200,8 +6205,8 @@
 "2026-11-11"
 ],
 "wine-library/de-ladoucette-pouilly-fume/": [
-"c5eb4711b00e339a",
-"2026-12-08",
+"5ae8b238c2ce1495",
+"2026-12-11",
 "2026-11-08"
 ],
 "wine-library/de-martino-viejas-tinajas-cinsault/": [
@@ -6445,8 +6450,8 @@
 "2026-11-17"
 ],
 "wine-library/de-stefani-redentore-zero-red/": [
-"723a58ae6112fe61",
-"2026-12-08",
+"5224e3080ec86b90",
+"2026-12-11",
 "2026-11-17"
 ],
 "wine-library/de-stefani-redentore-zero-sparkling/": [
@@ -6560,8 +6565,8 @@
 "2026-11-09"
 ],
 "wine-library/denbies-wine-estate-redlands/": [
-"63e2956a720683e1",
-"2026-12-08",
+"2b0a3b4f7700b4c7",
+"2026-12-11",
 "2026-12-07"
 ],
 "wine-library/descendientes-de-j-palacios-petalos/": [
@@ -6880,8 +6885,8 @@
 "2026-11-08"
 ],
 "wine-library/domaine-skouras-saint-george-aghiorghitiko/": [
-"9926c5998777100e",
-"2026-12-06",
+"78e6dcf618a49158",
+"2026-12-11",
 "2026-11-13"
 ],
 "wine-library/domaine-tempier-bandol-rose/": [
@@ -6945,8 +6950,8 @@
 "2026-11-08"
 ],
 "wine-library/dominique-gruhier-bourgogne-epineuil/": [
-"90b9236b0891cba8",
-"2026-12-06",
+"546e7b2c125b6dbc",
+"2026-12-11",
 "2026-11-30"
 ],
 "wine-library/dr-konstantin-frank-dry-riesling/": [
@@ -7040,8 +7045,8 @@
 "2026-11-08"
 ],
 "wine-library/ermes-pavese-blanc-de-morgex-et-de-la-salle/": [
-"ec3e887298ee2031",
-"2026-12-06",
+"1fc2e919f898b099",
+"2026-12-11",
 "2026-11-14"
 ],
 "wine-library/errazuriz-don-maximiano-founders-reserve/": [
@@ -7230,8 +7235,8 @@
 "2026-11-08"
 ],
 "wine-library/g-d-vajra-dolcetto-dalba/": [
-"154b77784a90dbf6",
-"2026-12-08",
+"9c24fc083970b589",
+"2026-12-11",
 "2026-11-08"
 ],
 "wine-library/gaia-wines-agiorgitiko-by-gaia/": [
@@ -7260,8 +7265,8 @@
 "2026-11-08"
 ],
 "wine-library/gargalo-godello/": [
-"c6d97648f93de088",
-"2026-12-08",
+"beab80008a9646c2",
+"2026-12-11",
 "2026-11-16"
 ],
 "wine-library/georg-breuer-terra-montosa-riesling/": [
@@ -7285,8 +7290,8 @@
 "2026-11-08"
 ],
 "wine-library/gianfranco-fino-es/": [
-"7021aa7e5711614c",
-"2026-12-08",
+"1a2546ce856e5e5f",
+"2026-12-11",
 "2026-11-13"
 ],
 "wine-library/glen-carlou-chardonnay/": [
@@ -7355,8 +7360,8 @@
 "2026-11-09"
 ],
 "wine-library/gusbourne-blanc-de-blancs/": [
-"756ba24fa61e9922",
-"2026-12-08",
+"622793d8adf913db",
+"2026-12-11",
 "2026-11-12"
 ],
 "wine-library/gusbourne-boot-hill-pinot-noir/": [
@@ -7435,8 +7440,8 @@
 "2026-11-09"
 ],
 "wine-library/henri-bourgeois-sancerre-les-baronnes/": [
-"4bdbbab809862d25",
-"2026-12-06",
+"98e5c014acfa9f03",
+"2026-12-11",
 "2026-11-08"
 ],
 "wine-library/henriot-brut-rose-millesime/": [
@@ -7475,8 +7480,8 @@
 "2026-11-11"
 ],
 "wine-library/hirsch-vineyards-san-andreas-fault-pinot-noir/": [
-"49965954c18b7d34",
-"2026-12-06",
+"4c286945a181f218",
+"2026-12-11",
 "2026-11-18"
 ],
 "wine-library/house-of-arras-grand-vintage/": [
@@ -7585,8 +7590,8 @@
 "2026-11-13"
 ],
 "wine-library/jules-taylor-gruner-veltliner/": [
-"fb3cb8c0e2400759",
-"2026-12-08",
+"e0d0c33a57c92e3d",
+"2026-12-11",
 "2026-11-08"
 ],
 "wine-library/juve-and-camps-reserva-de-la-familia/": [
@@ -7805,8 +7810,8 @@
 "2026-11-08"
 ],
 "wine-library/louis-roederer-vintage-rose/": [
-"e545b5ee765062bd",
-"2026-12-08",
+"db4f18c3e85087fd",
+"2026-12-11",
 "2026-11-08"
 ],
 "wine-library/lucie-thieblemont-chablis-1er-cru-les-fourneaux/": [
@@ -7875,8 +7880,8 @@
 "2026-11-20"
 ],
 "wine-library/marisa-cuomo-furore-bianco/": [
-"72637e50f2c56cb1",
-"2026-12-08",
+"1334a44b7634fbf7",
+"2026-12-11",
 "2026-11-19"
 ],
 "wine-library/markus-molitor-haus-klosterberg-riesling/": [
@@ -7885,8 +7890,8 @@
 "2026-11-15"
 ],
 "wine-library/marques-de-alella-clasico/": [
-"9093cae17bf85b23",
-"2026-12-08",
+"6bb03627414564a5",
+"2026-12-11",
 "2026-11-14"
 ],
 "wine-library/marques-de-murrieta-castillo-ygay-gran-reserva-especial/": [
@@ -7905,8 +7910,8 @@
 "2026-11-08"
 ],
 "wine-library/mas-amiel-maury-vintage/": [
-"0bd0bd0d7036a638",
-"2026-12-08",
+"8b0385d3a4dde801",
+"2026-12-11",
 "2026-11-19"
 ],
 "wine-library/mas-de-daumas-gassac-reserve-de-gassac-blanc/": [
@@ -8250,8 +8255,8 @@
 "2026-11-08"
 ],
 "wine-library/pianogrillo-curva-minore-cerasuolo-di-vittoria/": [
-"e1bd304b0e078c9c",
-"2026-12-06",
+"902b42ebc1de01dc",
+"2026-12-11",
 "2026-11-08"
 ],
 "wine-library/pieropan-soave-classico/": [
@@ -8295,8 +8300,8 @@
 "2026-11-08"
 ],
 "wine-library/pommery-apanage-blanc-de-blancs/": [
-"75d81f6440b543c7",
-"2026-12-06",
+"ce16aff46a5cb1d6",
+"2026-12-11",
 "2026-11-08"
 ],
 "wine-library/pommery-apanage-brut-rose/": [
@@ -8325,8 +8330,8 @@
 "2026-11-08"
 ],
 "wine-library/pommery-grand-cru-brut/": [
-"f8a517792a11569e",
-"2026-12-08",
+"a9d63b856ad0e80b",
+"2026-12-11",
 "2026-11-08"
 ],
 "wine-library/prats-and-symington-post-scriptum-de-chryseia/": [
@@ -8335,8 +8340,8 @@
 "2026-11-08"
 ],
 "wine-library/privilegio-del-condado-mioro/": [
-"bfb299ba508f9805",
-"2026-12-08",
+"4f62e091858facc9",
+"2026-12-11",
 "2026-11-16"
 ],
 "wine-library/pyros-appellation-malbec/": [
@@ -8820,8 +8825,8 @@
 "2026-11-08"
 ],
 "wine-library/terras-gauda-abadia-de-san-campio-albarino/": [
-"f74775863437381e",
-"2026-12-06",
+"f14868183ac6f495",
+"2026-12-11",
 "2026-11-08"
 ],
 "wine-library/terras-gauda-la-mar/": [
@@ -8880,8 +8885,8 @@
 "2026-11-08"
 ],
 "wine-library/toro-albala-don-px-gran-reserva/": [
-"64e35bb181cb555b",
-"2026-12-06",
+"f5d092c815335518",
+"2026-12-11",
 "2026-11-25"
 ],
 "wine-library/torre-dei-beati-rosa-ae/": [
@@ -9120,8 +9125,8 @@
 "2026-11-30"
 ],
 "wine-library/white-castle-vineyard-pinot-noir-precoce/": [
-"fc65370aad341b8f",
-"2026-12-10",
+"b0f837ee828c93d6",
+"2026-12-11",
 "2026-11-30"
 ],
 "wine-library/white-castle-vineyard-regent/": [
@@ -9140,8 +9145,8 @@
 "2026-11-08"
 ],
 "wine-library/william-fevre-chablis-premier-cru-montee-de-tonnerre/": [
-"deff0dc31ddc18a1",
-"2026-12-06",
+"1d26624e5e6017a8",
+"2026-12-11",
 "2026-11-08"
 ],
 "wine-library/wiston-estate-blanc-de-blancs-nv/": [
@@ -9170,8 +9175,8 @@
 "2026-11-08"
 ],
 "wine-library/yalumba-the-virgilius-viognier/": [
-"241c3d47e8faa231",
-"2026-12-08",
+"620287149ae14a76",
+"2026-12-11",
 "2026-11-13"
 ],
 "wine-library/yangarra-estate-old-vine-grenache/": [
