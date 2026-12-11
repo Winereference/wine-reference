@@ -1,6 +1,6 @@
 {
 "about/": [
-"f33c0b57db45ed31",
+"7aa9904c851df31f",
 "2026-12-11",
 "2026-11-20"
 ],
@@ -110,7 +110,7 @@
 "2026-11-25"
 ],
 "cocktails/boulevardier/": [
-"194d1fd33ec2b188",
+"dcf1dc16925973f7",
 "2026-12-11",
 "2026-11-12"
 ],
@@ -135,7 +135,7 @@
 "2026-11-29"
 ],
 "cocktails/caipirinha/": [
-"9a58ff6f29066fa5",
+"b3f282a24f102ed9",
 "2026-12-11",
 "2026-11-12"
 ],
@@ -360,7 +360,7 @@
 "2026-11-12"
 ],
 "cocktails/paloma/": [
-"ae7d3a9de83386f9",
+"5ceeb0d0d3b1388e",
 "2026-12-11",
 "2026-11-12"
 ],
@@ -515,7 +515,7 @@
 "2026-12-05"
 ],
 "english-wine/": [
-"c71500e999963f11",
+"e13e3f11a6f24af8",
 "2026-12-11",
 "2026-11-29"
 ],
@@ -570,7 +570,7 @@
 "2026-11-19"
 ],
 "food-pairing/bakewell-tart/": [
-"e1d178df478711ac",
+"bb2d296f7ddb94bf",
 "2026-12-11",
 "2026-11-19"
 ],
@@ -680,7 +680,7 @@
 "2026-11-19"
 ],
 "food-pairing/cacio-e-pepe/": [
-"b750a0883a19b571",
+"e9546126807c1904",
 "2026-12-11",
 "2026-11-19"
 ],
@@ -880,7 +880,7 @@
 "2026-11-19"
 ],
 "food-pairing/chocolate-mousse/": [
-"a8a99b997031de26",
+"eaca0908ab96193b",
 "2026-12-11",
 "2026-11-19"
 ],
@@ -1985,7 +1985,7 @@
 "2026-11-15"
 ],
 "grapes/bacchus/": [
-"cef34b58890e9dc6",
+"e02521472f2abca0",
 "2026-12-11",
 "2026-11-07"
 ],
@@ -2120,7 +2120,7 @@
 "2026-11-07"
 ],
 "grapes/chardonnay/": [
-"dce2d37ff8a0ef94",
+"9f995019b2f19e7d",
 "2026-12-11",
 "2026-11-07"
 ],
@@ -2215,8 +2215,8 @@
 "2026-11-17"
 ],
 "grapes/faberrebe/": [
-"1ecdbf6cbb16c0f4",
-"2026-12-08",
+"cf883aa32c9610a3",
+"2026-12-11",
 "2026-12-03"
 ],
 "grapes/falanghina/": [
@@ -2370,8 +2370,8 @@
 "2026-11-14"
 ],
 "grapes/huxelrebe/": [
-"16b65bcede792de4",
-"2026-12-08",
+"42e4ce8242bf0192",
+"2026-12-11",
 "2026-11-29"
 ],
 "grapes/inzolia/": [
@@ -2645,8 +2645,8 @@
 "2026-11-29"
 ],
 "grapes/ortega/": [
-"cef5fea8c6f9e035",
-"2026-12-09",
+"250e18e0cd791d97",
+"2026-12-11",
 "2026-11-15"
 ],
 "grapes/pais/": [
@@ -2730,8 +2730,8 @@
 "2026-11-16"
 ],
 "grapes/pinot-blanc/": [
-"f1874a8ea3be8611",
-"2026-12-08",
+"8a2d7b56562ad6e8",
+"2026-12-11",
 "2026-11-07"
 ],
 "grapes/pinot-grigio/": [
@@ -2740,8 +2740,8 @@
 "2026-11-07"
 ],
 "grapes/pinot-meunier/": [
-"e793d2ec36d3de29",
-"2026-12-09",
+"f487ec64697423ef",
+"2026-12-11",
 "2026-11-07"
 ],
 "grapes/pinot-noir-precoce/": [
@@ -2750,7 +2750,7 @@
 "2026-11-29"
 ],
 "grapes/pinot-noir/": [
-"fa7be7ef93533f84",
+"8a8efe0956c6ca13",
 "2026-12-11",
 "2026-11-07"
 ],
@@ -2815,8 +2815,8 @@
 "2026-12-07"
 ],
 "grapes/reichensteiner/": [
-"f77e435f81c1481d",
-"2026-12-08",
+"e7a369dce3106f0d",
+"2026-12-11",
 "2026-11-29"
 ],
 "grapes/ribolla-gialla/": [
@@ -2895,8 +2895,8 @@
 "2026-11-29"
 ],
 "grapes/sauvignon-blanc/": [
-"e3c29411cbc9eeef",
-"2026-12-10",
+"194ffe2efd9e71b9",
+"2026-12-11",
 "2026-11-07"
 ],
 "grapes/sauvignon-gris/": [
@@ -2960,8 +2960,8 @@
 "2026-11-13"
 ],
 "grapes/siegerrebe/": [
-"59f8bc9b534fca2c",
-"2026-12-09",
+"126aa0f655d8d295",
+"2026-12-11",
 "2026-11-29"
 ],
 "grapes/silvaner/": [
@@ -2970,8 +2970,8 @@
 "2026-11-07"
 ],
 "grapes/solaris/": [
-"dc21f4223fdfd487",
-"2026-12-08",
+"a8082a8e51bd55c6",
+"2026-12-11",
 "2026-11-29"
 ],
 "grapes/souvignier-gris/": [
@@ -3550,7 +3550,7 @@
 "2026-11-08"
 ],
 "regions/essex/": [
-"4a714f79168dbc4d",
+"25a3b1fe3bb1437f",
 "2026-12-11",
 "2026-11-08"
 ],
@@ -3615,8 +3615,8 @@
 "2026-12-08"
 ],
 "regions/hampshire/": [
-"7f8c5d2573a8f4df",
-"2026-12-09",
+"2085bf5078736933",
+"2026-12-11",
 "2026-11-08"
 ],
 "regions/hawkes-bay/": [
@@ -3680,8 +3680,8 @@
 "2026-11-20"
 ],
 "regions/kent/": [
-"97b7c0bef7dec046",
-"2026-12-10",
+"d3b41571a1b9f5ea",
+"2026-12-11",
 "2026-11-08"
 ],
 "regions/kremstal/": [
@@ -4180,8 +4180,8 @@
 "2026-11-08"
 ],
 "regions/sussex/": [
-"8078503b39d131c4",
-"2026-12-10",
+"e9b8002a4ea29bf7",
+"2026-12-11",
 "2026-11-08"
 ],
 "regions/swartland/": [
@@ -4365,8 +4365,8 @@
 "2026-12-02"
 ],
 "regions/wales/": [
-"9730b895fc21a4c4",
-"2026-12-10",
+"9ec7d59cc800b92b",
+"2026-12-11",
 "2026-11-29"
 ],
 "regions/washington-state/": [
@@ -4825,8 +4825,8 @@
 "2026-12-06"
 ],
 "wine-library/": [
-"6d01034e0627479c",
-"2026-12-10",
+"bc0dc8565703f934",
+"2026-12-11",
 "2026-11-07"
 ],
 "wine-library/a-a-badenhorst-kalmoesfontein-white/": [
@@ -4953,6 +4953,11 @@
 "d577296d7c5a26de",
 "2026-12-11",
 "2026-11-09"
+],
+"wine-library/ancre-hill-estates-blanc-de-blancs/": [
+"a223aade391f1130",
+"2026-12-11",
+"2026-12-11"
 ],
 "wine-library/ancre-hill-estates-blanc-de-noirs/": [
 "ef308bab731a07a4",
@@ -5133,6 +5138,11 @@
 "b44f9f2bf630aa95",
 "2026-12-06",
 "2026-11-08"
+],
+"wine-library/black-chalk-classic/": [
+"42c7575d23e52133",
+"2026-12-11",
+"2026-12-11"
 ],
 "wine-library/black-chalk-dancer-in-pink-still-rose/": [
 "12e784723e716a13",
@@ -5433,6 +5443,11 @@
 "b80c382c6cd6eb84",
 "2026-12-08",
 "2026-11-08"
+],
+"wine-library/bolney-wine-estate-founders-edition-pinot-noir/": [
+"32dea8b9e37eff85",
+"2026-12-11",
+"2026-12-11"
 ],
 "wine-library/bolney-wine-estate-lychgate-red/": [
 "68b6db49ba5cbe82",
@@ -6185,13 +6200,13 @@
 "2026-11-19"
 ],
 "wine-library/danbury-ridge-chardonnay/": [
-"e668a1278a7a3a64",
-"2026-12-08",
+"9f976dee2296554e",
+"2026-12-11",
 "2026-12-01"
 ],
 "wine-library/danbury-ridge-pinot-noir/": [
-"cadf24cf7e750a9c",
-"2026-12-08",
+"404f950e192cd52a",
+"2026-12-11",
 "2026-11-10"
 ],
 "wine-library/daniel-ramos-zerberos-llano-toledo/": [
@@ -6203,6 +6218,11 @@
 "8caf9d7944593d0b",
 "2026-12-06",
 "2026-11-08"
+],
+"wine-library/davenport-horsmonden-dry-white/": [
+"6a4f8582588a0532",
+"2026-12-11",
+"2026-12-11"
 ],
 "wine-library/de-bortoli-yarra-valley-estate-grown-chardonnay/": [
 "51d2a3c9b084978e",
@@ -7390,8 +7410,8 @@
 "2026-12-05"
 ],
 "wine-library/gwinllan-conwy-solaris/": [
-"daab03c037f0462c",
-"2026-12-08",
+"a3cc15657d63d6db",
+"2026-12-11",
 "2026-12-04"
 ],
 "wine-library/hambledon-vineyard-classic-cuvee/": [
@@ -7850,14 +7870,19 @@
 "2026-11-17"
 ],
 "wine-library/lyme-bay-winery-bacchus/": [
-"6db6c58ff2a00d44",
-"2026-12-08",
+"df9e2ce8521dda38",
+"2026-12-11",
 "2026-12-01"
 ],
 "wine-library/lyme-bay-winery-classic-cuvee/": [
 "a2043e1fc6bdccd3",
 "2026-12-08",
 "2026-11-10"
+],
+"wine-library/lyme-bay-winery-shoreline/": [
+"9e2d5fa4758d166f",
+"2026-12-11",
+"2026-12-11"
 ],
 "wine-library/mahi-pinot-noir/": [
 "0a4ee8d513eb4fd2",
@@ -8485,8 +8510,8 @@
 "2026-11-08"
 ],
 "wine-library/renegade-urban-winery-ewa-pinot-blanc/": [
-"4f290cc74d8b2f49",
-"2026-12-06",
+"b77daa870c1914d7",
+"2026-12-11",
 "2026-11-08"
 ],
 "wine-library/renegade-urban-winery-fallow-pinot-noir/": [
@@ -9140,8 +9165,8 @@
 "2026-12-08"
 ],
 "wine-library/white-castle-vineyard-siegerrebe/": [
-"fdb174e0083296d4",
-"2026-12-09",
+"f9b35a27fc7caa8c",
+"2026-12-11",
 "2026-12-09"
 ],
 "wine-library/william-fevre-chablis-grand-cru-bougros/": [
