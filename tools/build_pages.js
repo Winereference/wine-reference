@@ -137,7 +137,8 @@ function write(rel,html){const f=path.join(ROOT,rel,'index.html');fs.mkdirSync(p
   for(const o of OUT)fs.rmSync(path.join(ROOT,o),{recursive:true,force:true});
   const {R,G,GD,K,SUB,CI,AP,PH,WL,DP,SPR,SPB,ST}=D;const GW=D.GW||{};HUB=require('./hub_intros.js')({G:G.length,R:R.length,C:new Set(R.map(r=>r[1])).size,WL:WL.length,DP:(DP||[]).length,CK:(D.CK||[]).length,SPB:(SPB||[]).length});
   // the app gives each bottle SVG a random id suffix; make it stable so unchanged grape pages stay byte-identical (real sitemap dates)
-  for(const k in GW){const b=GW[k]&&GW[k].bottle;const m=b&&b.match(/id="wsg[^"]*?(\d{3,})"/);if(m)GW[k].bottle=b.split(m[1]).join('')}const CK=D.CK||[];const SPD=D.SPD||{},SPH=D.SPH||{};
+  // the app adds Math.random()*1e6 to the bottle ids (any number of digits); strip exactly that suffix so pages stay stable
+  for(const k in GW){const b=GW[k]&&GW[k].bottle;const pre=k.replace(/[^a-z0-9]/gi,'').slice(0,16);const m=b&&b.match(/id="wsg([A-Za-z0-9]*)"/);if(m&&m[1].startsWith(pre)&&m[1].length>pre.length)GW[k].bottle=b.replace(new RegExp('(ws[gk])'+m[1]+'(?=[")])','g'),'$1'+pre)}const CK=D.CK||[];const SPD=D.SPD||{},SPH=D.SPH||{};
   const PHf=n=>PH&&PH[n];
   // grape name lookup incl. aliases ("Syrah / Shiraz" -> Syrah, Shiraz; "Prosecco (Glera)" -> Glera)
   const GS={},GA={};G.forEach(g=>{const s=slug(g[0]);GS[g[0]]=s;GA[g[0].toLowerCase()]=g[0];g[0].split(/\s*\/\s*|\s*\(\s*|\s*\)\s*|,\s*/).filter(x=>x.length>2).forEach(a=>{const k=a.toLowerCase();if(!GA[k])GA[k]=g[0]})});

@@ -31,7 +31,9 @@ started = False
 # Big data blocks (const WL=[ ... ]; one entry per line) parse about twice as fast as JSON.parse('...') than as
 # JavaScript literals. Convert every block of 8 KB or more that is valid JSON (after dropping trailing commas);
 # anything else is left exactly as it was.
-DATA_RE = re.compile(r'^(const|let|var) ([A-Za-z_$][\w$]*)=([\[{])\n(.*?)\n([\]}]);', re.S | re.M)
+# The first entry may sit on the same line as the opening bracket (const E={"Weinviertel":[...],), as the daily
+# tasks insert new entries at the start; the block may not run past the start of another top-level statement.
+DATA_RE = re.compile(r'^(const|let|var) ([A-Za-z_$][\w$]*)=([\[{])\n?((?:(?!\n(?:const|let|var|function|class)\b).)*?)\n([\]}]);', re.S | re.M)
 JSON_CONVERTED = []
 def jsonify(code):
     def one(m):
