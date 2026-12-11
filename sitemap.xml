@@ -606,9 +606,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/boulevardier/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/c/boulevardier-cocktail-rocks-glass-large-ice-cube.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/bramble/</loc>
@@ -636,9 +637,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/caipirinha/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/c/caipirinha-muddled-lime-glass-mug.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/champagne-cocktail/</loc>
@@ -921,9 +923,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/paloma/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/c/paloma-cocktail-highball-lime-wheels.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/paper-plane/</loc>
@@ -1157,9 +1160,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/bakewell-tart/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/d/cherry-bakewell-tarts-iced-almond-filling.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/bangers-and-mash/</loc>
@@ -1300,9 +1304,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/cacio-e-pepe/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/d/cacio-e-pepe-spaghetti-pecorino-black-pepper.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/caponata/</loc>
@@ -1551,9 +1556,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/chocolate-mousse/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/d/chocolate-mousse-glasses-whipped-cream.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/christmas-cake/</loc>
