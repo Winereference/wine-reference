@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://thewinereference.co.uk/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/og-wine-reference-douro-vineyards.jpg</image:loc><image:title>The Wine Reference</image:title></image:image>
@@ -353,6 +353,9 @@
     <image:image><image:loc>https://thewinereference.co.uk/img/p/prince-edward-county-farm-barn-field-ontario-canada.webp</image:loc><image:title>Prince Edward County</image:title><image:caption>Weathered wooden barn in a farm field under a dusky sky, Prince Edward County, Ontario, Canada</image:caption></image:image>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/kisi-sighnaghi-caucasus-view-kakheti-georgia.webp</image:loc><image:title>Kisi</image:title><image:caption>Red-roofed hilltop town of Sighnaghi with the Caucasus beyond, Kakheti, Georgia, Kisi country</image:caption></image:image>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/prokupac-fruska-gora-hilltop-view-serbia.webp</image:loc><image:title>Prokupac</image:title><image:caption>Hazy countryside seen from a hilltop on Fruška Gora, a wine region of Serbia</image:caption></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/steiermark-gamlitz-lone-tree-hilltop-austria.webp</image:loc><image:title>Steiermark</image:title><image:caption>Lone tree on a ploughed hilltop under storm clouds near Gamlitz, Steiermark, Austria</image:caption></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/mourvedre-provence-vineyard-red-soil-france.webp</image:loc><image:title>Mourvèdre</image:title><image:caption>Spring vines on red soil at a Provence vineyard in France, a classic Mourvèdre region</image:caption></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/marselan-languedoc-vineyard-pic-saint-loup-france.webp</image:loc><image:title>Marselan</image:title><image:caption>Autumn vines below the Hortus cliffs near Pic Saint-Loup in Languedoc, France, where Marselan grows</image:caption></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/about/</loc>
