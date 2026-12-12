@@ -1,6 +1,6 @@
 {
 "about/": [
-"7b99ce791da41bc3",
+"b7ce8ce9b5191de4",
 "2026-12-12",
 "2026-11-20"
 ],
@@ -520,13 +520,13 @@
 "2026-12-05"
 ],
 "english-wine/": [
-"e13e3f11a6f24af8",
-"2026-12-11",
+"728f833e9e388f64",
+"2026-12-12",
 "2026-11-29"
 ],
 "food-pairing/": [
-"086be5e92e245b33",
-"2026-12-11",
+"0943f8387702ca04",
+"2026-12-12",
 "2026-11-07"
 ],
 "food-pairing/aligot/": [
@@ -643,6 +643,11 @@
 "2a5d5b772a16bfdb",
 "2026-12-09",
 "2026-11-19"
+],
+"food-pairing/braised-red-cabbage/": [
+"6d7bb918fca20ff3",
+"2026-12-12",
+"2026-12-12"
 ],
 "food-pairing/bread-and-butter-pudding/": [
 "8a27ced0a87f700c",
@@ -2750,8 +2755,8 @@
 "2026-11-07"
 ],
 "grapes/pinot-noir-precoce/": [
-"bf0866731ae94215",
-"2026-12-10",
+"279204bfb6cb9022",
+"2026-12-12",
 "2026-11-29"
 ],
 "grapes/pinot-noir/": [
@@ -2860,8 +2865,8 @@
 "2026-11-29"
 ],
 "grapes/rondo/": [
-"1888c11dfc147d30",
-"2026-12-09",
+"d1caac8c0f711875",
+"2026-12-12",
 "2026-11-29"
 ],
 "grapes/roter-veltliner/": [
@@ -5480,8 +5485,8 @@
 "2026-12-11"
 ],
 "wine-library/bolney-wine-estate-lychgate-red/": [
-"68b6db49ba5cbe82",
-"2026-12-07",
+"5bebea1225b46e22",
+"2026-12-12",
 "2026-12-01"
 ],
 "wine-library/bolney-wine-estate-pinot-gris/": [
@@ -6185,8 +6190,8 @@
 "2026-11-08"
 ],
 "wine-library/cradle-valley-pinot-noir-precoce/": [
-"dd59278200aee63c",
-"2026-12-10",
+"7c335bfcd44a2dfa",
+"2026-12-12",
 "2026-12-03"
 ],
 "wine-library/craggy-range-le-sol-syrah/": [
@@ -7435,8 +7440,8 @@
 "2026-12-07"
 ],
 "wine-library/gwinllan-conwy-rondo/": [
-"f51b571be2e967ad",
-"2026-12-08",
+"3485fce2e9a73433",
+"2026-12-12",
 "2026-12-05"
 ],
 "wine-library/gwinllan-conwy-solaris/": [
@@ -9185,8 +9190,8 @@
 "2026-11-30"
 ],
 "wine-library/white-castle-vineyard-pinot-noir-precoce/": [
-"b5998403ab921e1c",
-"2026-12-11",
+"6d988994c4db950d",
+"2026-12-12",
 "2026-11-30"
 ],
 "wine-library/white-castle-vineyard-regent/": [
@@ -9220,8 +9225,8 @@
 "2026-11-08"
 ],
 "wine-library/woodchester-valley-vineyard-pinot-precoce/": [
-"f89d1a79621e5489",
-"2026-12-10",
+"4878395b54582fc7",
+"2026-12-12",
 "2026-12-10"
 ],
 "wine-library/wynns-coonawarra-estate-black-label-cabernet-sauvignon/": [
