@@ -672,9 +672,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/cuba-libre/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/c/cuba-libre-highball-lime-havana-bar.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/daiquiri/</loc>
@@ -1263,6 +1264,7 @@
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/d/braised-red-cabbage-bay-leaf-white-plate.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/bread-and-butter-pudding/</loc>
@@ -1894,9 +1896,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/korean-fried-chicken/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/d/korean-fried-chicken-glazed-spring-onions.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/kung-pao-chicken/</loc>
@@ -2327,9 +2330,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/quiche-lorraine/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/d/quiche-lorraine-fluted-dish-walnuts-chestnuts.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/rabbit-with-mustard/</loc>
