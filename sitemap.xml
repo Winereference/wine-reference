@@ -2,10 +2,12 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://thewinereference.co.uk/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/og-wine-reference-douro-vineyards.jpg</image:loc><image:title>The Wine Reference</image:title></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/cabernet-jura-grape-lavaux-vineyard-lake-geneva-switzerland.webp</image:loc><image:title>Cabernet Jura</image:title><image:caption>Swiss vineyard rows at Grandvaux in Lavaux above Lake Geneva, Switzerland</image:caption></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/st-laurent-grape-vienna-hillside-vineyard-austria.webp</image:loc><image:title>St. Laurent</image:title><image:caption>Hillside vineyard on the edge of Vienna, Austria, with trees and a church spire</image:caption></image:image>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/constantia-groot-constantia-oak-avenue-south-africa.webp</image:loc><image:title>Constantia</image:title><image:caption>Tree-lined avenue leading to the white manor house at Groot Constantia, South Africa</image:caption></image:image>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/great-southern-frankland-river-vineyard-australia.webp</image:loc><image:title>Great Southern</image:title><image:caption>Rows of trellised vines beside a gravel road at Frankland River, Great Southern, Western Australia</image:caption></image:image>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/santa-cruz-mountains-bonny-doon-fog-california.webp</image:loc><image:title>Santa Cruz Mountains</image:title><image:caption>Sea of fog below forested ridges at Bonny Doon, Santa Cruz Mountains, California, USA</image:caption></image:image>
