@@ -438,7 +438,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/glossary/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -474,7 +474,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/stories/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2230,7 +2230,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/pigs-in-blankets/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/d/pigs-in-blankets-christmas-dinner-plate-yorkshire-pudding.webp</image:loc></image:image>
@@ -2442,7 +2442,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/roast-turkey/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/d/roast-turkey-oranges-rosemary-christmas-platter.webp</image:loc></image:image>
@@ -3365,7 +3365,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/furmint/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/furmint-tokaj-wine-cellar-barrel-hungary.webp</image:loc></image:image>
@@ -4596,7 +4596,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/zinfandel/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/red-grape-cluster-sonoma-zinfandel-california.webp</image:loc></image:image>
@@ -4736,7 +4736,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/beaujolais/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/beaujolais-brouilly-vineyard-hills-france.webp</image:loc></image:image>
@@ -4804,7 +4804,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/burgundy/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/burgundy-vineyard-rows-yonne-france.webp</image:loc></image:image>
@@ -5788,7 +5788,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/rioja/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/rioja-vineyards-hilltop-ruin-sierra-cantabria-spain.webp</image:loc></image:image>
@@ -6798,6 +6798,13 @@
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/s/white-wine-glasses-clinking-origin-of-toast.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://thewinereference.co.uk/stories/wine-with-christmas-turkey-history-and-best-pairings/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/s/christmas-dinner-trimmings-roast-potatoes-and-white-wine.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/a-a-badenhorst-kalmoesfontein-white/</loc>
