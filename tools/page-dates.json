@@ -1,6 +1,6 @@
 {
 "about/": [
-"b7ce8ce9b5191de4",
+"82ec26287e71cfc9",
 "2026-12-12",
 "2026-11-20"
 ],
@@ -520,7 +520,7 @@
 "2026-12-05"
 ],
 "english-wine/": [
-"a2aebeb3014b5833",
+"fe37571a2b5d3d1d",
 "2026-12-12",
 "2026-11-29"
 ],
@@ -2130,7 +2130,7 @@
 "2026-11-07"
 ],
 "grapes/chardonnay/": [
-"d6d8ec3cf904c381",
+"7dccb984c19b116c",
 "2026-12-12",
 "2026-11-07"
 ],
@@ -2750,8 +2750,8 @@
 "2026-11-07"
 ],
 "grapes/pinot-meunier/": [
-"941cfb5d42f492b1",
-"2026-12-11",
+"ddf626fb68c056ad",
+"2026-12-12",
 "2026-11-07"
 ],
 "grapes/pinot-noir-precoce/": [
@@ -2760,7 +2760,7 @@
 "2026-11-29"
 ],
 "grapes/pinot-noir/": [
-"33362f70a7ec9ed8",
+"5108f5480fabfc62",
 "2026-12-12",
 "2026-11-07"
 ],
@@ -2865,7 +2865,7 @@
 "2026-11-29"
 ],
 "grapes/rondo/": [
-"d75c17caed037d86",
+"fee5e23ea1716d94",
 "2026-12-12",
 "2026-11-29"
 ],
@@ -2905,7 +2905,7 @@
 "2026-11-29"
 ],
 "grapes/sauvignon-blanc/": [
-"a82fedc7c30d5d03",
+"7dc1f6c3a51f25f7",
 "2026-12-12",
 "2026-11-07"
 ],
@@ -3640,8 +3640,8 @@
 "2026-12-08"
 ],
 "regions/hampshire/": [
-"2085bf5078736933",
-"2026-12-11",
+"a851ed6c2c5d7f5d",
+"2026-12-12",
 "2026-11-08"
 ],
 "regions/hawkes-bay/": [
@@ -3705,8 +3705,8 @@
 "2026-11-20"
 ],
 "regions/kent/": [
-"d3b41571a1b9f5ea",
-"2026-12-11",
+"0b4137c349b609fc",
+"2026-12-12",
 "2026-11-08"
 ],
 "regions/kremstal/": [
@@ -4205,13 +4205,13 @@
 "2026-11-07"
 ],
 "regions/surrey/": [
-"cdcd9ffa581afa05",
-"2026-12-09",
+"68b8bc3bc3e5c43e",
+"2026-12-12",
 "2026-11-08"
 ],
 "regions/sussex/": [
-"e9b8002a4ea29bf7",
-"2026-12-11",
+"498ced25546a27ab",
+"2026-12-12",
 "2026-11-08"
 ],
 "regions/swartland/": [
@@ -4395,8 +4395,8 @@
 "2026-12-02"
 ],
 "regions/wales/": [
-"9ec7d59cc800b92b",
-"2026-12-11",
+"b839fe70c291faba",
+"2026-12-12",
 "2026-11-29"
 ],
 "regions/washington-state/": [
@@ -4860,8 +4860,8 @@
 "2026-12-06"
 ],
 "wine-library/": [
-"bc0dc8565703f934",
-"2026-12-11",
+"7732c398ae1dad25",
+"2026-12-12",
 "2026-11-07"
 ],
 "wine-library/a-a-badenhorst-kalmoesfontein-white/": [
@@ -4925,8 +4925,8 @@
 "2026-11-08"
 ],
 "wine-library/albury-organic-vineyard-silent-pool-rose/": [
-"e22eba6a8efd636e",
-"2026-12-07",
+"1de4015f1f4c9c5c",
+"2026-12-12",
 "2026-12-02"
 ],
 "wine-library/alfredo-maestro-la-cosa-moscatel/": [
@@ -5485,7 +5485,7 @@
 "2026-12-11"
 ],
 "wine-library/bolney-wine-estate-lychgate-red/": [
-"60548399bfff8742",
+"a5fbc3bbb3a22b0f",
 "2026-12-12",
 "2026-12-01"
 ],
@@ -5728,6 +5728,11 @@
 "b7e74e290a7af8af",
 "2026-12-10",
 "2026-11-30"
+],
+"wine-library/chapel-down-english-rose/": [
+"f810b368048bb540",
+"2026-12-12",
+"2026-12-12"
 ],
 "wine-library/chapel-down-kits-coty-bacchus/": [
 "cc4ea909000821fc",
@@ -6620,13 +6625,13 @@
 "2026-11-08"
 ],
 "wine-library/denbies-wine-estate-greenfields-cuvee/": [
-"2a27afa1cc324820",
-"2026-12-07",
+"b0a5d8fd6350698e",
+"2026-12-12",
 "2026-11-09"
 ],
 "wine-library/denbies-wine-estate-redlands/": [
-"0b2b1638153e041d",
-"2026-12-11",
+"b9cb627c3627cc99",
+"2026-12-12",
 "2026-12-07"
 ],
 "wine-library/descendientes-de-j-palacios-petalos/": [
@@ -7384,6 +7389,11 @@
 "2026-12-06",
 "2026-11-30"
 ],
+"wine-library/greyfriars-vineyard-sparkling-sauvignon-blanc-sb/": [
+"5034b165d143c377",
+"2026-12-12",
+"2026-12-12"
+],
 "wine-library/greywacke-botrytis-pinot-gris/": [
 "8526fb05d85f3b22",
 "2026-12-08",
@@ -7488,6 +7498,11 @@
 "c0c1c256ccc59e53",
 "2026-12-06",
 "2026-11-12"
+],
+"wine-library/hattingley-valley-kings-cuvee/": [
+"8d2800db3c2c51d4",
+"2026-12-12",
+"2026-12-12"
 ],
 "wine-library/hatzidakis-assyrtiko-de-mylos/": [
 "ddb16c455947bae8",
@@ -7813,6 +7828,11 @@
 "089266d5e523b032",
 "2026-12-08",
 "2026-11-08"
+],
+"wine-library/llaethliw-vineyard-red/": [
+"9a3d1cff5dcf9453",
+"2026-12-12",
+"2026-12-12"
 ],
 "wine-library/llaethliw-vineyard-white/": [
 "7520aafb731bd76f",
@@ -8565,8 +8585,8 @@
 "2026-11-30"
 ],
 "wine-library/renegade-urban-winery-sherika/": [
-"f2bfe2976dd2bc24",
-"2026-12-08",
+"ed8afa941891f621",
+"2026-12-12",
 "2026-11-08"
 ],
 "wine-library/restless-river-chardonnay/": [
@@ -8588,6 +8608,11 @@
 "1bd092b05a5a8398",
 "2026-12-08",
 "2026-11-08"
+],
+"wine-library/ridgeview-blanc-de-blancs/": [
+"3a96e8195f49e867",
+"2026-12-12",
+"2026-12-12"
 ],
 "wine-library/ridgeview-bloomsbury/": [
 "8aba3276f15994f3",
