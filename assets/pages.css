@@ -99,7 +99,7 @@ footer .cols{display:grid;grid-template-columns:1fr;gap:24px;margin-bottom:24px}
 footer .cols b{font:600 20px "Cormorant Garamond",Georgia,serif;color:var(--text)}
 footer .cols p{margin:6px 0 0;max-width:34ch}
 footer .cols nav{display:flex;flex-direction:column;gap:7px;margin:0}
-footer .cols h4{margin:0 0 4px;font:600 12px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+footer .cols h2{margin:0 0 4px;padding:0;border:0;font:600 12px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
 footer .cols nav a{text-decoration:none}footer .cols nav a:hover{text-decoration:underline}
 
 /* BIGGER TEXT (23 Nov 2026) */
@@ -191,3 +191,5 @@ video.clip{display:block;width:100%;height:auto;border-radius:16px;background:va
 .wl-compact .muted{display:block;font-size:.85em}
 h2 small{font-size:.6em;color:#8a7a7e;font-weight:400}
 @media(max-width:640px){.wl-compact{columns:1}}
+/* Accessibility pass 12 Dec 2026: hub card titles are h2 (no skipped heading levels) but look like card h3s */
+.card h2.ch{font-size:24px;line-height:1.15;margin:0 0 4px;padding:0;border:0}
