@@ -2105,8 +2105,8 @@
 "2026-11-12"
 ],
 "grapes/catarratto/": [
-"b30dd34d83dd914c",
-"2026-12-09",
+"b1a46ee5de41400c",
+"2026-12-12",
 "2026-11-07"
 ],
 "grapes/cava/": [
@@ -2150,8 +2150,8 @@
 "2026-11-19"
 ],
 "grapes/cinsault/": [
-"b05b5be0189175e1",
-"2026-12-08",
+"b8ee3d855141647f",
+"2026-12-12",
 "2026-11-07"
 ],
 "grapes/clairette/": [
@@ -2270,8 +2270,8 @@
 "2026-11-07"
 ],
 "grapes/frappato/": [
-"428afc21730ab670",
-"2026-12-08",
+"24887c021770eba4",
+"2026-12-12",
 "2026-11-07"
 ],
 "grapes/freisa/": [
@@ -2605,8 +2605,8 @@
 "2026-11-13"
 ],
 "grapes/negroamaro/": [
-"62a5a3a20e3d4ea8",
-"2026-12-08",
+"e5db3adfcdab7007",
+"2026-12-12",
 "2026-11-07"
 ],
 "grapes/nerello-cappuccio/": [
@@ -2620,8 +2620,8 @@
 "2026-11-07"
 ],
 "grapes/nero-davola/": [
-"495a2e35b3675f19",
-"2026-12-10",
+"74e1bd5249ebefd4",
+"2026-12-12",
 "2026-11-07"
 ],
 "grapes/nero-di-troia/": [
@@ -2750,7 +2750,7 @@
 "2026-11-07"
 ],
 "grapes/pinot-meunier/": [
-"ddf626fb68c056ad",
+"16793704dd72ca7a",
 "2026-12-12",
 "2026-11-07"
 ],
@@ -2795,8 +2795,8 @@
 "2026-11-17"
 ],
 "grapes/primitivo/": [
-"0a2ee27e91acab2a",
-"2026-12-10",
+"f6bf72c3c75f3811",
+"2026-12-12",
 "2026-11-07"
 ],
 "grapes/prokupac/": [
@@ -3065,8 +3065,8 @@
 "2026-11-07"
 ],
 "grapes/trebbiano/": [
-"b03b46612a489cdc",
-"2026-12-08",
+"2edfd1f5b5295be7",
+"2026-12-12",
 "2026-11-07"
 ],
 "grapes/treixadura/": [
@@ -3115,8 +3115,8 @@
 "2026-11-07"
 ],
 "grapes/vermentino/": [
-"faf201cda7ccaff6",
-"2026-12-07",
+"74300ab3ece871da",
+"2026-12-12",
 "2026-11-07"
 ],
 "grapes/vernaccia/": [
@@ -4040,8 +4040,8 @@
 "2026-11-07"
 ],
 "regions/puglia/": [
-"67df136dea98b58d",
-"2026-12-09",
+"9ae1b006438a8282",
+"2026-12-12",
 "2026-11-07"
 ],
 "regions/rheingau/": [
@@ -4145,8 +4145,8 @@
 "2026-11-07"
 ],
 "regions/sardinia/": [
-"1b58d2225665be79",
-"2026-12-07",
+"4c4bfce107c9e8b8",
+"2026-12-12",
 "2026-11-07"
 ],
 "regions/savoie/": [
@@ -4165,8 +4165,8 @@
 "2026-11-07"
 ],
 "regions/sicily/": [
-"98bfd810f34e710c",
-"2026-12-09",
+"de27ecb2b077a9fb",
+"2026-12-12",
 "2026-11-07"
 ],
 "regions/sierra-de-salamanca/": [
@@ -4280,7 +4280,7 @@
 "2026-11-07"
 ],
 "regions/tuscany/": [
-"8d62ac71c29d7bdf",
+"86d492f90ab8aac8",
 "2026-12-12",
 "2026-11-07"
 ],
@@ -4925,7 +4925,7 @@
 "2026-11-08"
 ],
 "wine-library/albury-organic-vineyard-silent-pool-rose/": [
-"1de4015f1f4c9c5c",
+"355162a1eeedd460",
 "2026-12-12",
 "2026-12-02"
 ],
@@ -6625,12 +6625,12 @@
 "2026-11-08"
 ],
 "wine-library/denbies-wine-estate-greenfields-cuvee/": [
-"b0a5d8fd6350698e",
+"ea2deaff228fdc0b",
 "2026-12-12",
 "2026-11-09"
 ],
 "wine-library/denbies-wine-estate-redlands/": [
-"b9cb627c3627cc99",
+"d9f353f2ae3a0c46",
 "2026-12-12",
 "2026-12-07"
 ],
@@ -8585,7 +8585,7 @@
 "2026-11-30"
 ],
 "wine-library/renegade-urban-winery-sherika/": [
-"ed8afa941891f621",
+"1a5c3afccf1ac8b9",
 "2026-12-12",
 "2026-11-08"
 ],
