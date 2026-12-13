@@ -36,6 +36,19 @@ jobs:
         run: python3 tools/british.py .
       - name: Build optimised copy
         run: python3 tools/optimize_site.py . _site
+      # Keep the script files of the last few versions too: a phone or browser that still has the previous
+      # index.html cached (GitHub Pages caches pages for up to 10 minutes, home-screen apps longer) would otherwise
+      # ask for script files that no longer exist and show a white page after every update (13 Dec 2026).
+      - name: Keep previous versions' script files
+        continue-on-error: true
+        run: |
+          for c in $(git log --format=%H -n 4 -- index.html | tail -n +2); do
+            git worktree add -q "/tmp/prev-$c" "$c" || continue
+            python3 "/tmp/prev-$c/tools/british.py" "/tmp/prev-$c" >/dev/null 2>&1 || true
+            python3 "/tmp/prev-$c/tools/optimize_site.py" "/tmp/prev-$c" "/tmp/prevsite-$c" >/dev/null 2>&1 || continue
+            cp -n "/tmp/prevsite-$c"/assets/js/*.js _site/assets/js/ 2>/dev/null || true
+          done
+          ls _site/assets/js | wc -l
       - name: Check the optimised page
         run: |
           test -s _site/index.html
