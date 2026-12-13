@@ -438,7 +438,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/glossary/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -474,7 +474,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/stories/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -4931,7 +4931,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/cava/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/cava-oak-barrels-sant-sadurni-cellar-spain.webp</image:loc></image:image>
@@ -4951,7 +4951,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/champagne/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/champagne-vineyards-ay-autumn-france.webp</image:loc></image:image>
@@ -5692,7 +5692,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/penedes/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/penedes-vineyard-el-vendrell-catalonia-spain.webp</image:loc></image:image>
@@ -5762,7 +5762,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/rheinhessen/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/rheinhessen-mainz-rhine-bridge-sunset-germany.webp</image:loc></image:image>
@@ -6635,6 +6635,13 @@
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/s/red-grapes-on-vine-cabernet-sauvignon-parents.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://thewinereference.co.uk/stories/cava-spains-christmas-sparkler-codorniu-to-freixenet/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/s/sparkling-wine-poured-into-flutes-on-tray-cava.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/stories/chateauneuf-du-pape-flying-saucer-ban-1954/</loc>
