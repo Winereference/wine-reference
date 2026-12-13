@@ -1,6 +1,6 @@
 {
 "about/": [
-"757f18f6ffcc0567",
+"3d685c426722fdae",
 "2026-12-13",
 "2026-11-20"
 ],
@@ -525,7 +525,7 @@
 "2026-12-05"
 ],
 "english-wine/": [
-"689cf1df8ded610f",
+"bec2c4f932322afc",
 "2026-12-13",
 "2026-11-29"
 ],
@@ -1435,7 +1435,7 @@
 "2026-11-19"
 ],
 "food-pairing/ploughmans-lunch/": [
-"6de054bff35cb206",
+"2e595bb77856610a",
 "2026-12-13",
 "2026-11-19"
 ],
@@ -2145,7 +2145,7 @@
 "2026-11-07"
 ],
 "grapes/chardonnay/": [
-"30fa74f23490078f",
+"d4e9c979a28396ab",
 "2026-12-13",
 "2026-11-07"
 ],
@@ -2765,8 +2765,8 @@
 "2026-11-07"
 ],
 "grapes/pinot-meunier/": [
-"1126f83c7b69452b",
-"2026-12-12",
+"4ec050fb2196cc76",
+"2026-12-13",
 "2026-11-07"
 ],
 "grapes/pinot-noir-precoce/": [
@@ -2775,7 +2775,7 @@
 "2026-11-29"
 ],
 "grapes/pinot-noir/": [
-"49bed2b8cf4a67ef",
+"0ef9bf9b8840618a",
 "2026-12-13",
 "2026-11-07"
 ],
@@ -2995,7 +2995,7 @@
 "2026-11-07"
 ],
 "grapes/solaris/": [
-"2fab3961b2a333cb",
+"5eb232f556cc97da",
 "2026-12-13",
 "2026-11-29"
 ],
@@ -3720,7 +3720,7 @@
 "2026-11-20"
 ],
 "regions/kent/": [
-"a3625f22ee1e2acb",
+"9d6f7c529ba00fdc",
 "2026-12-13",
 "2026-11-08"
 ],
@@ -4230,7 +4230,7 @@
 "2026-11-08"
 ],
 "regions/sussex/": [
-"856c73aaf0678148",
+"f3894c63bee4e190",
 "2026-12-13",
 "2026-11-08"
 ],
@@ -4425,8 +4425,8 @@
 "2026-12-13"
 ],
 "regions/wales/": [
-"4d210d324f2cb1f4",
-"2026-12-12",
+"f0a2809ecf75b124",
+"2026-12-13",
 "2026-11-29"
 ],
 "regions/washington-state/": [
@@ -4895,8 +4895,8 @@
 "2026-12-06"
 ],
 "wine-library/": [
-"93b703385dcab402",
-"2026-12-12",
+"51e9da47202d17a1",
+"2026-12-13",
 "2026-11-07"
 ],
 "wine-library/a-a-badenhorst-kalmoesfontein-white/": [
@@ -5563,6 +5563,11 @@
 "eca0e5aea3f5b139",
 "2026-12-13",
 "2026-12-04"
+],
+"wine-library/breaky-bottom-cuvee-noella-blanc-de-noirs/": [
+"8b95c13bc170f5af",
+"2026-12-13",
+"2026-12-13"
 ],
 "wine-library/bride-valley-vineyard-blanc-de-blancs/": [
 "0ed03387d8796b66",
@@ -6288,6 +6293,11 @@
 "dbe7c430d2ff24ab",
 "2026-12-13",
 "2026-11-16"
+],
+"wine-library/davenport-blanc-de-blancs/": [
+"759ba8d02b0e0b4c",
+"2026-12-13",
+"2026-12-13"
 ],
 "wine-library/davenport-diamond-fields-pinot-noir/": [
 "d4ee604888f219cf",
@@ -7479,10 +7489,20 @@
 "2026-12-13",
 "2026-12-09"
 ],
+"wine-library/gusbourne-pinot-noir/": [
+"731789ce3d12f84f",
+"2026-12-13",
+"2026-12-13"
+],
 "wine-library/gusbourne-rose/": [
 "0013c961bc29da52",
 "2026-12-13",
 "2026-12-07"
+],
+"wine-library/gwinllan-conwy-gwin-pwdin-solaris-dessert-wine/": [
+"ce42af84da3e1d0f",
+"2026-12-13",
+"2026-12-13"
 ],
 "wine-library/gwinllan-conwy-rondo/": [
 "065d519a12df35d3",
@@ -8793,6 +8813,11 @@
 "30b97b26681ca6a9",
 "2026-12-13",
 "2026-11-21"
+],
+"wine-library/simpsons-wine-estate-gravel-castle-chardonnay/": [
+"5b9b2a4e23d3794b",
+"2026-12-13",
+"2026-12-13"
 ],
 "wine-library/simpsons-wine-estate-q-class-pinot-noir/": [
 "b73cac845df37d7b",
