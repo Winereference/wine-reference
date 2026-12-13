@@ -9,7 +9,7 @@ const {chromium}=require('playwright');
 const fs=require('fs'),path=require('path'),{execSync}=require('child_process');
 const ROOT=path.resolve(__dirname,'..');
 const SITE='https://thewinereference.co.uk/';
-const OUT=['about','contact','privacy','terms','grapes','regions','spirits','cocktails','stories','wine-library','food-pairing','glossary','careers','newsletter'];
+const OUT=['dry-january','burns-night-wine-whisky','valentines-day-wine','about','contact','privacy','terms','grapes','regions','spirits','cocktails','stories','wine-library','food-pairing','glossary','careers','newsletter'];
 
 const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const slug=t=>String(t).normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[·']/g,'').toLowerCase().replace(/&/g,' and ').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
@@ -117,7 +117,7 @@ ${/^https:\/\//.test(NL.action||'')?`<div class="support nl"><h2>The Wine Refere
 <div class="support"><h2>Support The Wine Reference</h2><p>This guide is free, with no paywall. If it helped you choose a bottle, you can buy me a glass and keep it growing.</p><a class="btn" href="https://ko-fi.com/winereference" target="_blank" rel="noopener">🍷 Buy me a glass</a></div>
 </main>
 <footer><div class="in"><div class="cols"><div><b>The Wine Reference</b><p>A free wine guide by Diego Muntoni, head of bars and beverage, WSET Diploma, Graham's Port Ambassador.</p><p><a href="${up}">Open the interactive guide →</a></p></div>
-<nav aria-label="Learn"><h2>Learn</h2><a href="${up}grapes/">Grape varieties</a><a href="${up}regions/">Wine regions</a><a href="${up}english-wine/">English and Welsh wine</a><a href="${up}english-christmas-food/">English Christmas food and wine</a><a href="${up}glossary/">Wine glossary</a><a href="${up}careers/">Sommelier careers</a></nav>
+<nav aria-label="Learn"><h2>Learn</h2><a href="${up}grapes/">Grape varieties</a><a href="${up}regions/">Wine regions</a><a href="${up}english-wine/">English and Welsh wine</a><a href="${up}english-christmas-food/">English Christmas food and wine</a><a href="${up}dry-january/">Dry January</a><a href="${up}burns-night-wine-whisky/">Burns Night</a><a href="${up}valentines-day-wine/">Valentine's Day wine</a><a href="${up}glossary/">Wine glossary</a><a href="${up}careers/">Sommelier careers</a></nav>
 <nav aria-label="Explore"><h2>Explore</h2><a href="${up}wine-library/">Wine Library</a><a href="${up}food-pairing/">Food and wine pairing</a><a href="${up}spirits/">Spirits</a><a href="${up}cocktails/">Cocktails</a><a href="${up}stories/">Wine stories</a></nav>
 <nav aria-label="About"><h2>About</h2><a href="${up}about/">About Diego</a><a href="${up}contact/">Contact</a><a href="${up}newsletter/">Newsletter</a><a href="${up}privacy/">Privacy policy</a><a href="${up}terms/">Terms of use</a></nav></div>
 <p>For reference only. Please enjoy responsibly. Over 18s only (21 in the USA).</p></div></footer>
@@ -554,7 +554,7 @@ ${sameCat.length?`<h2>More ${esc(x.c.toLowerCase())} pairings</h2><div class="ch
   }
   // ---------- FOOD PAIRING ----------
   {const rel='food-pairing/',up='../';const cats=(D.PC||uniq(DP.map(x=>x.c)));
-   const body=`<p class="lead">${DP.length} dishes with the grapes that suit them, real bottles to try and a recipe.</p><div class="chips">${cats.map(c=>`<a class="chip" href="#${slug(c)}">${esc(c)}</a>`).join('')}</div>
+   const body=`<p class="lead">${DP.length} dishes with the grapes that suit them, real bottles to try and a recipe.</p><p><b>Seasonal guides:</b> <a href="${up}english-christmas-food/">English Christmas food and wine</a> · <a href="${up}dry-january/">Dry January</a> · <a href="${up}burns-night-wine-whisky/">Burns Night</a> · <a href="${up}valentines-day-wine/">Valentine's Day</a></p><div class="chips">${cats.map(c=>`<a class="chip" href="#${slug(c)}">${esc(c)}</a>`).join('')}</div>
 ${cats.map(c=>{const xs=DP.filter(x=>x.c==c);return xs.length?`<h2 id="${slug(c)}">${esc(c)}</h2><div class="grid">${xs.map(x=>`<div class="card"><h3><a href="${up}food-pairing/${DSL.get(x)}/">${esc(x.d)}</a></h3><p><b>Wine:</b> ${x.g.map(y=>glink(y,up)).join(', ')}</p>${x.n?`<p>${esc(x.n)}</p>`:''}</div>`).join('')}</div>`:''}).join('\n')}
 <p><a class="btn" href="${up}#pairing">Use the interactive food and wine matcher</a></p>`;
    pages.push([rel,page({rel,title:TT('Food and Wine Pairing Guide: What Wine With Dinner?','Food and Wine Pairing Guide'),desc:DS('What wine goes with steak, salmon, curry or pizza?',`${DP.length} dishes matched with grapes, real bottles and recipes by a wine professional.`),
@@ -599,6 +599,20 @@ ${x.items.map(it=>`<h2>${esc(it.h)}</h2><p>${esc(it.p)}</p><p><a class="btn" hre
 <h2>Past issues</h2><div class="grid">${NI.map(x=>`<a class="card" href="${up}newsletter/${x.id}/"><div class="meta">${esc(x.d)}</div><h3>${esc(x.subject)}</h3><p>${esc(x.preview)}</p></a>`).join('')||'<p class="muted">The first issue is on its way.</p>'}</div>`;
    pages.push([rel,page({rel,title:TT('The Wine Reference Newsletter: Weekly Wine Picks & Stories','The Wine Reference Newsletter'),desc:'Sign up for a short weekly email from a wine professional: new wine stories, bottles worth opening, spirits and career advice. Read past issues here.',keywords:['wine newsletter','weekly wine email','wine recommendations','sommelier newsletter'],h1:'The Wine Reference newsletter',crumbs:[['Newsletter',rel]],body,jsonld:{"@type":"CollectionPage","name":"The Wine Reference newsletter","url":SITE+rel}})]);}
 
+  // ---- Seasonal guides (13 Dec 2026): dry-january/, burns-night-wine-whisky/, valentines-day-wine/ from tools/seasonal_guides.js ----
+  {const SG=require('./seasonal_guides.js'),have=new Set(pages.map(x=>x[0]));
+    for(const g of SG){const rel=g.slug+'/',up='../';
+      const lk=(t,l)=>{if(!l)return esc(t);if(!have.has(l)){console.error('seasonal guide '+g.slug+': no page for link',l);return esc(t)}return `<a href="${up}${l}">${esc(t)}</a>`};
+      const sec=x=>`<h2 id="${slug(x.h)}">${esc(x.h)}</h2>${(x.p||[]).map(t=>`<p>${esc(t)}</p>`).join('')}${(x.items||[]).map(([t,d,l])=>`<section class="xm"><h3>${lk(t,l)}</h3><p>${esc(d)}</p></section>`).join('')}`;
+      const h=g.hero,body=`<img class="hero" src="${up}img/p/${esc(h[0])}" alt="${esc(h[3])}" width="800" height="533" fetchpriority="high" decoding="async"><p class="credit">Photo: <a href="https://unsplash.com/@${esc(h[2])}?utm_source=wine_reference&amp;utm_medium=referral" target="_blank" rel="noopener noreferrer">${esc(h[1])}</a> on Unsplash</p>
+<p class="lead">${esc(g.intro[0])}</p>${g.intro.slice(1).map(t=>`<p>${esc(t)}</p>`).join('')}
+<nav class="toc" aria-label="On this page"><ol>${g.sections.map(x=>`<li><a href="#${slug(x.h)}">${esc(x.h)}</a></li>`).join('')}</ol></nav>
+${g.sections.map(sec).join('\n')}
+<p class="vnote">Please drink responsibly. <a href="${up}terms/">Responsible drinking</a></p>
+<p>${g.cta.map(([t,l])=>`<a class="btn" href="${up}${l}">${esc(t)}</a>`).join(' ')}</p>`;
+      pages.push([rel,page({rel,title:TT(g.title),desc:g.desc,keywords:g.keywords,h1:g.h1,crumbs:[['Food pairing','food-pairing/'],[g.crumb,rel]],body,img:'img/p/'+h[0],imgAlt:h[3],
+        jsonld:{"@type":"Article","headline":g.h1,"description":g.desc,"author":{"@type":"Person","name":"Diego Muntoni"},"mainEntityOfPage":SITE+rel}})]);
+      have.add(rel);}}
   const seen=new Set();for(const [rel,html] of pages){if(seen.has(rel))throw new Error('Duplicate page '+rel);seen.add(rel);write(rel,html)}
   console.log('pages written:',pages.length);
   // RSS feed of the wine stories (feed.xml at the site root, newest 30 published stories)
