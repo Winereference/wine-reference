@@ -389,7 +389,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/careers/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -528,6 +528,12 @@
   <url>
     <loc>https://thewinereference.co.uk/careers/how-to-pass-sommelier-service-exam-champagne-decanting/</loc>
     <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://thewinereference.co.uk/careers/sommelier-interview-questions-and-how-to-answer/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
