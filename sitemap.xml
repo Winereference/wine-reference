@@ -441,20 +441,20 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/english-wine/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/seven-sisters-chalk-cliffs-sunset-sussex-england-1600.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/glossary/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2619,6 +2619,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://thewinereference.co.uk/food-pairing/smoked-salmon-and-scrambled-eggs/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://thewinereference.co.uk/food-pairing/smoked-salmon-blinis/</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
@@ -3871,7 +3877,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/negroamaro/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/negroamaro-lecce-roman-ruins-salento-puglia.webp</image:loc></image:image>
@@ -5070,7 +5076,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/costers-del-segre/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5260,7 +5266,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/heathcote/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5280,7 +5286,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/ica-valley/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/ica-valley-huacachina-oasis-desert-peru.webp</image:loc></image:image>
@@ -5294,7 +5300,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/itata-valley/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/itata-valley-countryside-sunset-san-carlos-nuble-chile.webp</image:loc></image:image>
@@ -5717,7 +5723,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/paarl/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/paarl-green-valley-farmland-view-south-africa.webp</image:loc></image:image>
@@ -6034,7 +6040,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/swartland/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/swartland-darling-wildflowers-farm-track-south-africa.webp</image:loc></image:image>
@@ -6162,7 +6168,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/valais/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/valais-visperterminen-terraced-vineyards-switzerland.webp</image:loc></image:image>
@@ -6187,7 +6193,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/vale-do-sao-francisco/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/vale-do-sao-francisco-river-juazeiro-petrolina-brazil.webp</image:loc></image:image>
@@ -6762,14 +6768,14 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/stories/glogg-history-swedish-christmas-mulled-wine/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/s/cinnamon-dried-orange-glass-mugs-swedish-glogg.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/stories/history-of-mulled-wine-from-rome-to-gluhwein/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/s/mulled-wine-glass-cinnamon-star-anise-orange-peel.webp</image:loc></image:image>
@@ -6895,7 +6901,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/stories/wine-with-christmas-turkey-history-and-best-pairings/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/s/christmas-dinner-trimmings-roast-potatoes-and-white-wine.webp</image:loc></image:image>
