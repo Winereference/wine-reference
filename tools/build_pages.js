@@ -315,7 +315,13 @@ ${regs.length?`<h2>Wine regions for ${esc(n)}</h2><div class="chips">${regs.map(
 ${ws.length?`<h2>${esc(n)} wines to try</h2><p class="muted">Real bottles from The Wine Library.</p>${wineList(ws,up)}`:''}
 ${(()=>{const dp=dishesFor([n]).slice(0,8);return dp.length?`<h2>Food to pair with ${esc(n)}</h2>${dishList(dp,up)}`:''})()}
 ${(()=>{const ap=(AP||[]).filter(a=>(a.g||[]).some(x=>gfind(x)==n)).slice(0,14);return ap.length?`<h2>Appellations that use ${esc(n)}</h2><ul class="list">${ap.map(a=>`<li><b>${esc(a.n)}</b> ${esc(a.t||'')} · ${rlink(a.r,up)}${a.s?` · ${esc(a.s)}`:''}</li>`).join('')}</ul>`:''})()}
-${(()=>{const st=storiesAbout(n,rel);return st.length?`<h2>Wine stories about ${esc(n)}</h2>${storyChips(st,up)}`:''})()}
+${(()=>{const st=storiesAbout(n,rel);
+  // SEO Mon 14 Dec 2026: stories about the grape's home regions (the first of its best-known regions, or a region where it is a key grape AND that its profile names), newest first
+  const rg0=String(rg||'').split(',')[0].replace(/\(.*?\)/g,'').trim();
+  const home=R.filter(r=>r[0]==rg0||(r[3].split(',').some(x=>gfind(x)==n)&&GREL[n].regs.has(r[0]))),hh=new Map(home.map(r=>[`regions/${RS[r[0]]}/`,r[0]]));
+  const hs=hh.size?STv.filter(x=>!st.includes(x)&&[...STREL.get(x)].some(h=>hh.has(h))).sort((a,b)=>b.d.localeCompare(a.d)).slice(0,4):[];
+  const hn=uniq(hs.flatMap(x=>[...STREL.get(x)].filter(h=>hh.has(h)).map(h=>hh.get(h)))),lst=a=>a.length>1?a.slice(0,-1).join(', ')+' and '+a[a.length-1]:a[0];
+  return (st.length?`<h2>Wine stories about ${esc(n)}</h2>${storyChips(st,up)}`:'')+(hs.length?`<h2>Stories from ${esc(lst(hn))}</h2><p class="muted">${esc(lst(hn))} ${hn.length>1?'are':'is'} among the best-known homes of ${esc(n)}.</p>${storyChips(hs,up)}`:'')})()}
 ${kin.length?`<h2>Linked to ${esc(n)} by origin</h2><p class="muted">Grapes and wine styles whose history involves ${esc(n)}, such as crossings bred from it.</p><div class="chips">${kin.map(x=>`<a class="chip" href="${up}grapes/${GS[x[0]]}/">${esc(x[0])}</a>`).join('')}</div>`:''}
 <h2>Similar ${t=='Red'||t=='White'?t.toLowerCase()+' grapes':'styles'}</h2><div class="chips">${rel6.map(x=>`<a class="chip" href="${up}grapes/${GS[x[0]]}/">${esc(x[0])}</a>`).join('')}</div>
 <p><a class="btn" href="${up}#grapes">Explore all grapes in the interactive guide</a></p>`;
@@ -547,6 +553,10 @@ ${bottles?`<h2>Bottles to try with ${esc(x.d.toLowerCase())}</h2><ul class="list
 ${x.r?`<h2>Recipe</h2><p><a href="${esc(x.r[1])}" target="_blank" rel="noopener">${esc(x.r[0])}</a>${x.r[2]?` <span class="muted">(${esc(x.r[2])})</span>`:''}</p>`:''}
 ${lib.length?`<h2>More wines from The Wine Library that suit it</h2>${wineList(lib,up)}`:''}
 ${(()=>{const st=storiesAbout(x.d);return st.length?`<h2>Wine stories about ${esc(x.d.toLowerCase())}</h2>${storyChips(st,up)}`:''})()}
+${(()=>{// SEO Mon 14 Dec 2026: other grapes whose own food-pairing notes name this dish, newest first
+  const re=new RegExp('(?<![\\p{L}])'+String(x.d).replace(/[.*+?^${}()|[\]\\]/g,'\\$&').replace(/(\p{L})$/u,'$1(?:e?s)?')+'(?![\\p{L}])','iu');
+  const og=G.filter(g=>!gs.includes(g[0])&&re.test(((GD||{})[g[0]]||{}).fp||'')).reverse().slice(0,8);
+  return og.length?`<h2>Other grapes to try with ${esc(x.d.toLowerCase())}</h2><p class="muted">Their own profiles suggest this dish.</p><div class="chips">${og.map(g=>`<a class="chip" href="${up}grapes/${GS[g[0]]}/">${esc(g[0])}</a>`).join('')}</div>`:''})()}
 ${sameCat.length?`<h2>More ${esc(x.c.toLowerCase())} pairings</h2><div class="chips">${sameCat.map(y=>`<a class="chip" href="${up}food-pairing/${DSL.get(y)}/">${esc(y.d)}</a>`).join('')}</div>`:''}
 <p><a class="btn" href="${up}#pairing">Use the interactive food and wine matcher</a></p>`;
     body+=XS(x,up,rel);
