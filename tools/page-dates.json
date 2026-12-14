@@ -1,6 +1,6 @@
 {
 "about/": [
-"3872a232910430d6",
+"2a9a688efaef5433",
 "2026-12-14",
 "2026-11-20"
 ],
@@ -540,7 +540,7 @@
 "2026-12-05"
 ],
 "english-wine/": [
-"ddc97d27cae1109f",
+"27a1692efa041117",
 "2026-12-14",
 "2026-11-29"
 ],
@@ -705,7 +705,7 @@
 "2026-11-19"
 ],
 "food-pairing/butternut-squash-soup/": [
-"af9ababe6c5babc5",
+"7173905ae7cf8e33",
 "2026-12-14",
 "2026-11-19"
 ],
@@ -870,7 +870,7 @@
 "2026-11-19"
 ],
 "food-pairing/chicken-schnitzel/": [
-"ed594897613920f2",
+"814c5dbb115af250",
 "2026-12-14",
 "2026-11-19"
 ],
@@ -1750,7 +1750,7 @@
 "2026-11-19"
 ],
 "food-pairing/spanish-tortilla/": [
-"89aac7faff0f233e",
+"bd43ddc99aaca090",
 "2026-12-14",
 "2026-11-19"
 ],
@@ -1880,7 +1880,7 @@
 "2026-11-19"
 ],
 "food-pairing/tuna-tartare/": [
-"251459efc474d04d",
+"53bd16d0e5005255",
 "2026-12-14",
 "2026-11-19"
 ],
@@ -2170,8 +2170,8 @@
 "2026-11-07"
 ],
 "grapes/chardonnay/": [
-"b084054d74423325",
-"2026-12-13",
+"213a825417c4e7bd",
+"2026-12-14",
 "2026-11-07"
 ],
 "grapes/chasselas/": [
@@ -2780,8 +2780,8 @@
 "2026-11-16"
 ],
 "grapes/pinot-blanc/": [
-"d1071c7e1216e78f",
-"2026-12-13",
+"a3b2d62ef7d352ce",
+"2026-12-14",
 "2026-11-07"
 ],
 "grapes/pinot-grigio/": [
@@ -2790,8 +2790,8 @@
 "2026-11-07"
 ],
 "grapes/pinot-meunier/": [
-"5c806df640980ddb",
-"2026-12-13",
+"acad3b40531854e3",
+"2026-12-14",
 "2026-11-07"
 ],
 "grapes/pinot-noir-precoce/": [
@@ -2800,8 +2800,8 @@
 "2026-11-29"
 ],
 "grapes/pinot-noir/": [
-"31474cd1af9b4ada",
-"2026-12-13",
+"b3c9e2ffbea7bad9",
+"2026-12-14",
 "2026-11-07"
 ],
 "grapes/pinotage/": [
@@ -3570,8 +3570,8 @@
 "2026-11-08"
 ],
 "regions/dorset/": [
-"51ae87928e3302a4",
-"2026-12-13",
+"436042a41757f651",
+"2026-12-14",
 "2026-11-08"
 ],
 "regions/douro-valley/": [
@@ -4930,8 +4930,8 @@
 "2026-12-13"
 ],
 "wine-library/": [
-"0a9587f863293670",
-"2026-12-13",
+"474694a534727b77",
+"2026-12-14",
 "2026-11-07"
 ],
 "wine-library/a-a-badenhorst-kalmoesfontein-white/": [
@@ -5605,8 +5605,8 @@
 "2026-12-13"
 ],
 "wine-library/bride-valley-vineyard-blanc-de-blancs/": [
-"c0bde396b67f4611",
-"2026-12-13",
+"10c712e0c244762f",
+"2026-12-14",
 "2026-12-02"
 ],
 "wine-library/brokenwood-ilr-reserve-semillon/": [
@@ -7340,9 +7340,14 @@
 "2026-11-08"
 ],
 "wine-library/flint-vineyard-bacchus/": [
-"a5fef13ffaed3e5e",
-"2026-12-13",
+"76738c81360d8607",
+"2026-12-14",
 "2026-12-10"
+],
+"wine-library/flint-vineyard-rose/": [
+"b5fe1e557fdc4bad",
+"2026-12-14",
+"2026-12-14"
 ],
 "wine-library/fonseca-bin-no-27-reserve-port/": [
 "16126c9f55c6d489",
@@ -7370,8 +7375,8 @@
 "2026-11-08"
 ],
 "wine-library/furleigh-estate-blanc-de-noirs/": [
-"30762d372f96500d",
-"2026-12-13",
+"d26b8f5bbf53ac7a",
+"2026-12-14",
 "2026-12-04"
 ],
 "wine-library/g-d-vajra-barolo-albe/": [
@@ -7844,9 +7849,14 @@
 "2026-12-13",
 "2026-11-08"
 ],
+"wine-library/langham-wine-estate-corallian-classic-cuvee/": [
+"7c29922d67bb08fa",
+"2026-12-14",
+"2026-12-14"
+],
 "wine-library/langham-wine-estate-culver-classic-cuvee/": [
-"50acd43c7b7d4144",
-"2026-12-13",
+"45ad78cbef6ecab7",
+"2026-12-14",
 "2026-11-09"
 ],
 "wine-library/lapostolle-clos-apalta/": [

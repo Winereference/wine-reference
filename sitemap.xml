@@ -509,7 +509,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -3231,7 +3231,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/chardonnay/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/chardonnay-green-grape-bunches-vine-oregon.webp</image:loc></image:image>
@@ -4062,7 +4062,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/pinot-blanc/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/pinot-blanc-white-grapes-vine-alsace-france.webp</image:loc></image:image>
@@ -4076,7 +4076,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/pinot-meunier/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/pinot-meunier-champagne-vineyard-chavot-france.webp</image:loc></image:image>
@@ -4089,7 +4089,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/pinot-noir/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/pinot-noir-grape-clusters-vineyard-oregon.webp</image:loc></image:image>
@@ -5107,7 +5107,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/dorset/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/dorset-durdle-door-limestone-arch-coast-england.webp</image:loc></image:image>
@@ -7833,7 +7833,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/bride-valley-vineyard-blanc-de-blancs/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/dorset-durdle-door-limestone-arch-coast-england.webp</image:loc></image:image>
@@ -10246,7 +10246,13 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/flint-vineyard-bacchus/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://thewinereference.co.uk/wine-library/flint-vineyard-rose/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -10287,7 +10293,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/furleigh-estate-blanc-de-noirs/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/dorset-durdle-door-limestone-arch-coast-england.webp</image:loc></image:image>
@@ -10938,8 +10944,15 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://thewinereference.co.uk/wine-library/langham-wine-estate-corallian-classic-cuvee/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/dorset-durdle-door-limestone-arch-coast-england.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://thewinereference.co.uk/wine-library/langham-wine-estate-culver-classic-cuvee/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/dorset-durdle-door-limestone-arch-coast-england.webp</image:loc></image:image>
