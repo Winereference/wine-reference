@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://thewinereference.co.uk/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/og-wine-reference-douro-vineyards.jpg</image:loc><image:title>The Wine Reference</image:title></image:image>
@@ -358,6 +358,7 @@
     <image:image><image:loc>https://thewinereference.co.uk/img/p/steiermark-gamlitz-lone-tree-hilltop-austria.webp</image:loc><image:title>Steiermark</image:title><image:caption>Lone tree on a ploughed hilltop under storm clouds near Gamlitz, Steiermark, Austria</image:caption></image:image>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/mourvedre-provence-vineyard-red-soil-france.webp</image:loc><image:title>Mourvèdre</image:title><image:caption>Spring vines on red soil at a Provence vineyard in France, a classic Mourvèdre region</image:caption></image:image>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/marselan-languedoc-vineyard-pic-saint-loup-france.webp</image:loc><image:title>Marselan</image:title><image:caption>Autumn vines below the Hortus cliffs near Pic Saint-Loup in Languedoc, France, where Marselan grows</image:caption></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/waiheke-island-hillside-vineyard-rows-new-zealand.webp</image:loc><image:title>Waiheke Island</image:title><image:caption>Rows of netted vines on a hillside vineyard on Waiheke Island, New Zealand</image:caption></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/about/</loc>
