@@ -457,7 +457,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/glossary/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -493,7 +493,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/stories/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1641,7 +1641,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/christmas-pudding/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/d/christmas-pudding-flaming-brandy-dark-bowl.webp</image:loc></image:image>
@@ -6766,7 +6766,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/stories/eggnog-history-sherry-madeira-and-the-word-nog/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/s/eggnog-glass-dusted-with-cinnamon-festive-table.webp</image:loc></image:image>
@@ -6787,7 +6787,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/stories/george-washington-madeira-twelfth-night-wine-of-mount-vernon/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/s/christmas-table-wine-glasses-fairy-lights-santa.webp</image:loc></image:image>
@@ -6882,6 +6882,13 @@
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/s/champagne-bubbles-rising-in-glass-golden-bokeh.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://thewinereference.co.uk/stories/shackletons-whisky-antarctic-christmas-1908/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/s/whisky-on-the-rocks-cut-glass-shackleton-antarctic.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/stories/sherry-trifle-and-mince-pies-britains-christmas-wine/</loc>
@@ -7410,7 +7417,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/blandys-bual-vintage-frasqueira/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/madeira-seixal-vineyard-terraces-coast-portugal.webp</image:loc></image:image>
