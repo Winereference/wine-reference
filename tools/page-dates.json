@@ -1,6 +1,6 @@
 {
 "about/": [
-"6d4c214a7d280059",
+"bf6cdd132311c2be",
 "2026-12-15",
 "2026-11-20"
 ],
@@ -550,13 +550,13 @@
 "2026-12-05"
 ],
 "english-wine/": [
-"27a1692efa041117",
-"2026-12-14",
+"a9f3b253f66f10ab",
+"2026-12-15",
 "2026-11-29"
 ],
 "food-pairing/": [
-"0765dc11dca32a69",
-"2026-12-14",
+"70e697fa3a1bcab4",
+"2026-12-15",
 "2026-11-07"
 ],
 "food-pairing/aligot/": [
@@ -930,7 +930,7 @@
 "2026-12-05"
 ],
 "food-pairing/christmas-pudding/": [
-"3ee3d272ffdc3663",
+"c91a3c09b40b3337",
 "2026-12-15",
 "2026-11-19"
 ],
@@ -1623,6 +1623,11 @@
 "13fb00fcaca46ceb",
 "2026-12-14",
 "2026-11-19"
+],
+"food-pairing/sage-and-onion-stuffing/": [
+"ce3226a0a5e69c92",
+"2026-12-15",
+"2026-12-15"
 ],
 "food-pairing/salade-nicoise/": [
 "3d5a44bf33b484b7",
@@ -4810,7 +4815,7 @@
 "2026-11-28"
 ],
 "stories/eggnog-history-sherry-madeira-and-the-word-nog/": [
-"399b555fc2bbf93a",
+"5e91036459d1db5b",
 "2026-12-15",
 "2026-11-29"
 ],
@@ -4825,7 +4830,7 @@
 "2026-12-04"
 ],
 "stories/george-washington-madeira-twelfth-night-wine-of-mount-vernon/": [
-"0ce09dc542660ff6",
+"36ca6854d14eb714",
 "2026-12-15",
 "2026-12-09"
 ],
@@ -5295,7 +5300,7 @@
 "2026-11-08"
 ],
 "wine-library/blandys-bual-vintage-frasqueira/": [
-"fdc6c4e59d327cf4",
+"580f123449494c1d",
 "2026-12-15",
 "2026-11-08"
 ],
