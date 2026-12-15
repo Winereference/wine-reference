@@ -512,7 +512,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -4103,7 +4103,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/pinot-meunier/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/pinot-meunier-champagne-vineyard-chavot-france.webp</image:loc></image:image>
@@ -5203,7 +5203,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/essex/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/essex-dedham-vale-fields-church-tower-england.webp</image:loc></image:image>
@@ -5380,7 +5380,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/kent/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/kent-white-chalk-cliffs-coast-england.webp</image:loc></image:image>
@@ -8877,14 +8877,21 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/danbury-ridge-chardonnay/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/essex-dedham-vale-fields-church-tower-england.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://thewinereference.co.uk/wine-library/danbury-ridge-octagon-block-pinot-noir/</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/essex-dedham-vale-fields-church-tower-england.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/danbury-ridge-pinot-noir/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/essex-dedham-vale-fields-church-tower-england.webp</image:loc></image:image>
@@ -11244,7 +11251,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/lyme-bay-winery-bacchus/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/essex-dedham-vale-fields-church-tower-england.webp</image:loc></image:image>
@@ -11258,7 +11265,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/lyme-bay-winery-shoreline/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/essex-dedham-vale-fields-church-tower-england.webp</image:loc></image:image>
@@ -13023,6 +13030,13 @@
   <url>
     <loc>https://thewinereference.co.uk/wine-library/westwell-ortega/</loc>
     <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/kent-white-chalk-cliffs-coast-england.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://thewinereference.co.uk/wine-library/westwell-pelegrim-nv/</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/kent-white-chalk-cliffs-coast-england.webp</image:loc></image:image>

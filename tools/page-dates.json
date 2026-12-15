@@ -1,6 +1,6 @@
 {
 "about/": [
-"bf6cdd132311c2be",
+"07cf8e2ed82a3f52",
 "2026-12-15",
 "2026-11-20"
 ],
@@ -230,7 +230,7 @@
 "2026-11-12"
 ],
 "cocktails/gin-basil-smash/": [
-"44d903a95d7736fd",
+"c088659fb329f377",
 "2026-12-15",
 "2026-11-21"
 ],
@@ -550,7 +550,7 @@
 "2026-12-05"
 ],
 "english-wine/": [
-"29d6e6b60534afe7",
+"076923ef5b20aa3d",
 "2026-12-15",
 "2026-11-29"
 ],
@@ -670,7 +670,7 @@
 "2026-11-19"
 ],
 "food-pairing/braised-lamb-shanks/": [
-"c882d0801272351c",
+"f4500d564587e19a",
 "2026-12-15",
 "2026-11-19"
 ],
@@ -915,7 +915,7 @@
 "2026-11-19"
 ],
 "food-pairing/chocolate-fondant/": [
-"010104c7e33012d1",
+"86a0f58bc472b270",
 "2026-12-15",
 "2026-11-19"
 ],
@@ -1060,7 +1060,7 @@
 "2026-11-19"
 ],
 "food-pairing/gambas-al-ajillo/": [
-"50a4f0e51bf40a8c",
+"1d434d7665c49306",
 "2026-12-15",
 "2026-11-19"
 ],
@@ -1535,7 +1535,7 @@
 "2026-11-19"
 ],
 "food-pairing/raclette/": [
-"cf4e6156864697f6",
+"2d4bc377e8c54999",
 "2026-12-15",
 "2026-11-19"
 ],
@@ -1705,7 +1705,7 @@
 "2026-12-05"
 ],
 "food-pairing/slow-roast-pork-belly/": [
-"1a9ccc328f61b995",
+"da02790d2a6e0d45",
 "2026-12-15",
 "2026-11-19"
 ],
@@ -2185,7 +2185,7 @@
 "2026-11-07"
 ],
 "grapes/chardonnay/": [
-"75e0f47cba460823",
+"d90a5cc292c7adf4",
 "2026-12-15",
 "2026-11-07"
 ],
@@ -2805,8 +2805,8 @@
 "2026-11-07"
 ],
 "grapes/pinot-meunier/": [
-"2ffc7b78dc949b4f",
-"2026-12-14",
+"b28308d8c7e5b630",
+"2026-12-15",
 "2026-11-07"
 ],
 "grapes/pinot-noir-precoce/": [
@@ -2815,7 +2815,7 @@
 "2026-11-29"
 ],
 "grapes/pinot-noir/": [
-"04dc1b09d6d49032",
+"3cc7f4d9cacfd037",
 "2026-12-15",
 "2026-11-07"
 ],
@@ -3635,8 +3635,8 @@
 "2026-11-08"
 ],
 "regions/essex/": [
-"a4f4f61bbd1d74f0",
-"2026-12-13",
+"0148e9a74ebb964a",
+"2026-12-15",
 "2026-11-08"
 ],
 "regions/finger-lakes/": [
@@ -3765,8 +3765,8 @@
 "2026-11-20"
 ],
 "regions/kent/": [
-"65f90baff0fde266",
-"2026-12-13",
+"b88f87f454b0fc42",
+"2026-12-15",
 "2026-11-08"
 ],
 "regions/kremstal/": [
@@ -4965,8 +4965,8 @@
 "2026-12-13"
 ],
 "wine-library/": [
-"474694a534727b77",
-"2026-12-14",
+"4dda438f4a6cf62a",
+"2026-12-15",
 "2026-11-07"
 ],
 "wine-library/a-a-badenhorst-kalmoesfontein-white/": [
@@ -6350,13 +6350,18 @@
 "2026-11-19"
 ],
 "wine-library/danbury-ridge-chardonnay/": [
-"c24459e120d098b5",
-"2026-12-13",
+"354df586bc868a23",
+"2026-12-15",
 "2026-12-01"
 ],
+"wine-library/danbury-ridge-octagon-block-pinot-noir/": [
+"1da64d51057e7a66",
+"2026-12-15",
+"2026-12-15"
+],
 "wine-library/danbury-ridge-pinot-noir/": [
-"d006d033fa1afeec",
-"2026-12-13",
+"987f0be9d3ddf8fb",
+"2026-12-15",
 "2026-11-10"
 ],
 "wine-library/daniel-ramos-zerberos-llano-toledo/": [
@@ -8060,8 +8065,8 @@
 "2026-11-17"
 ],
 "wine-library/lyme-bay-winery-bacchus/": [
-"a2a9c8b036879575",
-"2026-12-13",
+"a07ec901b63843b1",
+"2026-12-15",
 "2026-12-01"
 ],
 "wine-library/lyme-bay-winery-classic-cuvee/": [
@@ -8070,8 +8075,8 @@
 "2026-11-10"
 ],
 "wine-library/lyme-bay-winery-shoreline/": [
-"cc1bd98d7871339e",
-"2026-12-13",
+"80bcbfc129fdae22",
+"2026-12-15",
 "2026-12-11"
 ],
 "wine-library/mahi-pinot-noir/": [
@@ -9353,6 +9358,11 @@
 "c272100b27b3cc4c",
 "2026-12-13",
 "2026-11-30"
+],
+"wine-library/westwell-pelegrim-nv/": [
+"37043ece8e9d5476",
+"2026-12-15",
+"2026-12-15"
 ],
 "wine-library/white-castle-vineyard-pinot-noir-precoce/": [
 "5fe81cdbcab0a2a2",
