@@ -398,7 +398,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -487,7 +487,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/spirits/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -627,7 +627,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/blood-and-sand/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -640,13 +640,13 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/bobby-burns/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/boulevardier/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/c/boulevardier-cocktail-rocks-glass-large-ice-cube.webp</image:loc></image:image>
@@ -794,13 +794,13 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/godfather/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/gold-rush/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -829,6 +829,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://thewinereference.co.uk/cocktails/hot-toddy/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://thewinereference.co.uk/cocktails/hurricane/</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
@@ -836,7 +842,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/irish-coffee/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/c/irish-coffee-cream-topped-footed-glass.webp</image:loc></image:image>
@@ -879,7 +885,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/manhattan/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/c/manhattan-cocktail-coupe-cherries.webp</image:loc></image:image>
@@ -912,7 +918,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/mint-julep/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/c/mint-julep-metal-cup-crushed-ice-mint.webp</image:loc></image:image>
@@ -958,14 +964,14 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/old-fashioned/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/c/old-fashioned-cocktail-orange-peel-crystal-tumbler.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/old-pal/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -978,7 +984,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/paper-plane/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -990,7 +996,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/penicillin/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1028,19 +1034,19 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/rob-roy/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/rusty-nail/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/sazerac/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1089,7 +1095,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/tipperary/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1107,7 +1113,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/toronto/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1131,14 +1137,14 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/whiskey-sour/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/c/whiskey-sour-foam-orange-peel-rocks-glass.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/whisky-highball/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/c/whisky-highball-lemon-peel-tall-glass.webp</image:loc></image:image>
@@ -6503,14 +6509,14 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/spirits/highlands/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/highlands-glencoe-valley-and-stream-scotland.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/spirits/hungary/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/hungary-zsambek-village-church-and-plain.webp</image:loc></image:image>
@@ -6530,7 +6536,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/spirits/islay/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/islay-lagavulin-distillery-bay-at-sunset-scotland.webp</image:loc></image:image>
@@ -6591,7 +6597,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/spirits/london/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/london-tower-bridge-river-thames-at-night-england.webp</image:loc></image:image>
