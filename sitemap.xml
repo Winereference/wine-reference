@@ -2,10 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://thewinereference.co.uk/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/og-wine-reference-douro-vineyards.jpg</image:loc><image:title>The Wine Reference</image:title></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/crete-white-mountains-olive-groves-fournes-greece.webp</image:loc><image:title>Crete</image:title><image:caption>Olive groves and wooded hills below the cloudy White Mountains of Crete, Greece</image:caption></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/setubal-peninsula-arrabida-convent-hillside-portugal.webp</image:loc><image:title>Setúbal Peninsula</image:title><image:caption>White Arrábida Convent on a wooded hillside, Setúbal Peninsula, Portugal</image:caption></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/carmenere-oak-barrels-maipo-valley-winery-chile.webp</image:loc><image:title>Carménère</image:title><image:caption>Stacked oak barrels at a Maipo Valley winery in Chile, the adopted home of Carménère</image:caption></image:image>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/geelong-cunningham-pier-corio-bay-victoria-australia.webp</image:loc><image:title>Geelong</image:title><image:caption>Aerial view of Cunningham Pier on Corio Bay with Geelong behind, Victoria, Australia</image:caption></image:image>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/eger-old-town-rooftops-minaret-hungary.webp</image:loc><image:title>Eger</image:title><image:caption>Red rooftops, church towers and the Ottoman minaret of Eger, Hungary</image:caption></image:image>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/reichensteiner-grape-rheingau-terraced-vineyards-rhine-germany.webp</image:loc><image:title>Reichensteiner</image:title><image:caption>Terraced vineyards above the Rhine in the Rheingau, Germany, where Reichensteiner was bred</image:caption></image:image>
