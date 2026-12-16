@@ -22,16 +22,30 @@ const BRAND=' | The Wine Reference',TMAX=60;
 const amp=m=>m.replace(/ and /g,' & ');
 const TT=(...c)=>{c=c.filter(Boolean).map(m=>String(m).replace(/\s+/g,' ').trim());for(const m0 of c)for(const m of uniq([m0,amp(m0)]))if(m.length<=TMAX)return m.length+BRAND.length<=TMAX?m+BRAND:m;return cut(amp(c[c.length-1]),TMAX)};
 // Free-text titles (stories, guides, newsletters): the full title, else the part before the colon or dash.
-const T=m=>{const h=String(m).split(/: | – | — /)[0];return TT(m,h.length>=20?h:null,m)};
+// When neither fits, the title stops before a connecting word (", in, and, under…) instead of ending with "…".
+const tstop=m=>{m=amp(String(m).replace(/\s*\([^)]*\)$/,''));if(m.length<=TMAX)return m;let b='';for(const x of m.matchAll(/, | – |: | (?=(?:&|in|under|for|from|with|at|on|that|which|who|became|becomes) )/g)){if(x.index<=TMAX&&x.index>=25)b=m.slice(0,x.index)}return b||null};
+const T=m=>{const h=String(m).split(/: | – | — /)[0];return TT(m,h.length>=20?h:null,tstop(m),m)};
+// "a, b and c"
+const AND=a=>a.length>1?a.slice(0,-1).join(', ')+' and '+a[a.length-1]:String(a[0]||'');
 // Descriptions: DS(part, part, ...) joins whole sentences while they fit in 158 characters, skipping the ones that
 // don't; a part can be a list of alternatives (longest first). A part is only cut short (with …) when the
-// description would otherwise stay under 100 characters.
+// description would otherwise stay under 100 characters, and then preferably at the end of a clause (clause()),
+// so that it still reads as a whole sentence.
 const DMAX=158;
 const sen=x=>{x=String(x||'').replace(/\s+/g,' ').trim();return !x||/[.!?…]$/.test(x)?x:x+'.'};
 const splitS=x=>String(x||'').replace(/\s+/g,' ').trim().split(/(?<=[.!?])\s+(?=[A-Z"“‘(])/).filter(Boolean);
+const CLB=/; |: | [–—] |, (?=(?:and(?! an? )|while|which|whose|where|who|so|but|with|from|known|home|famous|best known|set|settled|including|plus) )| (?=(?:whose|which|where|with|while|known for|famous for|such as) )/g;
+const clause=(s,n)=>{s=String(s).replace(/\s+/g,' ').trim();let b='';
+  for(const x of s.matchAll(CLB)){const a=s.slice(0,x.index).replace(/[,;:]$/,'');if(a.length>n-1)break;if(a.length<45)continue;
+    const q=a.replace(/\([^()]*\)|“[^”]*”|"[^"]*"/g,'');if(/[()“”"]/.test(q))continue; // inside a bracket or quotation
+    if(/ (?:and|or|but|than|that|as|is|are|was|were|not|even|only|best|drunk)$/i.test(a)||/\b(?:how|why|what|when|whether|not only|between|both) [^,;:]{0,30}$/i.test(a))continue; // unfinished thought
+    if(/^ with/.test(s.slice(x.index))&&/(?:ed|ing|en|along|begins?|starts?|goes?|well|works?)$/i.test(a))continue; // "paired with", "goes with"
+    b=a}
+  return b?b+'.':null};
 const DS=(...parts)=>{let out='';for(const p of parts){const alts=(Array.isArray(p)?p:[p]).map(sen).filter(Boolean);if(!alts.length)continue;
   let done=false;for(const a of alts){const n=out?out+' '+a:a;if(n.length<=DMAX){out=n;done=true;break}}
-  if(!done&&out.length<100){out=out?out+' '+cut(alts[0],DMAX-out.length-1):cut(alts[alts.length-1],DMAX);break}}
+  if(!done&&out.length<100){const c=clause(alts[out?0:alts.length-1],DMAX-(out?out.length+1:0));if(c){out=out?out+' '+c:c;continue}
+    out=out?out+' '+cut(alts[0],DMAX-out.length-1):cut(alts[alts.length-1],DMAX);break}}
   return out};
 const an=w=>/^[AEIOU]/i.test(w)?'an':'a';
 
@@ -66,6 +80,7 @@ const thinPage=(rel,body)=>THIN_DIRS.test(rel)&&String(body).replace(/<svg[\s\S]
 const MENU=up=>[['grapes/','Grapes'],['regions/','Regions'],['wine-library/','Wine Library'],['food-pairing/','Food pairing'],['stories/','Stories'],['spirits/','Spirits'],['glossary/','Glossary']].map(([h,t])=>`<a href="${up}${h}">${t}</a>`).join('');
 function page({rel,title,desc,keywords,h1,crumbs,body,img,imgAlt,jsonld}){
   {const ov=SEOX[rel];if(ov){if(ov.t)title=TT(ov.t);if(ov.d)desc=ov.d;if(jsonld&&jsonld.headline&&ov.t)jsonld.headline=ov.t}}
+  if(title.length>TMAX||desc.length>DMAX)console.warn('too long for search results: '+rel+' title '+title.length+', description '+desc.length);
   const depth=rel.split('/').filter(Boolean).length, up='../'.repeat(depth), url=SITE+rel;
   const og=img?SITE+img:SITE+'img/og-wine-reference-douro-vineyards.jpg';
   const bc={"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The Wine Reference","item":SITE}].concat(crumbs.map((c,i)=>({"@type":"ListItem","position":i+2,"name":c[0],"item":SITE+c[1]})))};
@@ -321,7 +336,7 @@ ${XM.courses.map(c=>{const xs=items.filter(it=>it[0]==c);return xs.length?`<h2>$
     const kw=uniq([n,isGrape?`${n} grape`:`${n} wine`,`${n} wine`,`${n} tasting notes`,`${n} food pairing`,`what does ${n} taste like`,...syn.slice(0,4),...String(rg||'').split(',').map(x=>x.trim()).slice(0,3),`${t.toLowerCase()} wine`,'wine grape guide','sommelier']);
     const title=isGrape?TT(`${n}: Grape Guide, Taste & Food Pairing`,`${n} Grape: Taste & Food Pairing`,`${n} Grape Guide`,n):TT(`${n}: Wine Guide, Taste & Food Pairing`,`${n} Wine: Taste & Food Pairing`,`${n} Wine Guide`,n);
     const rgl=String(rg||'').split(',').map(x=>x.trim()).filter(Boolean);
-    const desc=DS(`${n} is a ${typeWord(t)} with flavours of ${String(fl).toLowerCase()}`,rgl.length?[`Best-known regions: ${rgl.join(', ')}`,`Best-known regions: ${rgl.slice(0,3).join(', ')}`,`Grown in ${rgl[0]}`]:'',['How it tastes, how it ages and what to eat with it, from a wine professional','Taste, ageing and food pairing, from a sommelier','A sommelier\'s guide']);
+    const desc=DS(`${n} is a ${typeWord(t)} with flavours of ${/ and /.test(fl)?String(fl).toLowerCase():AND(String(fl).toLowerCase().split(/,\s*/).filter(Boolean))}`,rgl.length?[`Best-known regions: ${AND(rgl)}`,`Best-known regions: ${AND(rgl.slice(0,3))}`,`Grown in ${rgl[0]}`]:'',['How it tastes, how it ages and what to eat with it, from a wine professional','Taste, ageing and food pairing, from a sommelier','A sommelier\'s guide']);
     const sec=[['Origin and history',d.o],['Where it grows',d.w],['Structure',d.st],['Aromas, young and aged',d.y],['Ageing',d.a],['Also known as',d.k],['Good to know',d.x],['Food pairing in detail',d.fp],['Serving',d.sv],['Blind tasting tips',d.bt]].filter(x=>x[1]);
     const bodyH=`${photo(n,up)}<p class="meta">${esc(t)}${isGrape?' grape':''}</p>
 <p class="lead">${esc(n)} is a ${typeWord(t)} known for ${esc(String(fl).toLowerCase())}.${rg?` Its best-known homes are ${esc(rg)}.`:''}</p>
@@ -365,7 +380,7 @@ ${types.map(t=>`<h2>${esc(t)} ${t=='Red'||t=='White'?'grapes':'styles'} (${by(t)
     const nc=n.toLowerCase().includes(c.toLowerCase())?n:`${n}, ${c}`;
     const title=TT(`${n} Wine Region${nc===n?'':', '+c}: Grapes, Producers & Wines`,`${n} Wine Region${nc===n?'':', '+c}: Grapes & Producers`,`${n} Wine Region: Grapes, Producers & Wines`,`${nc}: Wine Region Guide`,`${n} Wine Region Guide`,`${n} Wine Region`,n);
     const grl=String(gr||'').split(',').map(x=>x.trim()).filter(Boolean);
-    const desc=DS(`${nc}: ${String(ds).replace(/\.$/,'')}`,grl.length?[`Key grapes: ${grl.join(', ')}`,`Key grapes: ${grl.slice(0,3).join(', ')}`,`Key grape: ${grl[0]}`]:'',prod.length?[`Top producers include ${prod.slice(0,3).join(', ')}`,`Producers include ${prod[0]}`]:'',['A sommelier\'s guide to the region','Wines to try']);
+    const desc=DS(`${nc}: ${String(ds).replace(/\.$/,'')}`,grl.length?[grl.length>1?`Key grapes: ${AND(grl)}`:'',grl.length>1?`Key grapes: ${AND(grl.slice(0,3))}`:'',`Key grape: ${grl[0]}`]:'',prod.length?[`Top producers include ${prod.slice(0,3).join(', ')}`,`Producers include ${prod[0]}`]:'',['A sommelier\'s guide to the region','Wines to try']);
     const EDL=Ed[n]?linkStory([0,1,2].map(i=>Ed[n][i]||''),up,rel,{gmax:5}).html:[];
     const body=`${photo(n,up)}<p class="meta">${esc(c)} · ${esc(cont)}</p><p class="lead">${esc(ds)}.</p>
 ${CI&&CI[c]?`<p class="muted">${esc(CI[c])}</p>`:''}
@@ -463,7 +478,7 @@ ${cats.map(t=>`<h2>${esc(t)}</h2><div class="grid">${SPR.filter(x=>x.t==t).map(x
     const s=slug(c.n),up='../../',rel=`cocktails/${s}/`,same=CK.filter(y=>y.t==c.t&&y.n!=c.n);
     const title=TT(`${c.n} Cocktail Recipe: Ingredients & Method`,`${c.n} Cocktail Recipe & Method`,`${c.n} Recipe`,c.n);
     const cd=splitS(c.d);
-    const desc=DS(cd.length?`${c.n} – ${/^(Champagne|Cognac|Scotch|Bourbon|Prosecco|Campari|Cointreau|Aperol|Irish|French|Italian|Mexican|Cuban|English|American|I)\b/.test(cd[0])?cd[0]:cd[0].replace(/^[A-Z](?=[a-z])/,m=>m.toLowerCase())}`:`${c.n} cocktail recipe`,...cd.slice(1),[`How to make ${an(c.n)} ${c.n}: ingredients in ml, method, glass and garnish, plus a little history`,`How to make ${an(c.n)} ${c.n}: ingredients in ml, method and garnish`,`How to make ${an(c.n)} ${c.n}`,'Full recipe']);
+    const desc=DS(cd.length?`${c.n} – ${/^(Champagne|Cognac|Scotch|Bourbon|Prosecco|Campari|Cointreau|Aperol|Irish|French|Italian|Mexican|Cuban|English|American|I)\b/.test(cd[0])?cd[0]:cd[0].replace(/^[A-Z](?=[a-z]|(?<=A) )/,m=>m.toLowerCase())}`:`${c.n} cocktail recipe`,...cd.slice(1),[`How to make ${an(c.n)} ${c.n}: ingredients in ml, method, glass and garnish, plus a little history`,`How to make ${an(c.n)} ${c.n}: ingredients in ml, method and garnish`,`How to make ${an(c.n)} ${c.n}`,'Full recipe']);
     const kw=uniq([`${c.n} recipe`,`${c.n} cocktail`,`how to make ${an(c.n)} ${c.n}`,c.n,`${c.s} cocktails`,'classic cocktails','cocktail recipe']);
     const cph=(D.CPH||{})[c.n];
     let body=`${cph?`<img class="hero" src="${up}img/c/${esc(cph[0])}" alt="${esc(cph[3]||c.n)}" width="800" height="1000" fetchpriority="high" decoding="async"><p class="credit">Photo: <a href="https://unsplash.com/@${esc(cph[2])}?utm_source=wine_reference&amp;utm_medium=referral" target="_blank" rel="noopener noreferrer">${esc(cph[1])}</a> on Unsplash</p>`:''}<p class="meta">${esc(c.t)} · ${esc(c.m)}</p><p class="lead">${esc(c.d)}</p>
@@ -522,8 +537,8 @@ ${cs.map(c=>{const ws=WL.filter(w=>w.c==c);return `<h2 id="${slug(c)}">${esc(c)}
     const more=WL.filter(x=>x!==w&&x.r==w.r).slice(0,6), gr=w.g.map(x=>glink(x,up)).join(', ');
     const q=encodeURIComponent(nm);
     const wr=w.r.toLowerCase().includes(w.c.toLowerCase())?w.r:`${w.r}, ${w.c}`;
-    const title=TT(`${nm}: Tasting Notes & Food Pairing`,`${nm}: ${w.s} Wine from ${wr}`,`${nm}: ${w.s} Wine from ${w.r}`,`${nm}: ${w.r} ${w.s}`,`${nm}, ${w.r}`,`${nm}: ${w.s} Wine`,nm);
-    const desc=DS([`${nm}: ${w.s.toLowerCase()} wine from ${wr}, made from ${w.g.join(', ')}`,`${nm}: ${w.s.toLowerCase()} wine from ${wr}`,`${nm}, ${w.r}`],...splitS(w.n),w.f?`Food match: ${w.f}`:'',['Tasting notes and food pairing','Tasting notes']);
+    const title=TT(`${nm}: Tasting Notes & Food Pairing`,nm.includes(w.r)?`${nm}: Tasting Notes`:null,`${nm}: ${w.s} Wine from ${wr}`,`${nm}: ${w.s} Wine from ${w.r}`,/^(Red|White|Rosé|Sparkling)$/.test(w.s)?`${nm}: ${w.r=='Wales'?'Welsh':w.r} ${w.s}`:null,`${nm}, ${w.r}`,`${nm}: ${w.s} Wine`,nm,nm.replace(/^(Domaine|Château|Weingut|Fattoria|Tenuta|Bodegas?) /,''),nm.replace(/ (Classico Superiore|Metodo Classico|Extra Brut Millesimato|1er Grand Cru Classé)\b/,''),nm);
+    const desc=DS([`${nm}: ${w.s.toLowerCase()} wine from ${wr}, made from ${AND(w.g)}`,`${nm}: ${w.s.toLowerCase()} wine from ${wr}`,`${nm}, ${w.r}`],...splitS(w.n),w.f?`Food match: ${w.f}`:'',['Tasting notes and food pairing','Tasting notes']);
     const WXS=Array.isArray(w.xs)?w.xs.filter(a=>Array.isArray(a)&&a[0]&&a[1]):[];
     const WLK=linkStory([w.n,...WXS.map(a=>a[1])],up,rel,{gmax:5}).html;
     // Wine photo (30 Nov 2026): w.im = [file in img/w/, photographer, username, alt] for the wine's own place photo,
@@ -562,7 +577,7 @@ ${more.length?`<h2>More wines from ${esc(w.r)}</h2>${wineList(more,up)}`:''}
     // When the opening sentence is too long even with one grape, its first clause (up to ; : – or ", while/which/so")
     // stands as a sentence of its own rather than being cut off mid-phrase.
     const dcl=dn.length?(dn[0].match(/^(.{40,}?)(?:; | – |: |, (?:while|which|so|and its|but) )/)||[])[1]:null,fits=(a,b)=>(sen(a)+' '+sen(b)).length<=DMAX;
-    const dpick=!dn.length?[dpre,[]]:(()=>{for(const a of dpre)if(fits(a,dn[0]))return [a,dn];if(dcl&&!/[(“"‘]/.test(dcl.replace(/\([^)]*\)/g,'')))for(const a of dpre)if(fits(a,dcl))return [a,[dcl+'.',...dn.slice(1)]];return [dpre,dn]})();
+    const dpick=!dn.length?[dpre,[]]:(()=>{for(const a of dpre)if(fits(a,dn[0]))return [a,dn];if(dcl&&!/[(“"‘]/.test(dcl.replace(/\([^)]*\)/g,'')))for(const a of dpre)if(fits(a,dcl))return [a,[dcl+'.',...dn.slice(1)]];for(const a of dpre){const c=clause(dn[0],DMAX-sen(a).length-1);if(c)return [a,[c,...dn.slice(1)]]}return [dpre,dn]})();
     const desc=DS(dpick[0],...dpick[1],['Bottles to try and a recipe, from a wine professional','Bottles to try and a recipe','Bottles to try']);
     const kw=uniq([`what wine goes with ${x.d.toLowerCase()}`,`wine with ${x.d.toLowerCase()}`,`${x.d.toLowerCase()} wine pairing`,`best wine for ${x.d.toLowerCase()}`,...gnames.map(g=>`${g} food pairing`),'food and wine pairing']);
     const dph=(D.DPH||{})[x.d];

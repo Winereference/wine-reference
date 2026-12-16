@@ -102,7 +102,7 @@ module.exports = [
 {
   slug: 'valentines-day-wine',
   title: 'Valentine\'s Day Wine Pairing: A Romantic Dinner Menu',
-  desc: 'A Valentine\'s dinner menu with the perfect wine for each course: Champagne with oysters, red with steak, Pinot Noir with risotto and the right wine for chocolate.',
+  desc: 'A Valentine\'s dinner menu with a wine for each course: Champagne with oysters, red with steak, Pinot Noir with risotto and a sweet wine for chocolate.',
   keywords: ['Valentine\'s Day wine', 'Valentine\'s dinner wine pairing', 'romantic dinner wine', 'wine with chocolate', 'Champagne and oysters', 'rosé Champagne', 'Valentine\'s cocktails', 'wine with steak'],
   h1: 'Valentine\'s Day: A Romantic Dinner Menu and Its Wines',
   crumb: 'Valentine\'s Day',
