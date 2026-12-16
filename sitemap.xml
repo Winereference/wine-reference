@@ -368,7 +368,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/about/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/candlelit-dinner-table-wine-glasses.webp</image:loc></image:image>
@@ -447,7 +447,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/english-wine/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/seven-sisters-chalk-cliffs-sunset-sussex-england-1600.webp</image:loc></image:image>
@@ -515,7 +515,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -4071,7 +4071,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/phoenix/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4131,7 +4131,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/pinot-noir/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/pinot-noir-grape-clusters-vineyard-oregon.webp</image:loc></image:image>
@@ -4220,7 +4220,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/reichensteiner/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/reichensteiner-grape-rheingau-terraced-vineyards-rhine-germany.webp</image:loc></image:image>
@@ -4377,7 +4377,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/schonburger/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4431,7 +4431,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/solaris/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/solaris-grape-meersburg-lake-constance-vineyard.webp</image:loc></image:image>
@@ -6363,7 +6363,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/wales/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/wales-usk-valley-misty-sunrise-monmouthshire.webp</image:loc></image:image>
@@ -10655,8 +10655,14 @@
     <image:image><image:loc>https://thewinereference.co.uk/img/p/napa-valley-vineyard-rows-cypress-trees-california.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://thewinereference.co.uk/wine-library/harrow-and-hope-blanc-de-noirs/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://thewinereference.co.uk/wine-library/harrow-and-hope-brut-reserve/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -11282,7 +11288,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/lyme-bay-winery-shoreline/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/essex-dedham-vale-fields-church-tower-england.webp</image:loc></image:image>
@@ -12659,6 +12665,13 @@
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/rias-baixas-combarro-horreo-ria-galicia-spain.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://thewinereference.co.uk/wine-library/the-dell-vineyard-yr-afanc/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/wales-usk-valley-misty-sunrise-monmouthshire.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/the-eyrie-vineyards-pinot-noir/</loc>

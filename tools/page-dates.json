@@ -1,7 +1,7 @@
 {
 "about/": [
-"749ee2eb75a1b6b8",
-"2026-12-15",
+"40021d85ede278ea",
+"2026-12-16",
 "2026-11-20"
 ],
 "burns-night-wine-whisky/": [
@@ -555,8 +555,8 @@
 "2026-12-05"
 ],
 "english-wine/": [
-"9e65ad082dd57744",
-"2026-12-15",
+"21f923cfe4a88282",
+"2026-12-16",
 "2026-11-29"
 ],
 "food-pairing/": [
@@ -585,7 +585,7 @@
 "2026-11-19"
 ],
 "food-pairing/asparagus-risotto/": [
-"7d55bb760e2695c5",
+"a2f1d0946f7407c6",
 "2026-12-16",
 "2026-11-19"
 ],
@@ -1110,7 +1110,7 @@
 "2026-11-19"
 ],
 "food-pairing/grilled-mackerel/": [
-"2949e58fdd2e5b5c",
+"d457d45fc4557e05",
 "2026-12-16",
 "2026-11-19"
 ],
@@ -1405,7 +1405,7 @@
 "2026-11-19"
 ],
 "food-pairing/pasta-and-tomato/": [
-"a7ed1a8dd42d90bd",
+"8ddd5df83d6b6a65",
 "2026-12-16",
 "2026-11-19"
 ],
@@ -1680,7 +1680,7 @@
 "2026-11-19"
 ],
 "food-pairing/seafood-risotto/": [
-"f7d2d03b31471676",
+"a11e5356d1b325e3",
 "2026-12-16",
 "2026-11-19"
 ],
@@ -1810,7 +1810,7 @@
 "2026-12-05"
 ],
 "food-pairing/stuffed-peppers/": [
-"68d388588f34534c",
+"6a3929942ae653d7",
 "2026-12-16",
 "2026-11-19"
 ],
@@ -2150,7 +2150,7 @@
 "2026-11-07"
 ],
 "grapes/carmenere/": [
-"af872777b6982566",
+"ae9fa55703cb0033",
 "2026-12-16",
 "2026-11-07"
 ],
@@ -2775,8 +2775,8 @@
 "2026-11-07"
 ],
 "grapes/phoenix/": [
-"c2406623a3f5f61f",
-"2026-12-13",
+"70e06fc32a187d15",
+"2026-12-16",
 "2026-11-29"
 ],
 "grapes/picpoul/": [
@@ -2820,8 +2820,8 @@
 "2026-11-29"
 ],
 "grapes/pinot-noir/": [
-"b193819bb4f913a7",
-"2026-12-15",
+"0dd35e614b3f0460",
+"2026-12-16",
 "2026-11-07"
 ],
 "grapes/pinotage/": [
@@ -2885,8 +2885,8 @@
 "2026-12-07"
 ],
 "grapes/reichensteiner/": [
-"35adcdf3869f86c0",
-"2026-12-15",
+"620cd8de2f0a095c",
+"2026-12-16",
 "2026-11-29"
 ],
 "grapes/ribolla-gialla/": [
@@ -3000,8 +3000,8 @@
 "2026-11-12"
 ],
 "grapes/schonburger/": [
-"c141af5069416320",
-"2026-12-13",
+"8b0527f28dcaaaa3",
+"2026-12-16",
 "2026-11-29"
 ],
 "grapes/sciaccarellu/": [
@@ -3040,8 +3040,8 @@
 "2026-11-07"
 ],
 "grapes/solaris/": [
-"127deea9c9fa340b",
-"2026-12-13",
+"54b1c67bd97c4316",
+"2026-12-16",
 "2026-11-29"
 ],
 "grapes/souvignier-gris/": [
@@ -4485,8 +4485,8 @@
 "2026-12-13"
 ],
 "regions/wales/": [
-"59ffb82a0c574599",
-"2026-12-13",
+"26484b2bb87dbf95",
+"2026-12-16",
 "2026-11-29"
 ],
 "regions/washington-state/": [
@@ -4970,8 +4970,8 @@
 "2026-12-13"
 ],
 "wine-library/": [
-"4dda438f4a6cf62a",
-"2026-12-15",
+"8fefe91cb77cb521",
+"2026-12-16",
 "2026-11-07"
 ],
 "wine-library/a-a-badenhorst-kalmoesfontein-white/": [
@@ -7624,9 +7624,14 @@
 "2026-12-13",
 "2026-11-08"
 ],
+"wine-library/harrow-and-hope-blanc-de-noirs/": [
+"72a3608e7af5fbc5",
+"2026-12-16",
+"2026-12-16"
+],
 "wine-library/harrow-and-hope-brut-reserve/": [
-"85ebbd967ef9c477",
-"2026-12-13",
+"817332f830b6df4f",
+"2026-12-16",
 "2026-12-03"
 ],
 "wine-library/hattingley-valley-blanc-de-blancs/": [
@@ -8080,8 +8085,8 @@
 "2026-11-10"
 ],
 "wine-library/lyme-bay-winery-shoreline/": [
-"b593b9a9482edc6d",
-"2026-12-15",
+"5ed9239480743085",
+"2026-12-16",
 "2026-12-11"
 ],
 "wine-library/mahi-pinot-noir/": [
@@ -9078,6 +9083,11 @@
 "fffcea2055ebadb8",
 "2026-12-15",
 "2026-11-08"
+],
+"wine-library/the-dell-vineyard-yr-afanc/": [
+"c267659280c5ffe3",
+"2026-12-16",
+"2026-12-16"
 ],
 "wine-library/the-eyrie-vineyards-pinot-noir/": [
 "7663b5529cf6ca3a",
