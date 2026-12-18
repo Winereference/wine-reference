@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://thewinereference.co.uk/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/og-wine-reference-douro-vineyards.jpg</image:loc><image:title>The Wine Reference</image:title></image:image>
@@ -499,7 +499,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/stories/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2098,7 +2098,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/mince-pies/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/d/mince-pies-filling-pastry-cases-christmas-baking.webp</image:loc></image:image>
@@ -4342,7 +4342,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/sauvignon-blanc/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/sauvignon-blanc-sancerre-vineyard-autumn-loire.webp</image:loc></image:image>
@@ -5602,7 +5602,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/marlborough/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/marlborough-vineyard-rows-renwick-new-zealand.webp</image:loc></image:image>
@@ -6888,6 +6888,13 @@
     <image:image><image:loc>https://thewinereference.co.uk/img/s/napa-valley-vineyard-judgment-of-paris-1976.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://thewinereference.co.uk/stories/negus-hot-port-victorian-christmas-parties/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/s/christmas-table-cut-glass-holly-berries-negus.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://thewinereference.co.uk/stories/noble-rot-botrytis-the-fungus-behind-sweet-wine/</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
@@ -7400,7 +7407,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/billecart-salmon-brut-rose/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/champagne-vineyards-ay-autumn-france.webp</image:loc></image:image>
@@ -7818,7 +7825,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/bollinger-pn-pinot-noir-series/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/champagne-vineyards-ay-autumn-france.webp</image:loc></image:image>
@@ -8227,7 +8234,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/charles-heidsieck-blanc-de-blancs/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/champagne-vineyards-ay-autumn-france.webp</image:loc></image:image>
@@ -10499,7 +10506,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/gosset-celebris-rose-extra-brut/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/champagne-vineyards-ay-autumn-france.webp</image:loc></image:image>
@@ -11075,7 +11082,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/laurent-perrier-la-cuvee-brut/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/champagne-vineyards-ay-autumn-france.webp</image:loc></image:image>
@@ -11236,7 +11243,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/louis-roederer-vintage-brut/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/champagne-vineyards-ay-autumn-france.webp</image:loc></image:image>
@@ -11526,7 +11533,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/moet-and-chandon-grand-vintage/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/champagne-vineyards-ay-autumn-france.webp</image:loc></image:image>
@@ -11962,7 +11969,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/pommery-cuvee-louise/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/champagne-vineyards-ay-autumn-france.webp</image:loc></image:image>
@@ -12857,7 +12864,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/veuve-clicquot-la-grande-dame-rose/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/champagne-vineyards-ay-autumn-france.webp</image:loc></image:image>
