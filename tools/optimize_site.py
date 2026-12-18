@@ -35,6 +35,20 @@ started = False
 # tasks insert new entries at the start; the block may not run past the start of another top-level statement.
 DATA_RE = re.compile(r'^(const|let|var) ([A-Za-z_$][\w$]*)=([\[{])\n?((?:(?!\n(?:const|let|var|function|class)\b).)*?)\n([\]}]);', re.S | re.M)
 JSON_CONVERTED = []
+CHUNK = 150000
+def chunks(data):
+    items = list(data.items()) if isinstance(data, dict) else list(data)
+    sizes = [len(json.dumps(x, ensure_ascii=False, separators=(',', ':')).encode()) for x in items]
+    n = sum(sizes) // CHUNK + (1 if sum(sizes) % CHUNK else 0)
+    if n < 2:
+        return [data]
+    target, parts, cur, acc = sum(sizes) / n, [], [], 0
+    for x, sz in zip(items, sizes):
+        cur.append(x); acc += sz
+        if acc >= target * (len(parts) + 1) and len(parts) < n - 1:
+            parts.append(cur); cur = []
+    parts.append(cur)
+    return [dict(c) for c in parts] if isinstance(data, dict) else parts
 def jsonify(code):
     def one(m):
         kw, name, op, inner, cl = m.groups()
@@ -46,7 +60,18 @@ def jsonify(code):
         except Exception:
             return m.group(0)
         JSON_CONVERTED.append((name, len(inner)))
-        return f"{kw} {name}=JSON.parse(" + json.dumps(json.dumps(data, ensure_ascii=False, separators=(',', ':')), ensure_ascii=False) + ");"
+        J = lambda d: "JSON.parse(" + json.dumps(json.dumps(d, ensure_ascii=False, separators=(',', ':')), ensure_ascii=False) + ")"
+        # A very big block (the Wine Library is 750 KB) is split into parts of about CHUNK bytes, each in its own
+        # file: the first part declares it, the rest append to it in order, so the browser parses it in several short
+        # tasks instead of one long one (less blocking on phones). Parts are balanced, so each stays well over the
+        # 30 KB "own file" limit below and none is left behind in the app script.
+        parts = chunks(data)
+        if len(parts) < 2:
+            return f"{kw} {name}={J(data)};"
+        out = [f"{kw} {name}={J(parts[0])};"]
+        for c in parts[1:]:
+            out.append(f"{name}.push.apply({name},{J(c)});" if isinstance(data, list) else f"Object.assign({name},{J(c)});")
+        return '\n'.join(out)
     return DATA_RE.sub(one, code)
 
 def rep(m):
@@ -63,7 +88,7 @@ def rep(m):
     # "const X=JSON.parse(...);" lines are moved; JSON.parse has no side effects, so running it earlier is safe.
     keep = []
     for line in code.split('\n'):
-        if re.match(r'^(const|let|var) [A-Za-z_$][\w$]*=JSON\.parse\(".*"\);$', line) and len(line) > 30000:
+        if re.match(r'^(?:(?:const|let|var) [A-Za-z_$][\w$]*=JSON\.parse\(".*"\)|([A-Za-z_$][\w$]*)\.push\.apply\(\1,JSON\.parse\(".*"\)\)|Object\.assign\([A-Za-z_$][\w$]*,JSON\.parse\(".*"\)\));$', line) and len(line) > 30000:
             hh = hashlib.sha1(line.encode()).hexdigest()[:10]
             nm = f'assets/js/data-{len(files)+1:02d}-{hh}.js'
             open(os.path.join(out, nm), 'w', encoding='utf-8').write(line + '\n')
@@ -160,3 +185,4 @@ s = head + body
 open(p, 'w', encoding='utf-8').write(s)
 print(f'index.html: {len(s.encode())//1024} KB; {len(files)} scripts moved to assets/js ({moved//1024} KB)')
 print('JSON.parse blocks:', ', '.join(f'{n} {k//1024}KB' for n,k in JSON_CONVERTED))
+print('Data files:', sum(1 for f in files if '/data-' in f))
