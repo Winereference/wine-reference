@@ -371,7 +371,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/about/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/candlelit-dinner-table-wine-glasses.webp</image:loc></image:image>
@@ -404,7 +404,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -493,7 +493,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/spirits/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -615,7 +615,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/between-the-sheets/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -665,13 +665,13 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/brandy-alexander/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/brandy-crusta/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -740,6 +740,12 @@
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/c/dry-martini-olives-cocktail-glass-bar.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://thewinereference.co.uk/cocktails/eggnog/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/el-diablo/</loc>
@@ -830,7 +836,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/horses-neck/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -855,7 +861,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/jack-rose/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1015,13 +1021,13 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/pisco-punch/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/pisco-sour/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/c/pisco-sour-foam-angostura-drops-coupe.webp</image:loc></image:image>
@@ -1064,7 +1070,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/sidecar/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1082,7 +1088,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/stinger/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1137,7 +1143,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/vieux-carre/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6481,7 +6487,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/spirits/cognac/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/cognac-delamain-cask-cellar-france.webp</image:loc></image:image>
@@ -6614,7 +6620,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/spirits/lebanon/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6634,7 +6640,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/spirits/lowlands/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6746,7 +6752,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/spirits/val-de-travers/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/val-de-travers-creux-du-van-cliffs-in-mist-switzerland.webp</image:loc></image:image>
