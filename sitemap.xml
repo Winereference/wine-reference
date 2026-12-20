@@ -1137,9 +1137,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/vesper/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/c/vesper-martini-glass-lemon-peel.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/vieux-carre/</loc>
@@ -2028,9 +2029,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/lamb-tagine-with-apricots/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/d/lamb-tagine-apricots-prunes-almonds.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/lancashire-hotpot/</loc>
@@ -2617,9 +2619,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/sea-bass-ceviche/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/d/sea-bass-ceviche-white-fish-red-onion.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/seafood-paella/</loc>
