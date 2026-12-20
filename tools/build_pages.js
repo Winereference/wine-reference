@@ -71,6 +71,11 @@ const PUB={"@type":"Organization","name":"The Wine Reference","url":"https://the
 // SEO a (29 Nov 2026): the paragraphs get the same automatic links as stories (grapes, regions, glossary terms;
 // first mention of each, at most LINKX.max per page) once linkStory exists. self = href of the page itself, never linked.
 const LINKX={fn:null};
+// First-hand notes (20 Dec 2026): "th":{"h":heading,"dt":"YYYY-MM-DD","p":[paragraphs],"im":[[file in img/h/ without .webp, alt],...],"to":[rel path, link text]}
+// on WL and DP items. Diego's own photos and words, shown near the top of the page.
+const TH=(o,up)=>{const t=o&&o.th;if(!t||!t.h||!Array.isArray(t.p))return '';const ims=Array.isArray(t.im)?t.im:[];
+  const dt=t.dt?new Date(t.dt+'T12:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'}):'';
+  return `<section class="th"><h2>${esc(t.h)}</h2><p class="muted">By Diego Muntoni${dt?` · ${esc(dt)}`:''}</p>${ims.length?`<div class="thg">${ims.map(a=>`<img src="${up}img/h/${esc(a[0])}.webp" srcset="${up}img/h/${esc(a[0])}-sm.webp 450w, ${up}img/h/${esc(a[0])}.webp 900w" sizes="(max-width:760px) 50vw, 360px" alt="${esc(a[1])}" width="900" height="1200" loading="lazy" decoding="async">`).join('')}</div><p class="credit">Photos: Diego Muntoni, The Wine Reference</p>`:''}${t.p.map(p=>`<p>${esc(p)}</p>`).join('')}${Array.isArray(t.to)?`<p><a href="${up}${esc(t.to[0])}">${esc(t.to[1])} →</a></p>`:''}</section>`};
 const XS=(o,up,self)=>{if(!(o&&Array.isArray(o.xs)))return '';const xs=o.xs.filter(a=>Array.isArray(a)&&a[0]&&a[1]);if(!xs.length)return '';
   const ps=LINKX.fn&&up?LINKX.fn(xs.map(a=>a[1]),up,self):xs.map(a=>esc(a[1]));return xs.map((a,i)=>`<h2>${esc(a[0])}</h2><p>${ps[i]}</p>`).join('\n')};
 // AdSense / quality (28 Nov 2026): item pages with under 250 words of their own text are kept out of Google
@@ -549,7 +554,7 @@ ${cs.map(c=>{const ws=WL.filter(w=>w.c==c);return `<h2 id="${slug(c)}">${esc(c)}
     let body=`${wim?`<img class="hero" src="${up}${esc(wim[0])}" alt="${esc(wim[3])}" width="${wim[4]}" height="${wim[5]}" fetchpriority="high" decoding="async"><p class="credit">Photo: <a href="https://unsplash.com/@${esc(wim[2])}?utm_source=wine_reference&amp;utm_medium=referral" target="_blank" rel="noopener noreferrer">${esc(wim[1])}</a> on Unsplash</p>`:''}<p class="meta">${esc(w.s)} · ${esc(w.c)}${ds?` · <span class="ds"><img src="${up}assets/icon.svg" alt="Wine glass logo" width="18" height="18" loading="lazy" decoding="async" style="vertical-align:-4px;margin-right:4px">Diego's Selection</span>`:''}</p>
 <p class="lead">${WLK[0]}</p>
 <div class="facts"><div><b>Producer</b>${esc(w.p)}</div><div><b>Region</b>${rlink(w.r,up)}</div>${w.a&&w.a!=w.r?`<div><b>Appellation</b>${esc(w.a)}</div>`:''}<div><b>Country</b>${esc(w.c)}</div><div><b>Style</b>${esc(w.s)}</div><div><b>Grapes</b>${gr}</div>${w.f?`<div><b>Food match</b>${esc(w.f)}</div>`:''}</div>
-${ds?`<p class="muted">Diego's Selection: a wine Diego Muntoni pours as head of bars and beverage.</p>`:''}
+${ds?`<p class="muted">Diego's Selection: a wine Diego Muntoni pours as head of bars and beverage.</p>`:''}${TH(w,up)}
 ${(()=>{const r=R.find(x=>x[0]==w.r);if(!r)return '';const e=Ed[w.r]||[];return `<h2>About ${esc(w.r)}</h2><p>${esc(r[4])}.${e[0]?' '+esc(e[0]):''}</p><p>${rlink(w.r,up)}: key grapes ${esc(r[3])}.</p>`})()}
 ${(()=>{const gs=uniq((w.g||[]).map(x=>gfind(x)).filter(Boolean));return gs.length?`<h2>The ${gs.length>1?'grapes':'grape'}</h2><ul class="list">${gs.map(x=>grapeLine(x,up,0,w.g)).join('')}</ul>`:''})()}
 ${(()=>{const gs=gfood(w.g||[]);const dp=dishesFor(gs).slice(0,5);return dp.length?`<h2>More food ideas</h2>${dishList(dp,up)}`:''})()}
@@ -584,7 +589,7 @@ ${more.length?`<h2>More wines from ${esc(w.r)}</h2>${wineList(more,up)}`:''}
     const kw=uniq([`what wine goes with ${x.d.toLowerCase()}`,`wine with ${x.d.toLowerCase()}`,`${x.d.toLowerCase()} wine pairing`,`best wine for ${x.d.toLowerCase()}`,...gnames.map(g=>`${g} food pairing`),'food and wine pairing']);
     const dph=(D.DPH||{})[x.d];
     let body=`${dph?`<img class="hero" src="${up}img/d/${esc(dph[0])}" alt="${esc(dph[3]||x.d)}" width="800" height="533" fetchpriority="high" decoding="async"><p class="credit">Photo: <a href="https://unsplash.com/@${esc(dph[2])}?utm_source=wine_reference&amp;utm_medium=referral" target="_blank" rel="noopener noreferrer">${esc(dph[1])}</a> on Unsplash</p>`:''}<p class="meta">${esc(x.c)}</p>
-<p class="lead"><b>Best wines for ${esc(x.d.toLowerCase())}:</b> ${gnames.map(g=>glink(g,up)).join(', ')}.${x.n?` ${esc(x.n)}`:''}</p>
+<p class="lead"><b>Best wines for ${esc(x.d.toLowerCase())}:</b> ${gnames.map(g=>glink(g,up)).join(', ')}.${x.n?` ${esc(x.n)}`:''}</p>${TH(x,up)}
 ${gs.length?`<h2>Why these grapes work</h2><ul class="list">${gs.map((g,i)=>grapeLine(g,up,i<4,x.g)).join('')}</ul>`:''}
 ${bottles?`<h2>Bottles to try with ${esc(x.d.toLowerCase())}</h2><ul class="list">${bottles}</ul>`:''}
 ${x.r?`<h2>Recipe</h2><p><a href="${esc(x.r[1])}" target="_blank" rel="noopener">${esc(x.r[0])}</a>${x.r[2]?` <span class="muted">(${esc(x.r[2])})</span>`:''}</p>`:''}

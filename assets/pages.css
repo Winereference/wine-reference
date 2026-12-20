@@ -193,3 +193,8 @@ h2 small{font-size:.6em;color:#8a7a7e;font-weight:400}
 @media(max-width:640px){.wl-compact{columns:1}}
 /* Accessibility pass 12 Dec 2026: hub card titles are h2 (no skipped heading levels) but look like card h3s */
 .card h2.ch{font-size:24px;line-height:1.15;margin:0 0 4px;padding:0;border:0}
+
+.th{margin:18px 0 8px;padding:14px 16px;border:1px solid var(--chip);border-radius:14px}
+.th h2{margin-top:0}
+.thg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:8px 0 4px}
+.thg img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:10px;background:var(--chip)}
