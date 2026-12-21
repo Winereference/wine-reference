@@ -435,7 +435,10 @@ ${[['History',dd.h],['Ageing and label terms',dd.ag],['Styles',dd.sy],['Rules an
 <h2>Producers</h2><ul class="list">${x.p.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>
 ${bs.length?`<h2>Bottles to try</h2><div class="grid">${bs.map(b=>`<div class="card"><div class="meta">${esc(b.t)} · ${esc(b.c)}</div><h3>${esc(b.p)} ${esc(b.w)}</h3><p>${esc(b.n)}</p>${b.a||b.ag?`<p>${b.a?`<b>Strength:</b> ${esc(b.a)}`:''}${b.a&&b.ag?' · ':''}${b.ag?`<b>Age and cask:</b> ${esc(b.ag)}`:''}</p>`:''}${b.x?`<p>${esc(b.x)}</p>`:''}${b.dr?`<p><b>Serve:</b> ${esc(b.dr)}</p>`:''}</div>`).join('')}</div>`:''}
 ${CK.filter(c=>c.r==x.n).length?`<h2>Cocktails to make</h2><div class="chips">${CK.filter(c=>c.r==x.n).map(c=>`<a class="chip" href="${up}cocktails/${slug(c.n)}/">${esc(c.n)}</a>`).join('')}</div>`:''}
-${x.wr&&RS[x.wr]?`<p>Also a wine region: <a href="${up}regions/${RS[x.wr]}/">${esc(x.wr)} wine guide</a>.</p>`:''}
+${(()=>{// SEO Mon 21 Dec 2026: stories that name this spirit region (singular or plural form, e.g. Highland/Highlands), newest first
+  const nm=xn.replace(/[.*+?^${}()|[\]\\]/g,'\\$&').replace(/s$/,'s?'),re=new RegExp('(?<![\\p{L}])'+nm+'(?![\\p{L}])','u');
+  const st=STv.filter(y=>re.test(y.t+' '+y.s+' '+(y.b||[]).join(' '))).sort((a,b)=>b.d.localeCompare(a.d)).slice(0,4);
+  return st.length?`<h2>Stories that mention ${esc(xn)}</h2>${storyChips(st,up)}\n`:''})()}${x.wr&&RS[x.wr]?`<p>Also a wine region: <a href="${up}regions/${RS[x.wr]}/">${esc(x.wr)} wine guide</a>.</p>`:''}
 ${same.length?`<h2>More ${esc(x.t.toLowerCase())} regions</h2><div class="chips">${same.map(y=>`<a class="chip" href="${up}spirits/${slug(y.n)}/">${esc(y.n)}</a>`).join('')}</div>`:''}
 <p><a class="btn" href="${up}#spirits">Explore all spirits in the interactive guide</a></p>`;
     pages.push([rel,page({rel,title,desc,keywords:kw,h1:`${x.n}: ${x.s}`,crumbs:[['Spirits','spirits/'],[x.n,rel]],body,img:ph?'img/p/'+ph[0]:null,imgAlt:ph?(ph[3]||x.n):null,jsonld:{"@type":"Article","headline":`${x.s} from ${x.n}`,"description":desc,"author":{"@type":"Person","name":"Diego Muntoni"},"mainEntityOfPage":SITE+rel}})]);
@@ -573,7 +576,10 @@ ${more.length?`<h2>More wines from ${esc(w.r)}</h2>${wineList(more,up)}`:''}
     const gs=uniq((x.g||[]).map(y=>gfind(y)).filter(Boolean));
     const findW=b=>WL.find(w=>w.p.toLowerCase()==String(b[0]).toLowerCase()&&w.w.toLowerCase()==String(b[1]).toLowerCase());
     const bottles=(x.b||[]).map(b=>{const w=findW(b);return `<li>${w?wlink(w,up):`<b>${esc(b[0])}</b> ${esc(b[1])}`}${b[2]?` <span class="muted">(${esc(b[2])})</span>`:''}</li>`}).join('');
-    const lib=WL.filter(w=>gfood(w.g||[]).some(y=>gs.includes(y))).filter(w=>!(x.b||[]).some(b=>findW(b)===w)).slice(0,4);
+    // SEO Mon 21 Dec 2026: Library wines whose own food notes name this dish come first (newest first, max 4), then wines of the recommended grapes
+    const dre=new RegExp('(?<![\\p{L}])'+String(x.d).replace(/[.*+?^${}()|[\]\\]/g,'\\$&').replace(/(\p{L})$/u,'$1(?:e?s)?')+'(?![\\p{L}])','iu');
+    const inB=w=>(x.b||[]).some(b=>findW(b)===w),libF=WL.filter(w=>!inB(w)&&dre.test(String(w.f||''))).reverse().slice(0,4);
+    const lib=[...libF,...WL.filter(w=>!inB(w)&&!libF.includes(w)&&gfood(w.g||[]).some(y=>gs.includes(y))).slice(0,Math.max(2,4-libF.length))];
     const sameCat=(DP||[]).filter(y=>y!==x&&y.c==x.c).slice(0,12);
     const gnames=(x.g||[]).map(y=>y.trim());
     const tc=String(x.d).replace(/(^|[\s(-])([a-zà-ÿ])/g,(m,a,b)=>a+b.toUpperCase()).replace(/\b(And|With|Of|In|On|The|A|Au|Al|Alla|à|La|Le|De|Di)\b/g,(m,w,o)=>o?w.toLowerCase():w);const title=TT(`What Wine Goes With ${tc}? Best Pairings`,`What Wine Goes With ${tc}?`,`Wine With ${tc}: Best Pairings`,`Wine With ${tc}`,`${tc}: Wine Pairing`,tc);
