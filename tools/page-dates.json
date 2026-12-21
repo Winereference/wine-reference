@@ -1,7 +1,7 @@
 {
 "about/": [
-"02e952ca8844fa36",
-"2026-12-20",
+"b23c491234876aed",
+"2026-12-21",
 "2026-11-20"
 ],
 "burns-night-wine-whisky/": [
@@ -560,13 +560,13 @@
 "2026-12-05"
 ],
 "english-wine/": [
-"8696fdfb40528580",
-"2026-12-19",
+"abeaf85b8411bef6",
+"2026-12-21",
 "2026-11-29"
 ],
 "food-pairing/": [
-"28c2e54997c4059b",
-"2026-12-20",
+"c21d6410f1f11fd1",
+"2026-12-21",
 "2026-11-07"
 ],
 "food-pairing/aligot/": [
@@ -1624,6 +1624,11 @@
 "2026-12-20",
 "2026-12-09"
 ],
+"food-pairing/roast-pheasant/": [
+"50239f58e1f32dc3",
+"2026-12-21",
+"2026-12-21"
+],
 "food-pairing/roast-potatoes/": [
 "c8e688e818c66bdf",
 "2026-12-20",
@@ -2545,8 +2550,8 @@
 "2026-11-07"
 ],
 "grapes/madeleine-angevine/": [
-"1993b954caea80b7",
-"2026-12-19",
+"991a2edc15117a96",
+"2026-12-21",
 "2026-11-29"
 ],
 "grapes/malagousia/": [
@@ -3940,8 +3945,8 @@
 "2026-11-07"
 ],
 "regions/martinborough/": [
-"0a156762a7be2a88",
-"2026-12-19",
+"55bc0c7ade28481a",
+"2026-12-21",
 "2026-11-10"
 ],
 "regions/maule-valley/": [
@@ -4015,8 +4020,8 @@
 "2026-11-07"
 ],
 "regions/mudgee/": [
-"7399e6fb7844dba3",
-"2026-12-19",
+"ca6af9c28e4651f7",
+"2026-12-21",
 "2026-12-13"
 ],
 "regions/nagambie-lakes/": [
@@ -5220,13 +5225,13 @@
 "2026-11-30"
 ],
 "wine-library/ata-rangi-mccrone-vineyard-pinot-noir/": [
-"a34f197a8646e6cf",
-"2026-12-20",
+"3f74191568fdf324",
+"2026-12-21",
 "2026-11-08"
 ],
 "wine-library/ata-rangi-pinot-noir/": [
-"6e8f0799b3ebf848",
-"2026-12-20",
+"460768c4c8d98ee0",
+"2026-12-21",
 "2026-11-08"
 ],
 "wine-library/ayala-blanc-de-blancs/": [
@@ -6355,8 +6360,8 @@
 "2026-11-17"
 ],
 "wine-library/craggy-range-martinborough-pinot-noir/": [
-"44a4967ea1873ede",
-"2026-12-20",
+"9d54b9e34acfff70",
+"2026-12-21",
 "2026-11-08"
 ],
 "wine-library/craggy-range-sophia/": [
@@ -7290,8 +7295,8 @@
 "2026-11-08"
 ],
 "wine-library/escarpment-martinborough-pinot-noir/": [
-"0914d461c98c7a70",
-"2026-12-20",
+"0a4539bfa0a7cef0",
+"2026-12-21",
 "2026-11-25"
 ],
 "wine-library/esporao-colheita-organic-red/": [

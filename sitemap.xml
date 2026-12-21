@@ -374,7 +374,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/about/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/candlelit-dinner-table-wine-glasses.webp</image:loc></image:image>
@@ -468,14 +468,14 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/english-wine/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/seven-sisters-chalk-cliffs-sunset-sussex-england-1600.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2566,6 +2566,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://thewinereference.co.uk/food-pairing/roast-pheasant/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://thewinereference.co.uk/food-pairing/roast-potatoes/</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
@@ -3789,9 +3795,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/madeleine-angevine/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/madeleine-angevine-grape-angers-castle-ramparts-france.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/malagousia/</loc>
@@ -5660,9 +5667,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/martinborough/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/martinborough-wine-bottles-cellar-shelf-new-zealand.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/maule-valley/</loc>
@@ -5760,9 +5768,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/mudgee/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/mudgee-eurunderee-lake-autumn-poplars-australia.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/nagambie-lakes/</loc>
@@ -7363,15 +7372,17 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/ata-rangi-mccrone-vineyard-pinot-noir/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/martinborough-wine-bottles-cellar-shelf-new-zealand.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/ata-rangi-pinot-noir/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/martinborough-wine-bottles-cellar-shelf-new-zealand.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/ayala-blanc-de-blancs/</loc>
@@ -8928,9 +8939,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/craggy-range-martinborough-pinot-noir/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/martinborough-wine-bottles-cellar-shelf-new-zealand.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/craggy-range-sophia/</loc>
@@ -10231,9 +10243,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/escarpment-martinborough-pinot-noir/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/martinborough-wine-bottles-cellar-shelf-new-zealand.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/esporao-colheita-organic-red/</loc>
