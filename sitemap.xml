@@ -860,9 +860,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/hot-toddy/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/c/hot-toddy-glass-mug-cinnamon-stick.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/hurricane/</loc>
@@ -1952,9 +1953,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/honey-roast-parsnips/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/d/honey-roast-parsnips-cast-iron-pan-herbs.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/hungarian-goulash/</loc>
