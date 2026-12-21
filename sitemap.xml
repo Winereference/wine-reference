@@ -2,10 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://thewinereference.co.uk/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/og-wine-reference-douro-vineyards.jpg</image:loc><image:title>The Wine Reference</image:title></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/martinborough-wine-bottles-cellar-shelf-new-zealand.webp</image:loc><image:title>Martinborough</image:title><image:caption>Ata Rangi Riesling and Sauvignon Blanc bottles labelled Martinborough on a shelf, New Zealand</image:caption></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/mudgee-eurunderee-lake-autumn-poplars-australia.webp</image:loc><image:title>Mudgee</image:title><image:caption>Autumn poplars reflected in a still lake at Eurunderee near Mudgee, Australia</image:caption></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/madeleine-angevine-grape-angers-castle-ramparts-france.webp</image:loc><image:title>Madeleine Angevine</image:title><image:caption>View from Angers Castle ramparts over the Loire city where Madeleine Angevine was bred, France</image:caption></image:image>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/santa-ynez-valley-solvang-danish-windmill-california-usa.webp</image:loc><image:title>Santa Ynez Valley</image:title><image:caption>Danish-style windmill and half-timbered shops in Solvang, Santa Ynez Valley, California, USA</image:caption></image:image>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/canberra-district-lake-burley-griffin-hills-australia.webp</image:loc><image:title>Canberra District</image:title><image:caption>View over Canberra and Lake Burley Griffin to distant hills, Canberra District, Australia</image:caption></image:image>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/schonburger-grape-schonburg-castle-oberwesel-germany.webp</image:loc><image:title>Schönburger</image:title><image:caption>Schönburg Castle above Oberwesel, Germany, which gave the Schönburger grape its name</image:caption></image:image>
