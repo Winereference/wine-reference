@@ -2,10 +2,12 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://thewinereference.co.uk/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/og-wine-reference-douro-vineyards.jpg</image:loc><image:title>The Wine Reference</image:title></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/bairrada-bussaco-palace-neo-manueline-tower-portugal.webp</image:loc><image:title>Bairrada</image:title><image:caption>Ornate neo-Manueline tower of the Bussaco Palace near Luso, Bairrada, Portugal</image:caption></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/robertson-railway-scrubland-mountains-south-africa.webp</image:loc><image:title>Robertson</image:title><image:caption>Railway line through dry scrubland toward mountains near Robertson, South Africa</image:caption></image:image>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/martinborough-wine-bottles-cellar-shelf-new-zealand.webp</image:loc><image:title>Martinborough</image:title><image:caption>Ata Rangi Riesling and Sauvignon Blanc bottles labelled Martinborough on a shelf, New Zealand</image:caption></image:image>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/mudgee-eurunderee-lake-autumn-poplars-australia.webp</image:loc><image:title>Mudgee</image:title><image:caption>Autumn poplars reflected in a still lake at Eurunderee near Mudgee, Australia</image:caption></image:image>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/madeleine-angevine-grape-angers-castle-ramparts-france.webp</image:loc><image:title>Madeleine Angevine</image:title><image:caption>View from Angers Castle ramparts over the Loire city where Madeleine Angevine was bred, France</image:caption></image:image>
