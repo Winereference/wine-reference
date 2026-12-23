@@ -23,7 +23,7 @@ const amp=m=>m.replace(/ and /g,' & ');
 const TT=(...c)=>{c=c.filter(Boolean).map(m=>String(m).replace(/\s+/g,' ').trim());for(const m0 of c)for(const m of uniq([m0,amp(m0)]))if(m.length<=TMAX)return m.length+BRAND.length<=TMAX?m+BRAND:m;return cut(amp(c[c.length-1]),TMAX)};
 // Free-text titles (stories, guides, newsletters): the full title, else the part before the colon or dash.
 // When neither fits, the title stops before a connecting word (", in, and, under…) instead of ending with "…".
-const tstop=m=>{m=amp(String(m).replace(/\s*\([^)]*\)$/,''));if(m.length<=TMAX)return m;let b='';for(const x of m.matchAll(/, | – |: | (?=(?:&|in|under|for|from|with|at|on|that|which|who|became|becomes) )/g)){if(x.index<=TMAX&&x.index>=25)b=m.slice(0,x.index)}return b||null};
+const tstop=m=>{m=amp(String(m).replace(/\s*\([^)]*\)$/,''));if(m.length<=TMAX)return m;let b='';for(const x of m.matchAll(/, | – |: | (?=(?:&|in|under|for|from|with|at|on|that|which|who|became|becomes) )/gi)){if(x.index<=TMAX&&x.index>=25&&!/ & (?:\S+ )?\S+$/.test(m.slice(0,x.index)))b=m.slice(0,x.index)}return b||null};
 const T=m=>{const h=String(m).split(/: | – | — /)[0];return TT(m,h.length>=20?h:null,tstop(m),m)};
 // "a, b and c"
 const AND=a=>a.length>1?a.slice(0,-1).join(', ')+' and '+a[a.length-1]:String(a[0]||'');
@@ -34,18 +34,22 @@ const AND=a=>a.length>1?a.slice(0,-1).join(', ')+' and '+a[a.length-1]:String(a[
 const DMAX=158;
 const sen=x=>{x=String(x||'').replace(/\s+/g,' ').trim();return !x||/[.!?…]$/.test(x)?x:x+'.'};
 const splitS=x=>String(x||'').replace(/\s+/g,' ').trim().split(/(?<=[.!?])\s+(?=[A-Z"“‘(])/).filter(Boolean);
-const CLB=/; |: | [–—] |, (?=(?:and(?! an? )|while|which|whose|where|who|so|but|with|from|known|home|famous|best known|set|settled|including|plus) )| (?=(?:whose|which|where|with|while|known for|famous for|such as) )/g;
-const clause=(s,n)=>{s=String(s).replace(/\s+/g,' ').trim();let b='';
-  for(const x of s.matchAll(CLB)){const a=s.slice(0,x.index).replace(/[,;:]$/,'');if(a.length>n-1)break;if(a.length<45)continue;
+const CLB=/; |: | [–—] |, (?=(?:and(?! an? )|while|which|whose|where|who|so|but|with|from|known|home|famous|best known|set|settled|including|plus) )| (?=(?:whose|which|where|with|while|known for|famous for|such as) )|, (?=(?:[a-z]+ed|split|set|built|grown|made|run|spread|cut|led) (?:in|into|by|from|on|at|across|between|over|under|along|around|with|to|as) )/g;
+const clause=(s,n,min=45)=>{s=String(s).replace(/\s+/g,' ').trim();let b='';
+  for(const x of s.matchAll(CLB)){const a=s.slice(0,x.index).replace(/[,;:]$/,'');if(a.length>n-1)break;if(a.length<min)continue;
     const q=a.replace(/\([^()]*\)|“[^”]*”|"[^"]*"/g,'');if(/[()“”"]/.test(q))continue; // inside a bracket or quotation
     if(/ (?:and|or|but|than|that|as|is|are|was|were|not|even|only|best|drunk)$/i.test(a)||/\b(?:how|why|what|when|whether|not only|between|both) [^,;:]{0,30}$/i.test(a))continue; // unfinished thought
-    if(/^ with/.test(s.slice(x.index))&&/(?:ed|ing|en|along|begins?|starts?|goes?|well|works?)$/i.test(a))continue; // "paired with", "goes with"
+    if(/^ with/.test(s.slice(x.index))&&/(?:ed|ing|en|along|begins?|starts?|goes?|well|works?|pairs?|match(?:es)?|suits?|chimes?|partners?|sits?|copes?|stands? up)$/i.test(a))continue; // "paired with", "goes with"
     b=a}
   return b?b+'.':null};
 const DS=(...parts)=>{let out='';for(const p of parts){const alts=(Array.isArray(p)?p:[p]).map(sen).filter(Boolean);if(!alts.length)continue;
   let done=false;for(const a of alts){const n=out?out+' '+a:a;if(n.length<=DMAX){out=n;done=true;break}}
-  if(!done&&out.length<100){const c=clause(alts[out?0:alts.length-1],DMAX-(out?out.length+1:0));if(c){out=out?out+' '+c:c;continue}
-    out=out?out+' '+cut(alts[0],DMAX-out.length-1):cut(alts[alts.length-1],DMAX);break}}
+  if(done)continue;
+  // A part that doesn't fit ends at a clause if one fits; once the description is long enough (70+) it is
+  // otherwise left out, so it never stops mid-phrase. Only a still-short description is cut with "…".
+  const c=clause(alts[out?0:alts.length-1],DMAX-(out?out.length+1:0),out?25:45);if(c){out=out?out+' '+c:c;continue}
+  if(out.length>=70)continue;
+  out=out?out+' '+cut(alts[0],DMAX-out.length-1):cut(alts[alts.length-1],DMAX);break}
   return out};
 const an=w=>/^[AEIOU]/i.test(w)?'an':'a';
 
@@ -387,7 +391,7 @@ ${types.map(t=>`<h2>${esc(t)} ${t=='Red'||t=='White'?'grapes':'styles'} (${by(t)
     const nc=n.toLowerCase().includes(c.toLowerCase())?n:`${n}, ${c}`;
     const title=TT(`${n} Wine Region${nc===n?'':', '+c}: Grapes, Producers & Wines`,`${n} Wine Region${nc===n?'':', '+c}: Grapes & Producers`,`${n} Wine Region: Grapes, Producers & Wines`,`${nc}: Wine Region Guide`,`${n} Wine Region Guide`,`${n} Wine Region`,n);
     const grl=String(gr||'').split(',').map(x=>x.trim()).filter(Boolean);
-    const desc=DS(`${nc}: ${String(ds).replace(/\.$/,'')}`,grl.length?[grl.length>1?`Key grapes: ${AND(grl)}`:'',grl.length>1?`Key grapes: ${AND(grl.slice(0,3))}`:'',`Key grape: ${grl[0]}`]:'',prod.length?[`Top producers include ${prod.slice(0,3).join(', ')}`,`Producers include ${prod[0]}`]:'',['A sommelier\'s guide to the region','Wines to try']);
+    const desc=DS(`${nc}: ${String(ds).replace(/\.$/,'').replace(/^(?:A|An|The) /,m=>m.toLowerCase())}`,grl.length?[grl.length>1?`Key grapes: ${AND(grl)}`:'',grl.length>1?`Key grapes: ${AND(grl.slice(0,3))}`:'',`Key grape: ${grl[0]}`]:'',prod.length?[`Top producers include ${prod.slice(0,3).join(', ')}`,`Producers include ${prod[0]}`]:'',['A sommelier\'s guide to the region','Wines to try']);
     const EDL=Ed[n]?linkStory([0,1,2].map(i=>Ed[n][i]||''),up,rel,{gmax:5}).html:[];
     const body=`${photo(n,up)}<p class="meta">${esc(c)} · ${esc(cont)}</p><p class="lead">${esc(ds)}.</p>
 ${CI&&CI[c]?`<p class="muted">${esc(CI[c])}</p>`:''}
