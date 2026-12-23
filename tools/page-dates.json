@@ -1,7 +1,7 @@
 {
 "about/": [
-"92f9e57f0258069e",
-"2026-12-22",
+"52388680233a9a27",
+"2026-12-23",
 "2026-11-20"
 ],
 "burns-night-wine-whisky/": [
@@ -565,8 +565,8 @@
 "2026-12-05"
 ],
 "english-wine/": [
-"a585d939a71bb4aa",
-"2026-12-22",
+"21f50eeef7fd71bb",
+"2026-12-23",
 "2026-11-29"
 ],
 "food-pairing/": [
@@ -1060,8 +1060,8 @@
 "2026-11-19"
 ],
 "food-pairing/fish-pie/": [
-"eca24ebc58ac7337",
-"2026-12-22",
+"753a2cd78926b145",
+"2026-12-23",
 "2026-11-19"
 ],
 "food-pairing/fish-tacos/": [
@@ -1160,7 +1160,7 @@
 "2026-12-06"
 ],
 "food-pairing/hungarian-goulash/": [
-"997db69f2d45221f",
+"5c2317515d56c5b8",
 "2026-12-23",
 "2026-11-19"
 ],
@@ -1665,8 +1665,8 @@
 "2026-11-19"
 ],
 "food-pairing/salmon/": [
-"6b37afc5a81a831c",
-"2026-12-22",
+"90f998fee83d052d",
+"2026-12-23",
 "2026-11-19"
 ],
 "food-pairing/salt-and-pepper-squid/": [
@@ -1745,8 +1745,8 @@
 "2026-12-14"
 ],
 "food-pairing/smoked-salmon-blinis/": [
-"66f8891efdd07c93",
-"2026-12-22",
+"b7011727878db47d",
+"2026-12-23",
 "2026-11-19"
 ],
 "food-pairing/sole-meuniere/": [
@@ -2210,8 +2210,8 @@
 "2026-11-07"
 ],
 "grapes/chardonnay/": [
-"edd9ef85474505bc",
-"2026-12-19",
+"29ce0302b77576b0",
+"2026-12-23",
 "2026-11-07"
 ],
 "grapes/chasselas/": [
@@ -2835,8 +2835,8 @@
 "2026-11-07"
 ],
 "grapes/pinot-meunier/": [
-"97abd81be71725de",
-"2026-12-19",
+"89115d004cec466c",
+"2026-12-23",
 "2026-11-07"
 ],
 "grapes/pinot-noir-precoce/": [
@@ -2845,8 +2845,8 @@
 "2026-11-29"
 ],
 "grapes/pinot-noir/": [
-"c453cb246a9449c9",
-"2026-12-19",
+"f06a64f3a47fc097",
+"2026-12-23",
 "2026-11-07"
 ],
 "grapes/pinotage/": [
@@ -3050,8 +3050,8 @@
 "2026-11-12"
 ],
 "grapes/seyval-blanc/": [
-"406a87838b9fcbee",
-"2026-12-19",
+"874f8722c4a462c7",
+"2026-12-23",
 "2026-11-13"
 ],
 "grapes/siegerrebe/": [
@@ -3730,8 +3730,8 @@
 "2026-12-08"
 ],
 "regions/hampshire/": [
-"f94cec65bda4afda",
-"2026-12-19",
+"098aabe383144566",
+"2026-12-23",
 "2026-11-08"
 ],
 "regions/hawkes-bay/": [
@@ -4525,8 +4525,8 @@
 "2026-12-13"
 ],
 "regions/wales/": [
-"533165b734c6efbe",
-"2026-12-19",
+"f3a78fbb0e1fce0e",
+"2026-12-23",
 "2026-11-29"
 ],
 "regions/washington-state/": [
@@ -5020,8 +5020,8 @@
 "2026-12-13"
 ],
 "wine-library/": [
-"7aa7634b11d2c71b",
-"2026-12-19",
+"4a260701684aae5f",
+"2026-12-23",
 "2026-11-07"
 ],
 "wine-library/a-a-badenhorst-kalmoesfontein-white/": [
@@ -5680,13 +5680,13 @@
 "2026-11-15"
 ],
 "wine-library/breaky-bottom-cuvee-brian-james-seyval-blanc/": [
-"8a274be1ae04df1c",
-"2026-12-20",
+"1fe6a3625b7b7347",
+"2026-12-23",
 "2026-12-08"
 ],
 "wine-library/breaky-bottom-cuvee-minnie-charlotte-seyval-blanc/": [
-"56e76e9ef2abde31",
-"2026-12-20",
+"e723539c2c7fd246",
+"2026-12-23",
 "2026-12-04"
 ],
 "wine-library/breaky-bottom-cuvee-noella-blanc-de-noirs/": [
@@ -6308,6 +6308,11 @@
 "1bbbb51a0bc8cb72",
 "2026-12-20",
 "2026-11-08"
+],
+"wine-library/coates-and-seely-brut-reserve-nv/": [
+"99371d718310b3b3",
+"2026-12-23",
+"2026-12-23"
 ],
 "wine-library/coates-and-seely-rose-nv/": [
 "c2345e8073adaca7",
@@ -9248,6 +9253,11 @@
 "93d0e1c0d1a43afe",
 "2026-12-20",
 "2026-11-08"
+],
+"wine-library/velfrey-vineyard-naturiol/": [
+"3ce7843a65b99a22",
+"2026-12-23",
+"2026-12-23"
 ],
 "wine-library/velfrey-vineyard-vintage-welsh-sparkling-wine/": [
 "c9c537332f0d47dd",
