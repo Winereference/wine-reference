@@ -80,6 +80,10 @@ const LINKX={fn:null};
 const TH=(o,up)=>{const t=o&&o.th;if(!t||!t.h||!Array.isArray(t.p))return '';const ims=Array.isArray(t.im)?t.im:[];
   const dt=t.dt?new Date(t.dt+'T12:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'}):'';
   return `<section class="th"><h2>${esc(t.h)}</h2><p class="muted">By Diego Muntoni${dt?` · ${esc(dt)}`:''}</p>${ims.length?`<div class="thg">${ims.map(a=>`<img src="${up}img/h/${esc(a[0])}.webp" srcset="${up}img/h/${esc(a[0])}-sm.webp 450w, ${up}img/h/${esc(a[0])}.webp 900w" sizes="(max-width:760px) 50vw, 360px" alt="${esc(a[1])}" width="900" height="1200" loading="lazy" decoding="async">`).join('')}</div><p class="credit">Photos: Diego Muntoni, The Wine Reference</p>`:''}${t.p.map(p=>`<p>${esc(p)}</p>`).join('')}${Array.isArray(t.to)?`<p><a href="${up}${esc(t.to[0])}">${esc(t.to[1])} →</a></p>`:''}</section>`};
+// Deeper region and grape sections (23 Dec 2026): data/region-xs.json and data/grape-xs.json map a region or grape
+// name to [[heading, paragraph], ...]. Kept out of index.html so the home page stays light.
+const RXS=(()=>{try{return JSON.parse(fs.readFileSync(path.join(ROOT,'data','region-xs.json'),'utf8'))}catch(e){return {}}})();
+const GXS=(()=>{try{return JSON.parse(fs.readFileSync(path.join(ROOT,'data','grape-xs.json'),'utf8'))}catch(e){return {}}})();
 const XS=(o,up,self)=>{if(!(o&&Array.isArray(o.xs)))return '';const xs=o.xs.filter(a=>Array.isArray(a)&&a[0]&&a[1]);if(!xs.length)return '';
   const ps=LINKX.fn&&up?LINKX.fn(xs.map(a=>a[1]),up,self):xs.map(a=>esc(a[1]));return xs.map((a,i)=>`<h2>${esc(a[0])}</h2><p>${ps[i]}</p>`).join('\n')};
 // AdSense / quality (28 Nov 2026): item pages with under 250 words of their own text are kept out of Google
@@ -354,6 +358,7 @@ ${XM.courses.map(c=>{const xs=items.filter(it=>it[0]==c);return xs.length?`<h2>$
 ${GW[n]?`<div class="wsc gsc in" style="--sc:${GW[n].sc}"><div class="gtop">${GW[n].bottle}<div class="wsi">${GW[n].body}</div></div></div>`:''}
 <div class="facts">${GW[n]?'':`<div><b>Style</b>${esc(t)}</div><div><b>Body</b>${'●'.repeat(body)}${'○'.repeat(5-body)} (${body}/5)</div><div><b>Flavours</b>${esc(fl)}</div>`}<div><b>Key regions</b>${esc(rg)}</div>${pair?`<div><b>Food pairing</b>${esc(pair)}</div>`:''}</div>
 ${(()=>{const lh=linkStory(sec.map(x=>x[1]),up,rel,{gmax:5}).html;return sec.map((x,i)=>`<h2>${esc(x[0])}</h2><p>${lh[i]}</p>`).join('\n')})()}
+${(()=>{const xs=(GXS[n]||[]).filter(a=>Array.isArray(a)&&a[0]&&a[1]);if(!xs.length)return '';const lh=linkStory(xs.map(a=>a[1]),up,rel,{gmax:5}).html;return xs.map((a,i)=>`<h2>${esc(a[0])}</h2><p>${lh[i]}</p>`).join('\n')})()}
 ${regs.length?`<h2>Wine regions for ${esc(n)}</h2><div class="chips">${regs.map(r=>`<a class="chip" href="${up}regions/${RS[r[0]]}/">${esc(r[0])}</a>`).join('')}</div>`:''}
 ${ws.length?`<h2>${esc(n)} wines to try</h2><p class="muted">Real bottles from The Wine Library.</p>${wineList(ws,up)}`:''}
 ${(()=>{const dp=dishesFor([n]).slice(0,8);return dp.length?`<h2>Food to pair with ${esc(n)}</h2>${dishList(dp,up)}`:''})()}
@@ -399,6 +404,7 @@ ${CI&&CI[c]?`<p class="muted">${esc(CI[c])}</p>`:''}
 ${Ed[n]&&Ed[n][0]?`<h2>Climate and soil</h2><p>${EDL[0]}</p>`:''}
 ${Ed[n]&&Ed[n][1]?`<h2>Key areas and appellations</h2><p>${EDL[1]}</p>`:''}
 ${Ed[n]&&Ed[n][2]?`<h2>Good to know</h2><p>${EDL[2]}</p>`:''}
+${(()=>{const xs=(RXS[n]||[]).filter(a=>Array.isArray(a)&&a[0]&&a[1]);if(!xs.length)return '';const lh=linkStory(xs.map(a=>a[1]),up,rel,{gmax:5}).html;return xs.map((a,i)=>`<h2>${esc(a[0])}</h2><p>${lh[i]}</p>`).join('\n')})()}
 ${(()=>{const gs=uniq(gr.split(',').map(x=>gfind(x)).filter(Boolean));return gs.length?`<h2>The grapes of ${esc(n)}</h2><ul class="list">${gs.map(x=>grapeLine(x,up,0,gr.split(','))).join('')}</ul>`:''})()}
 ${(()=>{const gs=new Set(gr.split(',').map(x=>gfind(x)).filter(Boolean));const mg=G.filter(g=>!gs.has(g[0])&&GREL[g[0]].regs.has(n));return mg.length?`<h2>More grapes grown in ${esc(n)}</h2><div class="chips">${mg.map(g=>`<a class="chip" href="${up}grapes/${GS[g[0]]}/">${esc(g[0])}</a>`).join('')}</div>`:''})()}
 ${prod.length?`<h2>Notable producers in ${esc(n)}</h2><ul class="list">${prod.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>`:''}
