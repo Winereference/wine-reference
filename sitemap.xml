@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://thewinereference.co.uk/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/og-wine-reference-douro-vineyards.jpg</image:loc><image:title>The Wine Reference</image:title></image:image>
@@ -375,6 +375,7 @@
     <image:image><image:loc>https://thewinereference.co.uk/img/p/waiheke-island-hillside-vineyard-rows-new-zealand.webp</image:loc><image:title>Waiheke Island</image:title><image:caption>Rows of netted vines on a hillside vineyard on Waiheke Island, New Zealand</image:caption></image:image>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/thermenregion-vineyards-gumpoldskirchen-aerial-austria.webp</image:loc><image:title>Thermenregion</image:title><image:caption>Aerial view of vineyards around Gumpoldskirchen below the Anninger hill, Thermenregion, Austria</image:caption></image:image>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/weinviertel-wine-press-house-lower-austria.webp</image:loc><image:title>Weinviertel</image:title><image:caption>Old whitewashed brick wine press house and wooden barn in the Weinviertel, Lower Austria</image:caption></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/findling-mosel-vineyard-thurant-castle-alken-germany.webp</image:loc><image:title>Findling</image:title><image:caption>Steep Mosel vineyards below Thurant Castle at Alken, Findling's home region in Germany</image:caption></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/about/</loc>
