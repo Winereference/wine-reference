@@ -8,6 +8,7 @@ What it does to the published copy of index.html:
    still run one after another in the original order. The page therefore shows its content straight away
    instead of waiting for all the data.
 2. The home "Wine of the Day" card is filled immediately from a few days of picks inlined into the page.
+3. Video posters outside the hero load only when their video is near the screen (data-poster).
 Small inline scripts before the first large one (and all <head> scripts: consent, analytics, AdSense) stay as
 they are.
 Usage: python3 tools/optimize_site.py <src_dir> <out_dir>"""
@@ -120,6 +121,28 @@ if _last > 0:
         '["home","back"].forEach(function(i){var x=document.getElementById(i);if(x)x.classList.toggle("off",i=="home")});'
         'var hd=document.querySelector("header.hero");if(hd)hd.classList.add("off")})()</script>') + body[_last:]
 
+# Video posters (the trip clips in the About/Trips view, 40–240 KB each) are fetched by the browser as soon as the
+# page loads, even while their section is hidden, and compete with the hero photo on phones. In the published copy
+# they become data-poster and a tiny script sets each poster when its video comes within ~1.5 screens. Videos in
+# the header hero keep their poster. The repo keeps poster= (the About page generator and the daily tasks use it).
+_hero = re.search(r'<header class="hero".*?</header>', body, re.S)
+_hs, _he = (_hero.start(), _hero.end()) if _hero else (-1, -1)
+POSTERS = 0
+def _poster(m):
+    global POSTERS
+    if _hs <= m.start() < _he or 'class="clip' not in m.group(0):
+        return m.group(0)
+    POSTERS += 1
+    return m.group(0).replace(' poster="', ' data-poster="', 1)
+body = re.sub(r'<video\b[^>]*\sposter="[^"]*"[^>]*>', _poster, body)
+if POSTERS:
+    k = body.rfind('</body>')
+    body = body[:k] + ('<script>(function(){var v=[].slice.call(document.querySelectorAll("video[data-poster]"));'
+        'function p(x){if(x.dataset.poster){x.poster=x.dataset.poster;x.removeAttribute("data-poster")}}'
+        'if(!("IntersectionObserver" in window)){v.forEach(p);return}'
+        'var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){p(e.target);io.unobserve(e.target)}})},{rootMargin:"1200px 0px"});'
+        'v.forEach(function(x){io.observe(x)})})()</script>') + body[k:]
+
 # Fill the home "This week" story card in the HTML, so it shows before the data scripts load.
 mst = re.search(r'const ST=\[\n(.*?)\n\];', s, re.S)
 if mst and 'id="storyh"' in body:
@@ -186,3 +209,4 @@ open(p, 'w', encoding='utf-8').write(s)
 print(f'index.html: {len(s.encode())//1024} KB; {len(files)} scripts moved to assets/js ({moved//1024} KB)')
 print('JSON.parse blocks:', ', '.join(f'{n} {k//1024}KB' for n,k in JSON_CONVERTED))
 print('Data files:', sum(1 for f in files if '/data-' in f))
+print('Video posters deferred:', POSTERS)
