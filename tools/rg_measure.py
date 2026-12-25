@@ -6,11 +6,11 @@ import os
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sel=json.load(open(os.path.join(ROOT,'tools','rg-queue.json')))
 if len(sys.argv)>2 and sys.argv[1]=='--next':
-    done=set()
-    for fn in ('grape-xs.json','region-xs.json'):
-        try: done|=set(json.load(open(os.path.join(ROOT,'data',fn))))
-        except Exception: pass
-    todo=[x for x in sel if x[3] not in done]
+    done={}
+    for d,fn in (('grapes','grape-xs.json'),('regions','region-xs.json')):
+        try: done[d]=set(json.load(open(os.path.join(ROOT,'data',fn))))
+        except Exception: done[d]=set()
+    todo=[x for x in sel if x[3] not in done.get(x[1],set())]
     print(len(todo),'pages left')
     for x in todo[:int(sys.argv[2])]: print(x)
     sys.exit()
