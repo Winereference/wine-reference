@@ -60,12 +60,12 @@
 "2026-11-12"
 ],
 "cocktails/adonis/": [
-"27217d0bc72ecc2a",
+"9537e46cee54b40a",
 "2026-12-25",
 "2026-11-21"
 ],
 "cocktails/americano/": [
-"3fcd9cff6c1e2f64",
+"cb435b80d138c762",
 "2026-12-25",
 "2026-11-12"
 ],
@@ -75,7 +75,7 @@
 "2026-12-10"
 ],
 "cocktails/aperol-spritz/": [
-"de43482959e85856",
+"26b194a347060db7",
 "2026-12-25",
 "2026-11-12"
 ],
@@ -95,7 +95,7 @@
 "2026-11-20"
 ],
 "cocktails/bellini/": [
-"94395633f28d8e5d",
+"cd0db156e218547c",
 "2026-12-25",
 "2026-11-12"
 ],
@@ -160,7 +160,7 @@
 "2026-11-12"
 ],
 "cocktails/champagne-cocktail/": [
-"8d440341b1c24926",
+"e2695cb1006f623a",
 "2026-12-25",
 "2026-11-12"
 ],
@@ -225,7 +225,7 @@
 "2026-11-12"
 ],
 "cocktails/garibaldi/": [
-"0ba7e640815dc47c",
+"a3b749b9e04744e0",
 "2026-12-25",
 "2026-12-08"
 ],
@@ -310,7 +310,7 @@
 "2026-11-21"
 ],
 "cocktails/kir-royale/": [
-"b4c54dea5cc1fa02",
+"38710131c912478b",
 "2026-12-25",
 "2026-11-12"
 ],
@@ -345,7 +345,7 @@
 "2026-11-20"
 ],
 "cocktails/mimosa/": [
-"0a9e7aedbe1cfda5",
+"2301ad53b4bb020c",
 "2026-12-25",
 "2026-12-03"
 ],
@@ -460,7 +460,7 @@
 "2026-11-12"
 ],
 "cocktails/sherry-cobbler/": [
-"3e69e4584a040f22",
+"d7840a489caedc32",
 "2026-12-25",
 "2026-11-12"
 ],
@@ -4415,8 +4415,8 @@
 "2026-11-07"
 ],
 "regions/tuscany/": [
-"dcab396c545b3178",
-"2026-12-23",
+"5721c6978e8b7754",
+"2026-12-25",
 "2026-11-07"
 ],
 "regions/ucles/": [
@@ -4605,7 +4605,7 @@
 "2026-11-07"
 ],
 "spirits/campbeltown/": [
-"8aa49752554adff8",
+"426fbc1ebff68520",
 "2026-12-25",
 "2026-11-07"
 ],
@@ -4720,7 +4720,7 @@
 "2026-11-11"
 ],
 "spirits/lesbos/": [
-"9cc83e00d8564ce4",
+"bd8e8c4508b16800",
 "2026-12-25",
 "2026-11-07"
 ],
@@ -4795,7 +4795,7 @@
 "2026-11-08"
 ],
 "spirits/taiwan/": [
-"28bfdf8f689c54d3",
+"1a368af837f3833f",
 "2026-12-25",
 "2026-11-07"
 ],
@@ -5195,8 +5195,8 @@
 "2026-11-08"
 ],
 "wine-library/antinori-tignanello/": [
-"efc4f5af337b0673",
-"2026-12-20",
+"e05f0ed5f2fc698f",
+"2026-12-25",
 "2026-11-08"
 ],
 "wine-library/antoine-marie-arena-carco/": [
@@ -5340,13 +5340,13 @@
 "2026-11-08"
 ],
 "wine-library/biondi-santi-brunello-di-montalcino-riserva/": [
-"cdb1ae8b6160f06c",
-"2026-12-20",
+"a108557638db01a1",
+"2026-12-25",
 "2026-11-08"
 ],
 "wine-library/biondi-santi-brunello-di-montalcino/": [
-"6d4ff2c22afadf80",
-"2026-12-20",
+"c71416dc172902f1",
+"2026-12-25",
 "2026-11-08"
 ],
 "wine-library/black-chalk-classic/": [
@@ -5825,8 +5825,8 @@
 "2026-11-14"
 ],
 "wine-library/carpineto-chianti-classico/": [
-"512209643623204f",
-"2026-12-22",
+"72efa2b225977d97",
+"2026-12-25",
 "2026-11-08"
 ],
 "wine-library/casa-castillo-las-gravas/": [
@@ -5850,8 +5850,8 @@
 "2026-11-08"
 ],
 "wine-library/castello-dei-rampolla-sammarco/": [
-"5ae15b6383e65d93",
-"2026-12-23",
+"0930cee4d43768ba",
+"2026-12-25",
 "2026-11-08"
 ],
 "wine-library/castello-della-sala-cervaro-della-sala/": [
@@ -6280,8 +6280,8 @@
 "2026-11-08"
 ],
 "wine-library/ciacci-piccolomini-daragona-toscana-rosso/": [
-"f2fa7134c39fc6a8",
-"2026-12-20",
+"91d7c77dbf79c5bd",
+"2026-12-25",
 "2026-11-08"
 ],
 "wine-library/ciu-ciu-pecorino-offida/": [
@@ -6465,8 +6465,8 @@
 "2026-11-11"
 ],
 "wine-library/de-ladoucette-pouilly-fume/": [
-"7c51609e35272d94",
-"2026-12-20",
+"1b89dcd40f989025",
+"2026-12-25",
 "2026-11-08"
 ],
 "wine-library/de-martino-viejas-tinajas-cinsault/": [
@@ -6905,8 +6905,8 @@
 "2026-11-11"
 ],
 "wine-library/domaine-chanson-bourgogne-chardonnay/": [
-"199e11744d1c525c",
-"2026-12-22",
+"4b87baca19a60df7",
+"2026-12-25",
 "2026-11-08"
 ],
 "wine-library/domaine-chanson-chablis-1er-cru-montmains/": [
@@ -7040,8 +7040,8 @@
 "2026-11-08"
 ],
 "wine-library/domaine-hubert-brochard-sancerre-le-cul-de-beaujeu/": [
-"2637c09287a9aa01",
-"2026-12-23",
+"d219ab0033f7d9a7",
+"2026-12-25",
 "2026-11-08"
 ],
 "wine-library/domaine-huet-vouvray-le-haut-lieu-sec/": [
@@ -7395,8 +7395,8 @@
 "2026-11-08"
 ],
 "wine-library/fattoria-le-pupille-morellino-di-scansano-riserva/": [
-"113274bd01a8137f",
-"2026-12-20",
+"5cc52e3018dcf6ef",
+"2026-12-25",
 "2026-11-30"
 ],
 "wine-library/fattoria-san-lorenzo-verdicchio-dei-castelli-di-jesi-classico-superiore-campo-delle-oche/": [
@@ -7795,13 +7795,13 @@
 "2026-11-08"
 ],
 "wine-library/il-marroneto-brunello-di-montalcino/": [
-"dfbd42c3a8a06762",
-"2026-12-23",
+"1388cded5801bc78",
+"2026-12-25",
 "2026-11-30"
 ],
 "wine-library/il-marroneto-rosso-di-montalcino-ignaccio/": [
-"fe1f905e11712f0e",
-"2026-12-20",
+"a571e5c449a0bc65",
+"2026-12-25",
 "2026-11-08"
 ],
 "wine-library/inniskillin-cabernet-franc-icewine/": [
@@ -8250,8 +8250,8 @@
 "2026-11-08"
 ],
 "wine-library/mazzei-ser-lapo-chianti-classico-riserva/": [
-"1d5c673805c4a044",
-"2026-12-20",
+"a4ac4012b8c17024",
+"2026-12-25",
 "2026-11-08"
 ],
 "wine-library/meerlust-chardonnay/": [
@@ -9110,33 +9110,33 @@
 "2026-11-09"
 ],
 "wine-library/tenuta-dellornellaia-ornellaia/": [
-"26cab96758f0965f",
-"2026-12-20",
+"78f6be28ec0ba801",
+"2026-12-25",
 "2026-11-08"
 ],
 "wine-library/tenuta-dellornellaia-poggio-alle-gazze-dellornellaia/": [
-"ac3a8924cc2514c0",
-"2026-12-20",
+"ce1419c8a171b113",
+"2026-12-25",
 "2026-11-08"
 ],
 "wine-library/tenuta-luce-brunello-di-montalcino/": [
-"3ed7915d42f0bf8e",
-"2026-12-22",
+"51cecff7b50b684c",
+"2026-12-25",
 "2026-11-08"
 ],
 "wine-library/tenuta-luce-luce/": [
-"d0d0ef1baa4dea77",
-"2026-12-20",
+"f6dad9170d5b2e11",
+"2026-12-25",
 "2026-11-08"
 ],
 "wine-library/tenuta-san-guido-le-difese/": [
-"354206f4930c378b",
-"2026-12-20",
+"5ffc0c0cc8a2b44a",
+"2026-12-25",
 "2026-11-08"
 ],
 "wine-library/tenuta-san-guido-sassicaia/": [
-"32291537e60797c7",
-"2026-12-20",
+"64a653e68b653af9",
+"2026-12-25",
 "2026-11-08"
 ],
 "wine-library/terras-gauda-abadia-de-san-campio-albarino/": [
@@ -9225,8 +9225,8 @@
 "2026-11-08"
 ],
 "wine-library/tua-rita-redigaffi/": [
-"17fce12ca1caa3be",
-"2026-12-20",
+"8b292f556fffc509",
+"2026-12-25",
 "2026-11-08"
 ],
 "wine-library/two-paddocks-picnic-riesling/": [
