@@ -950,8 +950,8 @@
 "2026-12-05"
 ],
 "food-pairing/christmas-pudding/": [
-"b7c7e77801f49678",
-"2026-12-20",
+"df1a744044e68639",
+"2026-12-25",
 "2026-11-19"
 ],
 "food-pairing/cock-a-leekie-soup/": [
@@ -2345,8 +2345,8 @@
 "2026-11-07"
 ],
 "grapes/findling/": [
-"8fb5bd1a94ee6519",
-"2026-12-24",
+"f82ce34b836481e3",
+"2026-12-25",
 "2026-12-20"
 ],
 "grapes/folle-blanche/": [
@@ -2770,8 +2770,8 @@
 "2026-11-07"
 ],
 "grapes/pedro-ximenez/": [
-"b8d7d1e8c669791e",
-"2026-12-23",
+"ee5a9b19f52230f9",
+"2026-12-25",
 "2026-11-07"
 ],
 "grapes/perle/": [
@@ -3915,8 +3915,8 @@
 "2026-11-07"
 ],
 "regions/malaga/": [
-"b6ebd58f2146e79c",
-"2026-12-23",
+"4d0f3f5335fe1950",
+"2026-12-25",
 "2026-11-08"
 ],
 "regions/maldonado/": [
@@ -4010,8 +4010,8 @@
 "2026-11-21"
 ],
 "regions/montilla-moriles/": [
-"b4d134e8e7344d9f",
-"2026-12-23",
+"0a10c524fe548ec4",
+"2026-12-25",
 "2026-11-08"
 ],
 "regions/montsant/": [
@@ -4695,8 +4695,8 @@
 "2026-11-07"
 ],
 "spirits/jerez/": [
-"fe155fbb8bd670b3",
-"2026-12-22",
+"1573924645917478",
+"2026-12-25",
 "2026-11-07"
 ],
 "spirits/kagoshima/": [
@@ -4830,8 +4830,8 @@
 "2026-11-11"
 ],
 "stories/": [
-"bf956cee08da418f",
-"2026-12-22",
+"1f9aa09f93a4c2ce",
+"2026-12-25",
 "2026-11-07"
 ],
 "stories/cabernet-sauvignon-parents-dna-discovery/": [
@@ -4938,6 +4938,11 @@
 "4827c9da5168272c",
 "2026-12-19",
 "2026-11-30"
+],
+"stories/pedro-ximenez-px-sherry-christmas-pudding-in-a-glass/": [
+"943c0c94f7dda106",
+"2026-12-25",
+"2026-12-25"
 ],
 "stories/phylloxera-the-louse-that-nearly-killed-european-wine/": [
 "291e03655f98f9fb",
