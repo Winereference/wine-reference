@@ -2240,8 +2240,8 @@
 "2026-11-19"
 ],
 "grapes/cinsault/": [
-"0783a3f6319b1009",
-"2026-12-23",
+"8422c2945668dd19",
+"2026-12-26",
 "2026-11-07"
 ],
 "grapes/clairette/": [
@@ -2655,8 +2655,8 @@
 "2026-11-07"
 ],
 "grapes/mourvedre/": [
-"be04f5f1f9a4d3cf",
-"2026-12-23",
+"8680820075fc7e46",
+"2026-12-26",
 "2026-11-07"
 ],
 "grapes/mtsvane/": [
@@ -2835,8 +2835,8 @@
 "2026-11-16"
 ],
 "grapes/pinot-blanc/": [
-"ef7d4396ea29065f",
-"2026-12-23",
+"b449c7e17a05d4de",
+"2026-12-26",
 "2026-11-07"
 ],
 "grapes/pinot-grigio/": [
@@ -3150,8 +3150,8 @@
 "2026-11-07"
 ],
 "grapes/touriga-franca/": [
-"8b824d4ef8413103",
-"2026-12-23",
+"99a7083b6081c25d",
+"2026-12-26",
 "2026-11-10"
 ],
 "grapes/touriga-nacional/": [
@@ -3235,8 +3235,8 @@
 "2026-12-12"
 ],
 "grapes/viognier/": [
-"6d864b777fda25f1",
-"2026-12-23",
+"085bd485bb4492c1",
+"2026-12-26",
 "2026-11-07"
 ],
 "grapes/viura/": [
@@ -3465,8 +3465,8 @@
 "2026-11-07"
 ],
 "regions/calabria/": [
-"7b27554f3248b374",
-"2026-12-23",
+"88d6b0eea01584a6",
+"2026-12-26",
 "2026-11-07"
 ],
 "regions/calatayud/": [
@@ -3900,8 +3900,8 @@
 "2026-12-01"
 ],
 "regions/loire-valley/": [
-"c9099d66895f1754",
-"2026-12-23",
+"d1869b37b9a1fff1",
+"2026-12-26",
 "2026-11-07"
 ],
 "regions/lombardy/": [
@@ -4065,8 +4065,8 @@
 "2026-11-19"
 ],
 "regions/napa-valley/": [
-"a53d3f35078f5c22",
-"2026-12-23",
+"d5e8e664a0d7b680",
+"2026-12-26",
 "2026-11-07"
 ],
 "regions/navarra/": [
@@ -4160,7 +4160,7 @@
 "2026-11-07"
 ],
 "regions/provence/": [
-"04cf967b5ba21a14",
+"663e9d3d673fe293",
 "2026-12-26",
 "2026-11-07"
 ],
@@ -4325,8 +4325,8 @@
 "2026-11-07"
 ],
 "regions/south-west-france/": [
-"9be138c6be9d9973",
-"2026-12-23",
+"70a216c6706c3fa3",
+"2026-12-26",
 "2026-11-11"
 ],
 "regions/steiermark/": [
@@ -5335,7 +5335,7 @@
 "2026-11-08"
 ],
 "wine-library/baron-philippe-de-rothschild-mouton-cadet-rouge/": [
-"17111af13abbc376",
+"7118986128757e48",
 "2026-12-26",
 "2026-11-08"
 ],
@@ -5365,7 +5365,7 @@
 "2026-11-18"
 ],
 "wine-library/bethel-heights-estate-pinot-noir/": [
-"e502e42bfb3cb5f6",
+"1a8505908db1e0dd",
 "2026-12-26",
 "2026-11-25"
 ],
@@ -6040,7 +6040,7 @@
 "2026-11-18"
 ],
 "wine-library/chateau-daqueria-tavel/": [
-"7f4712751bdcfef0",
+"2f5d0ab92ef9a7bb",
 "2026-12-26",
 "2026-11-10"
 ],
@@ -6610,7 +6610,7 @@
 "2026-11-17"
 ],
 "wine-library/de-stefani-ds-terre-nobili/": [
-"5c92539aaba40281",
+"5b076cd1cb842e32",
 "2026-12-26",
 "2026-11-17"
 ],
@@ -6620,7 +6620,7 @@
 "2026-11-17"
 ],
 "wine-library/de-stefani-ds-zero-sparkling/": [
-"28d8bfe41f284c54",
+"8a2853985fcc5851",
 "2026-12-26",
 "2026-11-17"
 ],
@@ -6650,7 +6650,7 @@
 "2026-11-17"
 ],
 "wine-library/de-stefani-naturalmente-orange/": [
-"234d8277a6de0af6",
+"247702c7a5017335",
 "2026-12-26",
 "2026-11-17"
 ],
@@ -6745,7 +6745,7 @@
 "2026-11-17"
 ],
 "wine-library/de-stefani-redentore-raboso/": [
-"569cf4a330bd9c46",
+"772521107f1be15b",
 "2026-12-26",
 "2026-11-17"
 ],
@@ -6790,7 +6790,7 @@
 "2026-11-17"
 ],
 "wine-library/de-stefani-soler/": [
-"184c2e864907f4ca",
+"a63e7a2b16286924",
 "2026-12-26",
 "2026-11-17"
 ],
@@ -6800,7 +6800,7 @@
 "2026-11-17"
 ],
 "wine-library/de-stefani-tombola-di-pin-talento-millesimato-metodo-classico/": [
-"0c9f5b283806ab8a",
+"e1a8088b6279ff02",
 "2026-12-26",
 "2026-11-17"
 ],
@@ -7000,7 +7000,7 @@
 "2026-11-08"
 ],
 "wine-library/domaine-de-la-mordoree-la-dame-rousse-tavel/": [
-"7301a996cd4fda55",
+"753d97adb773cb0a",
 "2026-12-26",
 "2026-11-14"
 ],
@@ -7050,7 +7050,7 @@
 "2026-11-30"
 ],
 "wine-library/domaine-drouhin-oregon-pinot-noir-dundee-hills/": [
-"a2b5c262357b88e2",
+"359e5546f574ff09",
 "2026-12-26",
 "2026-11-08"
 ],
@@ -7095,12 +7095,12 @@
 "2026-11-08"
 ],
 "wine-library/domaine-huet-vouvray-le-haut-lieu-sec/": [
-"5e86bdd2c55080be",
+"e001c5540d9f70e4",
 "2026-12-26",
 "2026-11-08"
 ],
 "wine-library/domaine-huet-vouvray-le-mont-moelleux/": [
-"0d8d0d2199b0a684",
+"1d447cee989c6c50",
 "2026-12-26",
 "2026-11-14"
 ],
@@ -7215,7 +7215,7 @@
 "2026-11-08"
 ],
 "wine-library/domaine-weinbach-riesling-schlossberg-grand-cru/": [
-"6a765be728236afe",
+"967ba9b15d35e554",
 "2026-12-26",
 "2026-11-17"
 ],
@@ -7255,7 +7255,7 @@
 "2026-11-08"
 ],
 "wine-library/domane-wachau-gruner-veltliner-federspiel-terrassen/": [
-"b3a0ecb44a43215b",
+"813bee928cb51917",
 "2026-12-26",
 "2026-11-08"
 ],
@@ -7315,7 +7315,7 @@
 "2026-11-17"
 ],
 "wine-library/egon-muller-scharzhofberger-riesling-spatlese/": [
-"c44bc4e551a07563",
+"62dba084d0271212",
 "2026-12-26",
 "2026-11-08"
 ],
@@ -7375,7 +7375,7 @@
 "2026-11-08"
 ],
 "wine-library/escarpment-martinborough-pinot-noir/": [
-"06e0faee315e5ac2",
+"7e8314532c52ee5a",
 "2026-12-26",
 "2026-11-25"
 ],
@@ -7915,7 +7915,7 @@
 "2026-11-10"
 ],
 "wine-library/joh-jos-prum-wehlener-sonnenuhr-riesling-spatlese/": [
-"8d97a4fd9ab13222",
+"7ac7e3478ce5b76a",
 "2026-12-26",
 "2026-11-12"
 ],
@@ -8430,7 +8430,7 @@
 "2026-11-18"
 ],
 "wine-library/niepoort-redoma-tinto/": [
-"a2f1ecef5c5dc9c4",
+"576af99d9528b66b",
 "2026-12-26",
 "2026-11-18"
 ],
@@ -8885,7 +8885,7 @@
 "2026-12-12"
 ],
 "wine-library/ridgeview-bloomsbury/": [
-"4aa7ff7c52842807",
+"4a6dd5808b564322",
 "2026-12-26",
 "2026-11-14"
 ],
@@ -9185,7 +9185,7 @@
 "2026-11-08"
 ],
 "wine-library/tenuta-san-guido-sassicaia/": [
-"9efc4606422ef83c",
+"b4f509b27e8b7d0e",
 "2026-12-26",
 "2026-11-08"
 ],
@@ -9460,7 +9460,7 @@
 "2026-11-13"
 ],
 "wine-library/weingut-leitz-eins-zwei-dry-riesling/": [
-"28b46d6c6ce47fb6",
+"b882ad98c27e1eb5",
 "2026-12-26",
 "2026-11-11"
 ],
@@ -9525,7 +9525,7 @@
 "2026-11-08"
 ],
 "wine-library/william-fevre-chablis-premier-cru-montee-de-tonnerre/": [
-"c9d59368efcc9f86",
+"e87805d339785d01",
 "2026-12-26",
 "2026-11-08"
 ],
