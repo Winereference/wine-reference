@@ -385,10 +385,13 @@
     <image:image><image:loc>https://thewinereference.co.uk/img/candlelit-dinner-table-wine-glasses.webp</image:loc></image:image>
     <image:image><image:loc>https://thewinereference.co.uk/img/t/diego-muntoni-portrait.webp</image:loc></image:image>
     <image:image><image:loc>https://thewinereference.co.uk/img/t/diego-muntoni-porter-laker-prize-jancis-robinson-wset.webp</image:loc></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/t/diego-muntoni-court-of-master-sommeliers-certified-pins-2014.webp</image:loc></image:image>
     <image:image><image:loc>https://thewinereference.co.uk/img/t/cover-mas-la-plana-50-years-london-2026.webp</image:loc></image:image>
     <image:image><image:loc>https://thewinereference.co.uk/img/t/cover-grahams-port-douro-porto-2025.webp</image:loc></image:image>
     <image:image><image:loc>https://thewinereference.co.uk/img/t/cover-finca-decero-mendoza-2022.webp</image:loc></image:image>
     <image:image><image:loc>https://thewinereference.co.uk/img/t/cover-bordeaux-2022.webp</image:loc></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/t/cover-louis-roederer-champagne-2015.webp</image:loc></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/t/cover-champagne-gosset-2014.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/burns-night-wine-whisky/</loc>
@@ -519,6 +522,8 @@
     <image:image><image:loc>https://thewinereference.co.uk/img/t/cover-grahams-port-douro-porto-2025.webp</image:loc></image:image>
     <image:image><image:loc>https://thewinereference.co.uk/img/t/cover-finca-decero-mendoza-2022.webp</image:loc></image:image>
     <image:image><image:loc>https://thewinereference.co.uk/img/t/cover-bordeaux-2022.webp</image:loc></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/t/cover-louis-roederer-champagne-2015.webp</image:loc></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/t/cover-champagne-gosset-2014.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/valentines-day-wine/</loc>
@@ -7151,6 +7156,32 @@
     <image:image><image:loc>https://thewinereference.co.uk/img/t/cover-mas-la-plana-50-years-london-2026.webp</image:loc></image:image>
     <image:image><image:loc>https://thewinereference.co.uk/img/t/cover-grahams-port-douro-porto-2025.webp</image:loc></image:image>
     <image:image><image:loc>https://thewinereference.co.uk/img/t/cover-finca-decero-mendoza-2022.webp</image:loc></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/t/cover-louis-roederer-champagne-2015.webp</image:loc></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/t/cover-champagne-gosset-2014.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://thewinereference.co.uk/trips/champagne-gosset-2014/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/t/cover-champagne-gosset-2014.webp</image:loc></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/t/gosset-2014-champagne-vineyards-village-view-sm.webp</image:loc></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/t/gosset-2014-glass-of-champagne-pruned-vines-sm.webp</image:loc></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/t/gosset-2014-cellar-staircase-cut-in-chalk-sm.webp</image:loc></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/t/gosset-2014-walking-down-to-the-cellars-sm.webp</image:loc></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/t/gosset-2014-cellar-light-shaft-brick-sm.webp</image:loc></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/t/gosset-2014-bottles-in-riddling-rack-close-up-sm.webp</image:loc></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/t/gosset-2014-corks-with-metal-clasps-riddling-rack-sm.webp</image:loc></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/t/gosset-2014-bottles-in-green-netting-crate-sm.webp</image:loc></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/t/gosset-2014-old-bottle-rusted-wire-cork-sm.webp</image:loc></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/t/gosset-2014-gold-label-bottle-cellar-bust-sm.webp</image:loc></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/t/gosset-2014-range-blends-chart-2014-sm.webp</image:loc></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/t/gosset-2014-celebris-rose-2007-with-tarts-sm.webp</image:loc></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/t/cover-mas-la-plana-50-years-london-2026.webp</image:loc></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/t/cover-grahams-port-douro-porto-2025.webp</image:loc></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/t/cover-finca-decero-mendoza-2022.webp</image:loc></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/t/cover-bordeaux-2022.webp</image:loc></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/t/cover-louis-roederer-champagne-2015.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/trips/finca-decero-mendoza-2022/</loc>
@@ -7175,6 +7206,8 @@
     <image:image><image:loc>https://thewinereference.co.uk/img/t/cover-mas-la-plana-50-years-london-2026.webp</image:loc></image:image>
     <image:image><image:loc>https://thewinereference.co.uk/img/t/cover-grahams-port-douro-porto-2025.webp</image:loc></image:image>
     <image:image><image:loc>https://thewinereference.co.uk/img/t/cover-bordeaux-2022.webp</image:loc></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/t/cover-louis-roederer-champagne-2015.webp</image:loc></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/t/cover-champagne-gosset-2014.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/trips/grahams-port-douro-porto-2025/</loc>
@@ -7199,6 +7232,36 @@
     <image:image><image:loc>https://thewinereference.co.uk/img/t/cover-mas-la-plana-50-years-london-2026.webp</image:loc></image:image>
     <image:image><image:loc>https://thewinereference.co.uk/img/t/cover-finca-decero-mendoza-2022.webp</image:loc></image:image>
     <image:image><image:loc>https://thewinereference.co.uk/img/t/cover-bordeaux-2022.webp</image:loc></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/t/cover-louis-roederer-champagne-2015.webp</image:loc></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/t/cover-champagne-gosset-2014.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://thewinereference.co.uk/trips/louis-roederer-champagne-2015/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/t/cover-louis-roederer-champagne-2015.webp</image:loc></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/t/roederer-2015-bottles-resting-in-cellar-sm.webp</image:loc></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/t/roederer-2015-magnum-cr10-cellar-label-sm.webp</image:loc></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/t/roederer-2015-jeroboams-neck-down-cellar-sm.webp</image:loc></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/t/roederer-2015-clear-jeroboams-metal-cage-sm.webp</image:loc></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/t/roederer-2015-cork-and-wire-close-up-sm.webp</image:loc></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/t/roederer-2015-tasting-table-glasses-and-map-sm.webp</image:loc></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/t/roederer-2015-rose-2010-vintage-2008-blanc-de-blancs-cristal-2007-sm.webp</image:loc></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/t/roederer-2015-brut-nature-2006-starck-with-glass-sm.webp</image:loc></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/t/roederer-2015-glasses-on-the-table-sm.webp</image:loc></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/t/roederer-2015-table-wines-labels-close-up-sm.webp</image:loc></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/t/roederer-2015-garden-topiary-autumn-sm.webp</image:loc></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/t/roederer-2015-coffee-in-the-salon-sm.webp</image:loc></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/t/roederer-2015-salon-red-and-grey-sofas-sm.webp</image:loc></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/t/roederer-2015-salon-portrait-and-statue-sm.webp</image:loc></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/t/roederer-2015-marble-clock-and-candle-sm.webp</image:loc></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/t/roederer-2015-bronze-dragon-bowl-garden-window-sm.webp</image:loc></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/t/cover-mas-la-plana-50-years-london-2026.webp</image:loc></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/t/cover-grahams-port-douro-porto-2025.webp</image:loc></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/t/cover-finca-decero-mendoza-2022.webp</image:loc></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/t/cover-bordeaux-2022.webp</image:loc></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/t/cover-champagne-gosset-2014.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/trips/mas-la-plana-50-years-london-2026/</loc>
@@ -7212,6 +7275,8 @@
     <image:image><image:loc>https://thewinereference.co.uk/img/t/cover-grahams-port-douro-porto-2025.webp</image:loc></image:image>
     <image:image><image:loc>https://thewinereference.co.uk/img/t/cover-finca-decero-mendoza-2022.webp</image:loc></image:image>
     <image:image><image:loc>https://thewinereference.co.uk/img/t/cover-bordeaux-2022.webp</image:loc></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/t/cover-louis-roederer-champagne-2015.webp</image:loc></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/t/cover-champagne-gosset-2014.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/a-a-badenhorst-kalmoesfontein-white/</loc>
