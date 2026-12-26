@@ -2180,8 +2180,8 @@
 "2026-11-07"
 ],
 "grapes/carmenere/": [
-"3b5b42c01e5b32b2",
-"2026-12-23",
+"b6dd9f3b2e2ea094",
+"2026-12-26",
 "2026-11-07"
 ],
 "grapes/carricante/": [
@@ -2260,8 +2260,8 @@
 "2026-11-07"
 ],
 "grapes/corvina/": [
-"88fd7e50007342ff",
-"2026-12-23",
+"863d5f3b10585f25",
+"2026-12-26",
 "2026-11-07"
 ],
 "grapes/cremant/": [
@@ -2645,8 +2645,8 @@
 "2026-11-12"
 ],
 "grapes/montepulciano/": [
-"0253ba2bb917aa13",
-"2026-12-23",
+"378d436a9f2da7a1",
+"2026-12-26",
 "2026-11-07"
 ],
 "grapes/moschofilero/": [
@@ -3285,8 +3285,8 @@
 "2026-11-14"
 ],
 "grapes/zinfandel/": [
-"f7608c2cad3dd018",
-"2026-12-23",
+"5ff87b45b1c60029",
+"2026-12-26",
 "2026-11-07"
 ],
 "grapes/zweigelt/": [
@@ -3600,8 +3600,8 @@
 "2026-11-08"
 ],
 "regions/corsica/": [
-"fe70ad5dda98232c",
-"2026-12-23",
+"4459e455f2eb6366",
+"2026-12-26",
 "2026-11-29"
 ],
 "regions/costers-del-segre/": [
@@ -3915,13 +3915,13 @@
 "2026-11-07"
 ],
 "regions/macedonia/": [
-"9d2dcc204e5f7010",
-"2026-12-23",
+"3b37993c7ee7968a",
+"2026-12-26",
 "2026-11-21"
 ],
 "regions/madeira/": [
-"996f21c5dc60e11f",
-"2026-12-23",
+"0f41ed4eff5669a2",
+"2026-12-26",
 "2026-11-19"
 ],
 "regions/maipo-valley/": [
@@ -3985,8 +3985,8 @@
 "2026-11-16"
 ],
 "regions/mendocino/": [
-"c3bee92b730b5273",
-"2026-12-23",
+"f91816018a727c82",
+"2026-12-26",
 "2026-11-18"
 ],
 "regions/mendoza/": [
@@ -4125,8 +4125,8 @@
 "2026-11-07"
 ],
 "regions/penedes/": [
-"7ce6ea1a827f9c11",
-"2026-12-23",
+"c3d178ec325f85a9",
+"2026-12-26",
 "2026-11-08"
 ],
 "regions/pfalz/": [
@@ -4380,8 +4380,8 @@
 "2026-11-25"
 ],
 "regions/tejo/": [
-"33a89d1278b6804f",
-"2026-12-23",
+"c4869d37640bedd1",
+"2026-12-26",
 "2026-12-19"
 ],
 "regions/terra-alta/": [
@@ -5240,7 +5240,7 @@
 "2026-11-13"
 ],
 "wine-library/antichi-poderi-di-jerzu-telave-vermentino/": [
-"aa0c2ec7f1c2973f",
+"1b00ba7cb9cae141",
 "2026-12-26",
 "2026-11-08"
 ],
@@ -5255,7 +5255,7 @@
 "2026-11-29"
 ],
 "wine-library/antonella-corda-vermentino-di-sardegna/": [
-"3206c8feb888e975",
+"8817d8da051a7ccf",
 "2026-12-26",
 "2026-11-08"
 ],
@@ -5505,7 +5505,7 @@
 "2026-11-18"
 ],
 "wine-library/bodega-weinert-tonel-unico-malbec/": [
-"c555b9870d529fac",
+"4ce69046f801ceb8",
 "2026-12-26",
 "2026-11-08"
 ],
@@ -7180,7 +7180,7 @@
 "2026-11-08"
 ],
 "wine-library/domaine-rolly-gassmann-riesling/": [
-"fb53534eea0f726d",
+"4b548b5d710390ac",
 "2026-12-26",
 "2026-11-08"
 ],
@@ -7595,7 +7595,7 @@
 "2026-11-08"
 ],
 "wine-library/gerard-fiou-sancerre/": [
-"1f2b3ab507ec760e",
+"d85392466c387410",
 "2026-12-26",
 "2026-11-08"
 ],
@@ -8050,7 +8050,7 @@
 "2026-11-08"
 ],
 "wine-library/leeu-passant-stellenbosch-cabernet-sauvignon-cabernet-franc/": [
-"5a003d995cc1c1ea",
+"a0670706a7b3f607",
 "2026-12-26",
 "2026-11-08"
 ],
@@ -8610,7 +8610,7 @@
 "2026-11-08"
 ],
 "wine-library/pianogrillo-curva-minore-cerasuolo-di-vittoria/": [
-"69168557135d534a",
+"808dd8644e6e7507",
 "2026-12-26",
 "2026-11-08"
 ],
@@ -9050,7 +9050,7 @@
 "2026-12-03"
 ],
 "wine-library/specogna-pinot-grigio-ramato/": [
-"a29963e259e4a083",
+"85860d1cc47a16d0",
 "2026-12-26",
 "2026-11-08"
 ],
