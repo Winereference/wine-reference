@@ -2015,8 +2015,8 @@
 "2026-11-15"
 ],
 "grapes/albarino/": [
-"00158c71b225b7f8",
-"2026-12-23",
+"83bad38a95dc39f7",
+"2026-12-26",
 "2026-11-07"
 ],
 "grapes/alfrocheiro/": [
@@ -2410,8 +2410,8 @@
 "2026-11-07"
 ],
 "grapes/gewurztraminer/": [
-"fc6a41cdb8b686a5",
-"2026-12-23",
+"6ccc055a7aa35390",
+"2026-12-26",
 "2026-11-07"
 ],
 "grapes/godello/": [
@@ -2580,7 +2580,7 @@
 "2026-11-07"
 ],
 "grapes/malvasia/": [
-"d65606a2d4d98598",
+"6499523d28ba33f1",
 "2026-12-26",
 "2026-11-07"
 ],
@@ -2775,8 +2775,8 @@
 "2026-11-07"
 ],
 "grapes/pedro-ximenez/": [
-"c71457a1b72ab47a",
-"2026-12-25",
+"b7234833059e2edc",
+"2026-12-26",
 "2026-11-07"
 ],
 "grapes/perle/": [
@@ -3205,8 +3205,8 @@
 "2026-11-07"
 ],
 "grapes/verdicchio/": [
-"0e2e97ed6da5124f",
-"2026-12-23",
+"f1bad9638b80e7bc",
+"2026-12-26",
 "2026-11-07"
 ],
 "grapes/vermentino/": [
@@ -3395,8 +3395,8 @@
 "2026-11-30"
 ],
 "regions/barossa-valley/": [
-"d4b216795e79e0bd",
-"2026-12-23",
+"444cda3a270c0706",
+"2026-12-26",
 "2026-11-07"
 ],
 "regions/basilicata/": [
@@ -3800,8 +3800,8 @@
 "2026-11-08"
 ],
 "regions/jura/": [
-"068c8c1a48f5b082",
-"2026-12-23",
+"fd7a59d9f1c0fe6a",
+"2026-12-26",
 "2026-11-21"
 ],
 "regions/kakheti/": [
@@ -3960,8 +3960,8 @@
 "2026-11-07"
 ],
 "regions/margaret-river/": [
-"5e779d7338d3fcc6",
-"2026-12-23",
+"c012b1bc2da78147",
+"2026-12-26",
 "2026-11-07"
 ],
 "regions/marlborough/": [
@@ -4090,8 +4090,8 @@
 "2026-12-04"
 ],
 "regions/niagara-peninsula/": [
-"87a2d511a927f713",
-"2026-12-23",
+"5f73befd03f7e37b",
+"2026-12-26",
 "2026-11-11"
 ],
 "regions/north-canterbury/": [
@@ -4280,8 +4280,8 @@
 "2026-11-07"
 ],
 "regions/savoie/": [
-"f49d46325f6d437c",
-"2026-12-23",
+"064d2aca57b79515",
+"2026-12-26",
 "2026-11-25"
 ],
 "regions/serra-catarinense/": [
@@ -5565,7 +5565,7 @@
 "2026-11-16"
 ],
 "wine-library/bodegas-frontonio-electricidad-viii/": [
-"6e16324dbe9014fd",
+"aa228baf938aba10",
 "2026-12-26",
 "2026-11-08"
 ],
@@ -5575,7 +5575,7 @@
 "2026-11-08"
 ],
 "wine-library/bodegas-hidalgo-alameda-cream/": [
-"5727f2172ce59c7d",
+"e311c2f529cb669b",
 "2026-12-26",
 "2026-11-08"
 ],
@@ -7855,7 +7855,7 @@
 "2026-11-08"
 ],
 "wine-library/inniskillin-cabernet-franc-icewine/": [
-"33caca23bd5e3072",
+"39bbf76e932a822d",
 "2026-12-26",
 "2026-11-08"
 ],
@@ -7950,7 +7950,7 @@
 "2026-11-08"
 ],
 "wine-library/kilikanoon-killermans-run-shiraz/": [
-"12619831aa672aad",
+"4f8b49062f3a2cb9",
 "2026-12-26",
 "2026-11-08"
 ],
@@ -8545,7 +8545,7 @@
 "2026-11-20"
 ],
 "wine-library/penfolds-bin-180-cabernet-shiraz/": [
-"cb7209697c8f0d7f",
+"0d41bafd89caa905",
 "2026-12-26",
 "2026-11-08"
 ],
@@ -8790,7 +8790,7 @@
 "2026-11-08"
 ],
 "wine-library/ramos-pinto-duas-quintas-reserva/": [
-"b48bf37c669a9cd5",
+"c5020a81696af672",
 "2026-12-26",
 "2026-11-08"
 ],
@@ -8915,7 +8915,7 @@
 "2026-11-08"
 ],
 "wine-library/rockburn-devils-staircase-pinot-noir/": [
-"8e9badbae86376d4",
+"2474e2fc94522ba3",
 "2026-12-26",
 "2026-11-08"
 ],
@@ -8970,7 +8970,7 @@
 "2026-11-20"
 ],
 "wine-library/sanford-chardonnay/": [
-"07c4f5907ec2076f",
+"6ec895597b37ebb3",
 "2026-12-26",
 "2026-11-08"
 ],
