@@ -2850,8 +2850,8 @@
 "2026-11-07"
 ],
 "grapes/pinot-noir-precoce/": [
-"011930338b5a3d93",
-"2026-12-23",
+"6977f6c9475fb68d",
+"2026-12-26",
 "2026-11-29"
 ],
 "grapes/pinot-noir/": [
@@ -3060,8 +3060,8 @@
 "2026-11-12"
 ],
 "grapes/seyval-blanc/": [
-"1bf1a896d29c6b73",
-"2026-12-23",
+"fba126038f5dd8ec",
+"2026-12-26",
 "2026-11-13"
 ],
 "grapes/siegerrebe/": [
@@ -3260,8 +3260,8 @@
 "2026-12-04"
 ],
 "grapes/xarello/": [
-"c64365d750159f14",
-"2026-12-23",
+"f4a13fa72c3b7643",
+"2026-12-26",
 "2026-11-07"
 ],
 "grapes/xinomavro/": [
@@ -3510,8 +3510,8 @@
 "2026-11-08"
 ],
 "regions/cape-south-coast/": [
-"1dd1c4edb02030a2",
-"2026-12-23",
+"b23ba4c475002b5a",
+"2026-12-26",
 "2026-11-18"
 ],
 "regions/carinena/": [
@@ -3655,8 +3655,8 @@
 "2026-11-14"
 ],
 "regions/eger/": [
-"afaed3d8bbc418ac",
-"2026-12-23",
+"833d72008ab52dfc",
+"2026-12-26",
 "2026-12-12"
 ],
 "regions/el-hierro/": [
@@ -3720,7 +3720,7 @@
 "2026-12-10"
 ],
 "regions/goriska-brda/": [
-"c630b62a89239823",
+"3d65f09c11b7c530",
 "2026-12-26",
 "2026-12-10"
 ],
@@ -3765,8 +3765,8 @@
 "2026-11-10"
 ],
 "regions/hunter-valley/": [
-"8186a82c7a9fe759",
-"2026-12-23",
+"d9351c15a9009029",
+"2026-12-26",
 "2026-11-17"
 ],
 "regions/ica-valley/": [
@@ -4035,8 +4035,8 @@
 "2026-11-08"
 ],
 "regions/mornington-peninsula/": [
-"130f8ab1f6b21611",
-"2026-12-23",
+"f095d0587e6af4ef",
+"2026-12-26",
 "2026-11-13"
 ],
 "regions/mosel/": [
@@ -4055,8 +4055,8 @@
 "2026-11-17"
 ],
 "regions/nahe/": [
-"522467d1241b4b79",
-"2026-12-23",
+"ab63cbe99dd1def0",
+"2026-12-26",
 "2026-11-20"
 ],
 "regions/naoussa/": [
@@ -4310,8 +4310,8 @@
 "2026-11-08"
 ],
 "regions/sierras-de-malaga/": [
-"38c7e676c7a5a221",
-"2026-12-23",
+"1a67c205db60e5f9",
+"2026-12-26",
 "2026-11-08"
 ],
 "regions/somontano/": [
@@ -6070,7 +6070,7 @@
 "2026-11-08"
 ],
 "wine-library/chateau-de-pez-2nd-de-pez/": [
-"2d6a07b79b196221",
+"0135768ffa858c76",
 "2026-12-26",
 "2026-11-08"
 ],
@@ -6280,7 +6280,7 @@
 "2026-11-08"
 ],
 "wine-library/chateau-siran-saint-jacques-de-siran/": [
-"ec402ef4a8466697",
+"bd689fed007e0ac7",
 "2026-12-26",
 "2026-11-08"
 ],
@@ -6310,7 +6310,7 @@
 "2026-11-20"
 ],
 "wine-library/chateau-tour-saint-christophe-saint-emilion-grand-cru/": [
-"e1485125d4933888",
+"a165315f73bcd935",
 "2026-12-26",
 "2026-11-08"
 ],
@@ -6330,7 +6330,7 @@
 "2026-11-08"
 ],
 "wine-library/ciacci-piccolomini-daragona-toscana-rosso/": [
-"4bada02edcbb1b29",
+"53ef84e47fa3022d",
 "2026-12-26",
 "2026-11-08"
 ],
@@ -7475,7 +7475,7 @@
 "2026-11-08"
 ],
 "wine-library/fernand-and-laurent-pillot-volnay/": [
-"0f7302505cdacb71",
+"12dfe16d9859f92d",
 "2026-12-26",
 "2026-11-08"
 ],
@@ -7520,7 +7520,7 @@
 "2026-11-30"
 ],
 "wine-library/fonseca-terra-prima-organic-reserve-ruby/": [
-"e1037d6b952769c0",
+"de7cb30e4be2bf0b",
 "2026-12-26",
 "2026-11-08"
 ],
@@ -7850,7 +7850,7 @@
 "2026-11-30"
 ],
 "wine-library/il-marroneto-rosso-di-montalcino-ignaccio/": [
-"475dbcf407596707",
+"b1b48d522226d0a6",
 "2026-12-26",
 "2026-11-08"
 ],
@@ -8740,7 +8740,7 @@
 "2026-11-14"
 ],
 "wine-library/quinta-do-ataide-douro-tinto/": [
-"32a9177d951666e7",
+"44c0dbebee95d121",
 "2026-12-26",
 "2026-11-08"
 ],
