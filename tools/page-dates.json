@@ -2000,8 +2000,8 @@
 "2026-11-07"
 ],
 "grapes/aglianico/": [
-"fd13dd5f54117b8b",
-"2026-12-23",
+"420999a236d9b882",
+"2026-12-26",
 "2026-11-07"
 ],
 "grapes/airen/": [
@@ -2960,8 +2960,8 @@
 "2026-11-29"
 ],
 "grapes/rondo/": [
-"39110a4a66bb560b",
-"2026-12-23",
+"a33665551d392be0",
+"2026-12-26",
 "2026-11-29"
 ],
 "grapes/roter-veltliner/": [
@@ -3385,8 +3385,8 @@
 "2026-11-08"
 ],
 "regions/baden/": [
-"0d9196c4dfc6133c",
-"2026-12-23",
+"c35085b79791fab3",
+"2026-12-26",
 "2026-12-01"
 ],
 "regions/bairrada/": [
@@ -3520,8 +3520,8 @@
 "2026-11-08"
 ],
 "regions/carnuntum/": [
-"40d3126865436cbe",
-"2026-12-23",
+"c9bb2d10c224eea6",
+"2026-12-26",
 "2026-12-05"
 ],
 "regions/casablanca-valley/": [
@@ -3605,8 +3605,8 @@
 "2026-11-29"
 ],
 "regions/costers-del-segre/": [
-"946d1034cfc1d68f",
-"2026-12-23",
+"9eb591c660f4c3b9",
+"2026-12-26",
 "2026-11-08"
 ],
 "regions/crete/": [
@@ -3980,8 +3980,8 @@
 "2026-11-07"
 ],
 "regions/mclaren-vale/": [
-"05cf055980d37e33",
-"2026-12-23",
+"30da2ba0180dd19e",
+"2026-12-26",
 "2026-11-16"
 ],
 "regions/mendocino/": [
@@ -4025,8 +4025,8 @@
 "2026-11-21"
 ],
 "regions/montilla-moriles/": [
-"0a10c524fe548ec4",
-"2026-12-25",
+"160687e90c89b6d8",
+"2026-12-26",
 "2026-11-08"
 ],
 "regions/montsant/": [
@@ -4200,8 +4200,8 @@
 "2026-11-08"
 ],
 "regions/ribera-del-duero/": [
-"b25f25576876bad8",
-"2026-12-23",
+"63da501aea794d7a",
+"2026-12-26",
 "2026-11-07"
 ],
 "regions/ribera-del-guadiana/": [
@@ -4315,8 +4315,8 @@
 "2026-11-08"
 ],
 "regions/somontano/": [
-"5ff4120bba552d34",
-"2026-12-23",
+"68b4218d36106069",
+"2026-12-26",
 "2026-11-08"
 ],
 "regions/sonoma/": [
@@ -4510,8 +4510,8 @@
 "2026-11-07"
 ],
 "regions/vienna/": [
-"955c992e424d5063",
-"2026-12-23",
+"4a5a6cd174b77d0f",
+"2026-12-26",
 "2026-11-15"
 ],
 "regions/villany/": [
@@ -6925,7 +6925,7 @@
 "2026-11-08"
 ],
 "wine-library/domaine-ballot-millot-pommard-1er-cru-pezerolles/": [
-"d7fadbbc62b5e310",
+"8c84174f770caf77",
 "2026-12-26",
 "2026-11-08"
 ],
@@ -6980,7 +6980,7 @@
 "2026-11-08"
 ],
 "wine-library/domaine-coursodon-grenade-syrah/": [
-"a0d064385a9dc2b4",
+"db0bf08c9eebafbd",
 "2026-12-26",
 "2026-11-08"
 ],
@@ -7075,12 +7075,12 @@
 "2026-11-19"
 ],
 "wine-library/domaine-georges-joillot-bourgogne-rouge/": [
-"c6b0f53ad463f2d6",
+"af57ebe71dc2a32f",
 "2026-12-26",
 "2026-11-08"
 ],
 "wine-library/domaine-georges-joillot-pommard-les-noizons/": [
-"5d852672c0faf7e5",
+"64073a374bfb5ea4",
 "2026-12-26",
 "2026-11-08"
 ],
@@ -7155,7 +7155,7 @@
 "2026-11-08"
 ],
 "wine-library/domaine-philippe-livera-cote-de-nuits-villages/": [
-"65b1adbf6386c8ff",
+"02b69e78325906cd",
 "2026-12-26",
 "2026-11-08"
 ],
@@ -8605,7 +8605,7 @@
 "2026-11-11"
 ],
 "wine-library/philippe-gavignet-nuits-saint-georges-vieilles-vignes/": [
-"9cf37895983f06c9",
+"9ec1ad75b1395035",
 "2026-12-26",
 "2026-11-08"
 ],
@@ -8730,7 +8730,7 @@
 "2026-11-08"
 ],
 "wine-library/quinta-de-roriz-vintage-port/": [
-"73a9a90888186f42",
+"8ea5b722c19cf5e5",
 "2026-12-26",
 "2026-11-08"
 ],
@@ -8800,7 +8800,7 @@
 "2026-11-08"
 ],
 "wine-library/ramos-pinto-vintage-port/": [
-"99ebf52fa9bfd529",
+"8ed496cb1481db50",
 "2026-12-26",
 "2026-11-08"
 ],
