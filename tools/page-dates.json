@@ -2270,8 +2270,8 @@
 "2026-11-07"
 ],
 "grapes/croatina/": [
-"5528b93f35e4630a",
-"2026-12-23",
+"9122c90d4dd83845",
+"2026-12-26",
 "2026-11-11"
 ],
 "grapes/divico/": [
@@ -3265,8 +3265,8 @@
 "2026-11-07"
 ],
 "grapes/xinomavro/": [
-"b319d093f9341c82",
-"2026-12-23",
+"2abfad33a93ca7de",
+"2026-12-26",
 "2026-11-07"
 ],
 "grapes/xynisteri/": [
@@ -3645,8 +3645,8 @@
 "2026-11-07"
 ],
 "regions/eden-valley/": [
-"2a05dc8baaf4966e",
-"2026-12-23",
+"a03709e22c538364",
+"2026-12-26",
 "2026-11-12"
 ],
 "regions/edna-valley/": [
@@ -3740,8 +3740,8 @@
 "2026-11-08"
 ],
 "regions/great-southern/": [
-"c61866c09a16929f",
-"2026-12-23",
+"2710aacf6b33a925",
+"2026-12-26",
 "2026-12-08"
 ],
 "regions/hampshire/": [
@@ -3820,8 +3820,8 @@
 "2026-11-08"
 ],
 "regions/kremstal/": [
-"c7563dffc31abb5f",
-"2026-12-23",
+"b449f5866f8d7cef",
+"2026-12-26",
 "2026-11-30"
 ],
 "regions/la-gomera/": [
@@ -3950,8 +3950,8 @@
 "2026-12-19"
 ],
 "regions/manzanilla-sanlucar-de-barrameda/": [
-"b321037b67e5d70a",
-"2026-12-23",
+"3e156fbf84740b59",
+"2026-12-26",
 "2026-11-08"
 ],
 "regions/marche/": [
@@ -4105,8 +4105,8 @@
 "2026-11-07"
 ],
 "regions/orange/": [
-"87e1a35ef76c0d5f",
-"2026-12-23",
+"08c0721e333935fc",
+"2026-12-26",
 "2026-12-09"
 ],
 "regions/paarl/": [
@@ -4230,8 +4230,8 @@
 "2026-11-08"
 ],
 "regions/rutherglen/": [
-"d88a1c7e49c3d911",
-"2026-12-23",
+"2b07cc2ac580143c",
+"2026-12-26",
 "2026-11-17"
 ],
 "regions/saale-unstrut/": [
@@ -4340,8 +4340,8 @@
 "2026-11-07"
 ],
 "regions/surrey/": [
-"1291b9868744411b",
-"2026-12-23",
+"271fe2a13fbc80fd",
+"2026-12-26",
 "2026-11-08"
 ],
 "regions/sussex/": [
@@ -4560,8 +4560,8 @@
 "2026-11-07"
 ],
 "regions/weinviertel/": [
-"3e9cf61c3ea34d20",
-"2026-12-24",
+"99ce832c3ef536e9",
+"2026-12-26",
 "2026-12-11"
 ],
 "regions/willamette-valley/": [
@@ -6515,7 +6515,7 @@
 "2026-11-17"
 ],
 "wine-library/de-stefani-ds-cabernet-sauvignon/": [
-"32a9a7cd7fdcba6a",
+"ac4c22bea31a0176",
 "2026-12-26",
 "2026-11-17"
 ],
@@ -6525,12 +6525,12 @@
 "2026-11-17"
 ],
 "wine-library/de-stefani-ds-chardonnay/": [
-"bbfcdae0c8fe65d8",
+"f97cfdd1300323bf",
 "2026-12-26",
 "2026-11-17"
 ],
 "wine-library/de-stefani-ds-merlot/": [
-"7b69482b21ea5a79",
+"4a078593600d082e",
 "2026-12-26",
 "2026-11-17"
 ],
@@ -6540,7 +6540,7 @@
 "2026-11-17"
 ],
 "wine-library/de-stefani-ds-pinot-nero/": [
-"7db802ca0f40bddf",
+"92bee8fd84e84e2a",
 "2026-12-26",
 "2026-11-17"
 ],
@@ -6670,7 +6670,7 @@
 "2026-11-17"
 ],
 "wine-library/de-stefani-redentore-cabernet-sauvignon/": [
-"22ee59d672f7d86c",
+"a56bffa9cacf109e",
 "2026-12-26",
 "2026-11-17"
 ],
@@ -6680,17 +6680,17 @@
 "2026-11-17"
 ],
 "wine-library/de-stefani-redentore-chardonnay/": [
-"870576fb2c4aea30",
+"12949b9dd963f81a",
 "2026-12-26",
 "2026-11-17"
 ],
 "wine-library/de-stefani-redentore-merlot/": [
-"504f4bec01da5f42",
+"fa3ae0bf636d584c",
 "2026-12-26",
 "2026-11-17"
 ],
 "wine-library/de-stefani-redentore-pinot-grigio/": [
-"27195077cd33d1a8",
+"127ddf8eafb009ee",
 "2026-12-26",
 "2026-11-17"
 ],
