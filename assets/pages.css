@@ -189,7 +189,7 @@ video.clip{display:block;width:100%;height:auto;border-radius:16px;background:va
 .wl-compact{list-style:none;padding:0;margin:8px 0 18px;columns:2;column-gap:28px}
 .wl-compact li{break-inside:avoid;padding:5px 0;border-bottom:1px solid #f0e8ea;line-height:1.35}
 .wl-compact .muted{display:block;font-size:.85em}
-h2 small{font-size:.6em;color:#8a7a7e;font-weight:400}
+h2 small{font-size:.6em;color:var(--muted);font-weight:400}
 @media(max-width:640px){.wl-compact{columns:1}}
 /* Accessibility pass 12 Dec 2026: hub card titles are h2 (no skipped heading levels) but look like card h3s */
 .card h2.ch{font-size:24px;line-height:1.15;margin:0 0 4px;padding:0;border:0}
@@ -205,3 +205,5 @@ h2 small{font-size:.6em;color:#8a7a7e;font-weight:400}
 .tpg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:18px}.tp{display:block;overflow:hidden;border:1px solid var(--line);border-radius:16px;background:var(--surface);color:var(--text);text-decoration:none}.tp:hover,.tp:focus-visible{border-color:var(--accent)}.tp img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:var(--chip)}.tp b{display:block;padding:14px 18px 16px;font:600 25px/1.15 "Cormorant Garamond",Georgia,serif}
 .tph{margin:0 0 22px}.tph figcaption{font-size:14px;color:var(--muted);line-height:1.4}
 .trip>p{max-width:72ch}.trip .trv{margin-bottom:22px}.trip .trvt h2{border:0;padding:0;margin:0 0 8px}
+/* Accessibility pass 26 Dec 2026: Support button text readable on the pink dark-mode accent */
+@media (prefers-color-scheme:dark){.top .tip{color:#1c0a10}}
