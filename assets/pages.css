@@ -200,3 +200,8 @@ h2 small{font-size:.6em;color:#8a7a7e;font-weight:400}
 .thg img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:10px;background:var(--chip)}
 
 .tg{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;margin-top:16px}.tgf{margin:0}.tgf img{display:block;width:100%;aspect-ratio:3/4;height:auto;object-fit:cover;border-radius:10px;background:var(--chip)}.tgf figcaption{font-size:14px;color:var(--muted);margin-top:6px;line-height:1.4}.tgw{grid-column:span 2}.tgw img{aspect-ratio:auto}@media(max-width:520px){.tgw{grid-column:auto}}
+
+/* Wine trips and tastings: picture-and-title panes (same as the app) and trip pages (26 Dec 2026) */
+.tpg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:18px}.tp{display:block;overflow:hidden;border:1px solid var(--line);border-radius:16px;background:var(--surface);color:var(--text);text-decoration:none}.tp:hover,.tp:focus-visible{border-color:var(--accent)}.tp img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:var(--chip)}.tp b{display:block;padding:14px 18px 16px;font:600 25px/1.15 "Cormorant Garamond",Georgia,serif}
+.tph{margin:0 0 22px}.tph figcaption{font-size:14px;color:var(--muted);line-height:1.4}
+.trip>p{max-width:72ch}.trip .trv{margin-bottom:22px}.trip .trvt h2{border:0;padding:0;margin:0 0 8px}

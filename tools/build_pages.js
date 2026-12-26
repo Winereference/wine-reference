@@ -4,12 +4,14 @@
 // then refreshes sitemap.xml (tools/make_sitemap.py).
 // Run from the repo root after content changes:  node tools/build_pages.js
 // Needs Playwright (preinstalled in the Claude cloud workspace). Never edit the generated folders by hand:
-// they are deleted and rebuilt on every run. index.html stays the single source of truth.
+// they are deleted and rebuilt on every run. index.html stays the single source of truth, except for the wine trips and
+// tastings: each one is a file in tools/trips/ (order.json = the order shown, newest first), which becomes trips/<slug>/ plus
+// a picture-and-title pane in index.html between <!--TRIPS--> and <!--/TRIPS--> (written by this script, don't edit there).
 const {chromium}=require('playwright');
 const fs=require('fs'),path=require('path'),{execSync}=require('child_process');
 const ROOT=path.resolve(__dirname,'..');
 const SITE='https://thewinereference.co.uk/';
-const OUT=['dry-january','burns-night-wine-whisky','valentines-day-wine','about','contact','privacy','terms','grapes','regions','spirits','cocktails','stories','wine-library','food-pairing','glossary','careers','newsletter'];
+const OUT=['dry-january','burns-night-wine-whisky','valentines-day-wine','about','trips','contact','privacy','terms','grapes','regions','spirits','cocktails','stories','wine-library','food-pairing','glossary','careers','newsletter'];
 
 const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const slug=t=>String(t).normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[·']/g,'').toLowerCase().replace(/&/g,' and ').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
@@ -160,7 +162,15 @@ ${/class="clip"/.test(body)?`<script>(function(){var vs=document.querySelectorAl
 
 function write(rel,html){const f=path.join(ROOT,rel,'index.html');fs.mkdirSync(path.dirname(f),{recursive:true});fs.writeFileSync(f,html)}
 
+// ---------- WINE TRIPS AND TASTINGS (tools/trips/<slug>.html: a JSON comment with the details, then the page text) ----------
+const TRIPS=JSON.parse(fs.readFileSync(path.join(__dirname,'trips','order.json'),'utf8')).map(k=>{const f=fs.readFileSync(path.join(__dirname,'trips',k+'.html'),'utf8'),e=f.indexOf('-->');
+  return {...JSON.parse(f.slice(4,e)),slug:k,html:f.slice(e+3).trim()}});
+const tripFig=t=>{const m=t.html.match(new RegExp('<figure[^>]*><a href="img/t/'+t.cover+'\\.webp"[\\s\\S]*?</figure>\\s*'));if(!m)throw new Error('trips/'+t.slug+': the cover photo must be one of the gallery photos');
+  return {all:m[0],alt:m[0].match(/alt="([^"]*)"/)[1],cap:m[0].match(/<figcaption>([\s\S]*?)<\/figcaption>/)[1]}};
+const tripPanes=(ts,up)=>`<div class="tpg">${ts.map(t=>`<a class="tp" href="${up}trips/${t.slug}/"><img src="${up}img/t/cover-${t.slug}.webp" alt="${tripFig(t).alt}" width="1050" height="700" loading="lazy" decoding="async"><b>${esc(t.title)}</b></a>`).join('\n')}</div>`;
+
 (async()=>{
+  {const f=path.join(ROOT,'index.html'),s=fs.readFileSync(f,'utf8'),n=s.replace(/<!--TRIPS-->[\s\S]*?<!--\/TRIPS-->/,()=>'<!--TRIPS-->'+tripPanes(TRIPS,'')+'<!--/TRIPS-->');if(!s.includes('<!--TRIPS-->'))throw new Error('index.html: the TRIPS markers are missing');if(n!==s)fs.writeFileSync(f,n)}
   const D=await loadData();LLX=D.LL||{};NL=D.NL||{};ASID=D.AS||"";CF=D.CF||"";
   for(const o of OUT)fs.rmSync(path.join(ROOT,o),{recursive:true,force:true});
   const {R,G,GD,K,SUB,CI,AP,PH,WL,DP,SPR,SPB,ST}=D;const GW=D.GW||{};HUB=require('./hub_intros.js')({G:G.length,R:R.length,C:new Set(R.map(r=>r[1])).size,WL:WL.length,DP:(DP||[]).length,CK:(D.CK||[]).length,SPB:(SPB||[]).length});
@@ -210,6 +220,21 @@ function write(rel,html){const f=path.join(ROOT,rel,'index.html');fs.mkdirSync(p
      pages.push([rel,page({rel,title:TT('About The Wine Reference and Diego Muntoni','About The Wine Reference'),desc:DS(`About The Wine Reference, a free wine guide by Diego Muntoni, head of bars and beverage in London.`,`WSET Diploma, Court of Master Sommeliers Certified and Graham's Port Ambassador.`),
        keywords:['Diego Muntoni','about The Wine Reference','sommelier London','head of bars and beverage','WSET Diploma','Graham\'s Port Ambassador'],h1:'About The Wine Reference',crumbs:[['About',rel]],body,
        jsonld:{"@type":"AboutPage","name":"About The Wine Reference","url":SITE+rel,"mainEntity":{"@type":"Person","name":"Diego Muntoni","jobTitle":"Head of Bars and Beverage","url":SITE+rel}}})]);}}
+  // ---------- WINE TRIPS AND TASTINGS: hub + one page each ----------
+  {const hub='trips/',lead='Visits to vineyards, cellars and tasting rooms, with photos and videos from each one.';
+   pages.push([hub,page({rel:hub,title:TT('Wine Trips and Tastings'),desc:DS('Wine trips and tastings by Diego Muntoni: visits to vineyards, cellars and tasting rooms.','Photos and videos from each one.'),
+     keywords:['wine trips','wine tastings','vineyard visits','Diego Muntoni'],h1:'Wine trips and tastings',crumbs:[['Trips and tastings',hub]],body:`<p class="lead">${lead}</p>\n${tripPanes(TRIPS,'../')}`,
+     jsonld:{"@type":"CollectionPage","name":"Wine trips and tastings","url":SITE+hub,"hasPart":TRIPS.map(t=>({"@type":"Article","headline":t.title,"url":SITE+hub+t.slug+'/'}))}})]);
+   for(const t of TRIPS){const rel=hub+t.slug+'/',up='../../',fig=tripFig(t),img=`img/t/cover-${t.slug}.webp`;
+     const h=t.html.replace(fig.all,'').replace(/\s(src|href|poster|data-src|data-src-mobile)="(?!https?:|mailto:|#|\/|data:)([^"]+)"/g,' $1="'+up+'$2"');
+     const body=`<div class="meta">${esc(t.meta)}</div>
+<figure class="tph"><a href="${up}img/t/${t.cover}.webp" target="_blank" rel="noopener"><img class="hero" src="${up}${img}" alt="${fig.alt}" width="1050" height="700" fetchpriority="high" decoding="async"></a><figcaption>${fig.cap}</figcaption></figure>
+<div class="trip">${h}</div>
+<h2>More trips and tastings</h2>
+${tripPanes(TRIPS.filter(x=>x!==t),up)}
+<p><a class="btn" href="${up}trips/">All trips and tastings</a></p>`;
+     pages.push([rel,page({rel,title:TT(t.seo,t.title),desc:t.desc,keywords:t.keywords,h1:t.title,crumbs:[['Trips and tastings',hub],[t.title,rel]],body,img,imgAlt:fig.alt,
+       jsonld:{"@type":"Article","headline":t.title,"description":t.desc,"author":{"@type":"Person","name":"Diego Muntoni"},"mainEntityOfPage":SITE+rel}})]);}}
   {const rel='contact/';
    const body=`<p class="lead">Questions, corrections, wine or producer suggestions, trade enquiries or press: send a message and Diego will reply as soon as he can.</p>
 ${/^https:\/\/formspree\.io\/f\/[A-Za-z0-9]+$/.test(CF)?`<form id="cform" class="cform" method="POST" action="${esc(CF)}">
