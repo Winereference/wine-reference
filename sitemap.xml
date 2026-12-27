@@ -1215,12 +1215,14 @@
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/c/virgin-mary-highball-celery-chilli-rim.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/virgin-mule/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/c/virgin-mule-copper-mug-lime-mint.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/cocktails/virgin-pina-colada/</loc>
@@ -2859,9 +2861,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/spicy-curry/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/d/spicy-chicken-curry-red-sauce-bowl.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/spinach-and-ricotta-cannelloni/</loc>
