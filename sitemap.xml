@@ -378,6 +378,7 @@
     <image:image><image:loc>https://thewinereference.co.uk/img/p/thermenregion-vineyards-gumpoldskirchen-aerial-austria.webp</image:loc><image:title>Thermenregion</image:title><image:caption>Aerial view of vineyards around Gumpoldskirchen below the Anninger hill, Thermenregion, Austria</image:caption></image:image>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/weinviertel-wine-press-house-lower-austria.webp</image:loc><image:title>Weinviertel</image:title><image:caption>Old whitewashed brick wine press house and wooden barn in the Weinviertel, Lower Austria</image:caption></image:image>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/findling-mosel-vineyard-thurant-castle-alken-germany.webp</image:loc><image:title>Findling</image:title><image:caption>Steep Mosel vineyards below Thurant Castle at Alken, Findling's home region in Germany</image:caption></image:image>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/clare-valley-sunset-neagles-rock-australia.webp</image:loc><image:title>Clare Valley</image:title><image:caption>Sunset over bushland and rolling hills from Neagles Rock near Clare, Clare Valley</image:caption></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/about/</loc>
@@ -5158,9 +5159,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/clare-valley/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/clare-valley-sunset-neagles-rock-australia.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/colchagua-valley/</loc>
@@ -6887,9 +6889,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/spirits/western-cape/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/western-cape-winelands-grapes-on-vine.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/stories/cabernet-sauvignon-parents-dna-discovery/</loc>
@@ -10848,9 +10851,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/grosset-springvale-riesling/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/clare-valley-sunset-neagles-rock-australia.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/guatambu-lendas-do-pampa-tannat/</loc>
@@ -11183,6 +11187,7 @@
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/clare-valley-sunset-neagles-rock-australia.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/jimenez-landi-pielago/</loc>
@@ -11245,9 +11250,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/kilikanoon-killermans-run-shiraz/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/clare-valley-sunset-neagles-rock-australia.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/kir-yianni-ramnista/</loc>
