@@ -86,6 +86,9 @@ const TH=(o,up)=>{const t=o&&o.th;if(!t||!t.h||!Array.isArray(t.p))return '';con
 // name to [[heading, paragraph], ...]. Kept out of index.html so the home page stays light.
 const RXS=(()=>{try{return JSON.parse(fs.readFileSync(path.join(ROOT,'data','region-xs.json'),'utf8'))}catch(e){return {}}})();
 const GXS=(()=>{try{return JSON.parse(fs.readFileSync(path.join(ROOT,'data','grape-xs.json'),'utf8'))}catch(e){return {}}})();
+const SXS=(()=>{try{return JSON.parse(fs.readFileSync(path.join(ROOT,'data','spirit-xs.json'),'utf8'))}catch(e){return {}}})();
+const TXS=(()=>{try{return JSON.parse(fs.readFileSync(path.join(ROOT,'data','story-xs.json'),'utf8'))}catch(e){return {}}})();
+const XSD=(m,k,up,self,linkStory)=>{const xs=((m||{})[k]||[]).filter(a=>Array.isArray(a)&&a[0]&&a[1]);if(!xs.length)return '';const lh=linkStory(xs.map(a=>a[1]),up,self,{gmax:5}).html;return '\n'+xs.map((a,i)=>`<h2>${esc(a[0])}</h2><p>${lh[i]}</p>`).join('\n')};
 const XS=(o,up,self)=>{if(!(o&&Array.isArray(o.xs)))return '';const xs=o.xs.filter(a=>Array.isArray(a)&&a[0]&&a[1]);if(!xs.length)return '';
   const ps=LINKX.fn&&up?LINKX.fn(xs.map(a=>a[1]),up,self):xs.map(a=>esc(a[1]));return xs.map((a,i)=>`<h2>${esc(a[0])}</h2><p>${ps[i]}</p>`).join('\n')};
 // AdSense / quality (28 Nov 2026): item pages with under 250 words of their own text are kept out of Google
@@ -476,7 +479,7 @@ ${(()=>{// SEO Mon 21 Dec 2026: stories that name this spirit region (singular o
   return st.length?`<h2>Stories that mention ${esc(xn)}</h2>${storyChips(st,up)}\n`:''})()}${x.wr&&RS[x.wr]?`<p>Also a wine region: <a href="${up}regions/${RS[x.wr]}/">${esc(x.wr)} wine guide</a>.</p>`:''}
 ${same.length?`<h2>More ${esc(x.t.toLowerCase())} regions</h2><div class="chips">${same.map(y=>`<a class="chip" href="${up}spirits/${slug(y.n)}/">${esc(y.n)}</a>`).join('')}</div>`:''}
 <p><a class="btn" href="${up}#spirits">Explore all spirits in the interactive guide</a></p>`;
-    pages.push([rel,page({rel,title,desc,keywords:kw,h1:`${x.n}: ${x.s}`,crumbs:[['Spirits','spirits/'],[x.n,rel]],body,img:ph?'img/p/'+ph[0]:null,imgAlt:ph?(ph[3]||x.n):null,jsonld:{"@type":"Article","headline":`${x.s} from ${x.n}`,"description":desc,"author":{"@type":"Person","name":"Diego Muntoni"},"mainEntityOfPage":SITE+rel}})]);
+    pages.push([rel,page({rel,title,desc,keywords:kw,h1:`${x.n}: ${x.s}`,crumbs:[['Spirits','spirits/'],[x.n,rel]],body:body+XSD(SXS,x.n,up,rel,linkStory),img:ph?'img/p/'+ph[0]:null,imgAlt:ph?(ph[3]||x.n):null,jsonld:{"@type":"Article","headline":`${x.s} from ${x.n}`,"description":desc,"author":{"@type":"Person","name":"Diego Muntoni"},"mainEntityOfPage":SITE+rel}})]);
   }
   {const rel='spirits/',up='../';const cats=uniq((SPR||[]).map(x=>x.t));
    const body=`<p class="lead">The great spirit regions of the world: ${(SPR||[]).length} places, what they make, how it's made and ${(SPB||[]).length} bottles to try.</p>
@@ -561,7 +564,7 @@ ${cats.map(t=>`<h2>${esc(t)}</h2><div class="grid">${CK.filter(c=>c.t==t).map(c=
 ${relG.length||relR.length?`<h2>Related grapes and regions</h2>${relG.length?`<p class="muted">Grapes</p><div class="chips">${relG.map(c=>`<a class="chip" href="${up}${c.href}">${esc(c.name)}</a>`).join('')}</div>`:''}${relR.length?`<p class="muted">Regions</p><div class="chips">${relR.map(c=>`<a class="chip" href="${up}${c.href}">${esc(c.name)}</a>`).join('')}</div>`:''}`:''}
 ${x.r&&x.r.length?`<h2>Sources</h2><ul class="list">${x.r.map(r=>`<li><a href="${esc(r[1])}" target="_blank" rel="noopener">${esc(r[0])}</a></li>`).join('')}</ul>`:''}
 <p><a class="btn" href="${up}stories/">More wine stories</a></p>`;
-    pages.push([rel,page({rel,title:T(x.t),desc:DS(...splitS(x.s),['A wine story with its sources, from The Wine Reference','A wine story with sources']),keywords:kw,h1:x.t,crumbs:[['Wine stories','stories/'],[x.t,rel]],body,img,
+    pages.push([rel,page({rel,title:T(x.t),desc:DS(...splitS(x.s),['A wine story with its sources, from The Wine Reference','A wine story with sources']),keywords:kw,h1:x.t,crumbs:[['Wine stories','stories/'],[x.t,rel]],body:body+XSD(TXS,x.t,up,rel,linkStory),img,
       jsonld:{"@type":"Article","headline":x.t,"description":x.s,"datePublished":x.d,"author":{"@type":"Person","name":"Diego Muntoni"},"mainEntityOfPage":SITE+rel,...(img?{"image":SITE+img}:{}),...(lk.related.length?{"mentions":lk.related.slice(0,16).map(c=>({"@type":"Thing","name":c.name,"url":SITE+c.href}))}:{})}})]);
   }
   {const rel='stories/',up='../';const body=`<p class="lead">A new story from the world of wine every day: history, people, places and curious facts, each with its sources.</p><div class="grid">${(ST||[]).map(x=>`<a class="card" href="${up}stories/${slug(x.id)}/"><div class="meta">${esc(x.c)} · ${esc(x.d)}</div><h2 class="ch">${esc(x.t)}</h2><p>${esc(x.s)}</p></a>`).join('')}</div>`;
