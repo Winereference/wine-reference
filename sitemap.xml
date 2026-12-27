@@ -4951,9 +4951,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/beechworth/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/beechworth-ivy-covered-stone-cottage-australia.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/bekaa-valley/</loc>
@@ -5450,9 +5451,10 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/istria/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://thewinereference.co.uk/img/p/istria-motovun-hilltop-town-vineyard-croatia.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/itata-valley/</loc>
@@ -7421,7 +7423,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/alvaro-palacios-lermita/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/priorat-hills-torroja-del-priorat-spain.webp</image:loc></image:image>
@@ -7739,7 +7741,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/blandys-bual-vintage-frasqueira/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/madeira-seixal-vineyard-terraces-coast-portugal.webp</image:loc></image:image>
@@ -7759,14 +7761,14 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/bodega-chacra-barda-pinot-noir/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/patagonia-neuquen-lone-tree-andes-argentina.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/bodega-chacra-treinta-y-dos-pinot-noir/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/patagonia-neuquen-lone-tree-andes-argentina.webp</image:loc></image:image>
@@ -8261,7 +8263,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/ca-del-bosco-franciacorta-cuvee-prestige/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/lombardy-valtellina-valley-alps-rasura-italy.webp</image:loc></image:image>
@@ -8399,7 +8401,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/castello-della-sala-cervaro-della-sala/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/umbria-orvieto-cathedral-rooftops-countryside-italy.webp</image:loc></image:image>
@@ -8720,7 +8722,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/chateau-ksara-blanc-de-blancs/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/bekaa-valley-baalbek-temple-of-bacchus-lebanon.webp</image:loc></image:image>
@@ -9049,7 +9051,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/cloudy-bay-sauvignon-blanc/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/marlborough-vineyard-rows-renwick-new-zealand.webp</image:loc></image:image>
@@ -10388,7 +10390,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/elena-fucci-titolo/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/basilicata-matera-sassi-cathedral-italy.webp</image:loc></image:image>
@@ -10771,7 +10773,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/glen-carlou-chardonnay/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/paarl-green-valley-farmland-view-south-africa.webp</image:loc></image:image>
@@ -10833,7 +10835,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/grosjean-fumin/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/aosta-valley-alpine-valley-and-mountains-italy.webp</image:loc></image:image>
@@ -10944,7 +10946,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/hanzell-vineyards-sonoma-valley-chardonnay/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/sonoma-vineyard-spring-mustard-flowers-california.webp</image:loc></image:image>
@@ -10998,7 +11000,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/haute-cabriere-pierre-jourdan-brut/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/franschhoek-vineyard-mountains-south-africa.webp</image:loc></image:image>
@@ -11165,7 +11167,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/jermann-vintage-tunina/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/friuli-cividale-del-friuli-devils-bridge-italy.webp</image:loc></image:image>
@@ -11758,7 +11760,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/mendes-and-symington-contacto-alvarinho/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/vinho-verde-ponte-de-lima-stone-bridge-portugal.webp</image:loc></image:image>
@@ -11895,7 +11897,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/navarro-vineyards-gewurztraminer/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/mendocino-village-headland-cliffs-california-usa.webp</image:loc></image:image>
@@ -12325,7 +12327,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/quinta-de-soalheiro-alvarinho/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/vinho-verde-ponte-de-lima-stone-bridge-portugal.webp</image:loc></image:image>
@@ -12381,7 +12383,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/rafael-palacios-as-sortes/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -12686,7 +12688,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/schuchmann-wines-vinoterra-kisi/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/kakheti-vineyard-caucasus-mountains-shakriani-georgia.webp</image:loc></image:image>
@@ -12707,7 +12709,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/sella-and-mosca-cannonau-di-sardegna-riserva/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/sardinia-castelsardo-coast-vineyard-italy.webp</image:loc></image:image>
@@ -12853,7 +12855,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/tawse-quarry-road-chardonnay/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/niagara-peninsula-red-grapes-vine-canada.webp</image:loc></image:image>
@@ -12888,7 +12890,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/te-mata-elston-chardonnay/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/hawkes-bay-tukituki-valley-te-mata-peak-new-zealand.webp</image:loc></image:image>
@@ -13033,7 +13035,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/torbreck-woodcutters-semillon/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/barossa-valley-gum-tree-hills-tanunda-australia.webp</image:loc></image:image>
@@ -13363,7 +13365,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/weingut-wittmann-100-hugel-riesling-trocken/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/rheinhessen-mainz-rhine-bridge-sunset-germany.webp</image:loc></image:image>
@@ -13465,7 +13467,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/wine-library/yarra-yering-dry-red-wine-no-1/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/yarra-valley-vineyards-aerial-victoria-australia.webp</image:loc></image:image>
