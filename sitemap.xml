@@ -381,7 +381,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/about/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/candlelit-dinner-table-wine-glasses.webp</image:loc></image:image>
@@ -475,7 +475,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1842,7 +1842,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/fish-and-chips/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/d/fish-and-chips-lemon-wedge-plate.webp</image:loc></image:image>
@@ -2193,7 +2193,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/mushroom-risotto/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/d/mushroom-risotto-parsley-dark-bowl.webp</image:loc></image:image>
@@ -2425,7 +2425,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/pork-pie/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2542,7 +2542,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/roast-chicken/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/d/whole-roast-chicken-fresh-herbs-dish.webp</image:loc></image:image>
@@ -2835,7 +2835,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/food-pairing/steak/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/d/steak-dinner-sauce-broccolini-white-plate.webp</image:loc></image:image>
@@ -3041,7 +3041,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/agiorgitiko/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/agiorgitiko-nemea-vineyards-aerial-greece.webp</image:loc></image:image>
@@ -3129,6 +3129,12 @@
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/arneis-piedmont-vineyard-hills-barolo-italy.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://thewinereference.co.uk/grapes/artaban/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/assyrtiko/</loc>
@@ -3364,7 +3370,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/chenin-blanc/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/chenin-blanc-stellenbosch-vineyard-rows-south-africa.webp</image:loc></image:image>
@@ -3392,7 +3398,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/colombard/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/colombard-grape-green-bunch-cape-winelands-south-africa.webp</image:loc></image:image>
@@ -4182,7 +4188,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/pineau-daunis/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/pineau-daunis-loir-valley-chateau-lude-france.webp</image:loc></image:image>
@@ -4216,7 +4222,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/pinot-noir/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/pinot-noir-grape-clusters-vineyard-oregon.webp</image:loc></image:image>
@@ -4292,7 +4298,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/regent/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/regent-baden-yellow-vineyard-rows-freiburg-germany.webp</image:loc></image:image>
@@ -4385,7 +4391,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/grapes/sagrantino/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/sagrantino-bevagna-medieval-piazza-umbria-italy.webp</image:loc></image:image>
@@ -5613,7 +5619,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/loire-valley/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/loire-valley-sancerre-vineyards-autumn-france.webp</image:loc></image:image>
@@ -5634,7 +5640,7 @@
   </url>
   <url>
     <loc>https://thewinereference.co.uk/regions/macedonia/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://thewinereference.co.uk/img/p/macedonia-kastoria-lake-orestiada-mountains-greece.webp</image:loc></image:image>
