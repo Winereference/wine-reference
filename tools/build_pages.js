@@ -11,7 +11,7 @@ const {chromium}=require('playwright');
 const fs=require('fs'),path=require('path'),{execSync}=require('child_process');
 const ROOT=path.resolve(__dirname,'..');
 const SITE='https://thewinereference.co.uk/';
-const OUT=['dry-january','burns-night-wine-whisky','valentines-day-wine','about','trips','contact','privacy','terms','grapes','regions','spirits','cocktails','stories','wine-library','food-pairing','glossary','careers','newsletter'];
+const OUT=['new-years-eve-wine','dry-january','burns-night-wine-whisky','valentines-day-wine','about','trips','contact','privacy','terms','grapes','regions','spirits','cocktails','stories','wine-library','food-pairing','glossary','careers','newsletter'];
 
 const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const slug=t=>String(t).normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[·']/g,'').toLowerCase().replace(/&/g,' and ').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
@@ -651,7 +651,7 @@ ${sameCat.length?`<h2>More ${esc(x.c.toLowerCase())} pairings</h2><div class="ch
   }
   // ---------- FOOD PAIRING ----------
   {const rel='food-pairing/',up='../';const cats=(D.PC||uniq(DP.map(x=>x.c)));
-   const body=`<p class="lead">${DP.length} dishes with the grapes that suit them, real bottles to try and a recipe.</p><p><b>Seasonal guides:</b> <a href="${up}english-christmas-food/">English Christmas food and wine</a> · <a href="${up}dry-january/">Dry January</a> · <a href="${up}burns-night-wine-whisky/">Burns Night</a> · <a href="${up}valentines-day-wine/">Valentine's Day</a></p><div class="chips">${cats.map(c=>`<a class="chip" href="#${slug(c)}">${esc(c)}</a>`).join('')}</div>
+   const body=`<p class="lead">${DP.length} dishes with the grapes that suit them, real bottles to try and a recipe.</p><p><b>Seasonal guides:</b> <a href="${up}english-christmas-food/">English Christmas food and wine</a> · <a href="${up}new-years-eve-wine/">New Year's Eve</a> · <a href="${up}dry-january/">Dry January</a> · <a href="${up}burns-night-wine-whisky/">Burns Night</a> · <a href="${up}valentines-day-wine/">Valentine's Day</a></p><div class="chips">${cats.map(c=>`<a class="chip" href="#${slug(c)}">${esc(c)}</a>`).join('')}</div>
 ${cats.map(c=>{const xs=DP.filter(x=>x.c==c);return xs.length?`<h2 id="${slug(c)}">${esc(c)}</h2><div class="grid">${xs.map(x=>`<div class="card"><h3><a href="${up}food-pairing/${DSL.get(x)}/">${esc(x.d)}</a></h3><p><b>Wine:</b> ${x.g.map(y=>glink(y,up)).join(', ')}</p>${x.n?`<p>${esc(x.n)}</p>`:''}</div>`).join('')}</div>`:''}).join('\n')}
 <p><a class="btn" href="${up}#pairing">Use the interactive food and wine matcher</a></p>`;
    pages.push([rel,page({rel,title:TT('Food and Wine Pairing Guide: What Wine With Dinner?','Food and Wine Pairing Guide'),desc:DS('What wine goes with steak, salmon, curry or pizza?',`${DP.length} dishes matched with grapes, real bottles and recipes by a wine professional.`),

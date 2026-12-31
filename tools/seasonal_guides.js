@@ -188,5 +188,94 @@ module.exports = [
     ]}
   ],
   cta: [['English and Welsh wine', 'english-wine/'], ['All food and wine pairings', 'food-pairing/']]
+},
+{
+  slug: 'new-years-eve-wine',
+  title: 'New Year\'s Eve Wine: Champagne, Food and Cocktails',
+  desc: 'What to pour on New Year\'s Eve: Champagne, Cava or English fizz, how many bottles to buy, canapés, vegetarian ideas, cocktails and an alcohol-free toast.',
+  keywords: ['New Year\'s Eve wine', 'New Year\'s Eve Champagne', 'New Year\'s Eve drinks', 'best sparkling wine for New Year\'s Eve', 'how much Champagne per person', 'New Year\'s Eve canapés', 'New Year\'s Eve cocktails', 'alcohol-free New Year\'s Eve'],
+  h1: 'New Year\'s Eve: What to Pour, from First Glass to Midnight',
+  crumb: 'New Year\'s Eve',
+  hero: ['new-years-eve-champagne-glasses-rows.webp', 'Vlad Deep', 'vladdeep', 'Rows of flutes filled with sparkling wine, ready for a toast'],
+  intro: [
+    'New Year\'s Eve needs only a few good decisions: one sparkling wine you enjoy, something savoury to eat with it, and enough cold glasses for midnight. The rest is conversation.',
+    'This guide covers which fizz to choose, how much to buy, what to serve with it (including plenty for vegetarians), three easy Champagne cocktails and a proper toast for anyone not drinking.'
+  ],
+  sections: [
+    { h: 'Which sparkling wine for midnight?', p: [
+      'Champagne is the classic, but it is not the only good answer. For a big party, a well-made Crémant or Cava often gives more pleasure than the cheapest Champagne on the shelf, because both use the same second fermentation in the bottle. Save the special bottle for a moment when people will notice it, which is usually earlier in the evening than midnight.'
+    ], items: [
+      ['Champagne', 'Citrus, apple and toasty brioche with fine bubbles. A non-vintage Brut is the safe choice for a mixed crowd; a blanc de blancs is leaner and suits seafood; rosé brings red berries and copes well with richer canapés.', 'regions/champagne/'],
+      ['English sparkling wine', 'Bright green apple and lemon with racy acidity, made largely from the Champagne grapes in Sussex, Kent and Hampshire. A lovely way to toast at home in Britain.', 'grapes/english-sparkling-wine/'],
+      ['Crémant', 'Traditional-method fizz from Alsace, Burgundy, the Loire, Limoux and other French regions. Crisp, food-friendly and usually kinder to the budget than Champagne.', 'grapes/cremant/'],
+      ['Cava', 'Spain\'s traditional-method sparkler, with apple, lemon and a touch of almond. Look for Brut Nature or Reserva if you like it dry and savoury.', 'grapes/cava/'],
+      ['Franciacorta', 'Lombardy\'s answer to Champagne: creamy bubbles, ripe citrus and brioche. A smart choice for an Italian New Year\'s Eve dinner.', 'grapes/franciacorta/'],
+      ['Prosecco', 'Pear, white flowers and soft, frothy bubbles. Its gentle fruit makes it ideal for the first drink of the night and for spritzes. Choose Conegliano Valdobbiadene for more finesse.', 'grapes/prosecco-glera/']
+    ]},
+    { h: 'Reading the label: how dry is it?', p: [
+      'The word on the label tells you the sweetness. Brut Nature is the driest, with under 3 grams of sugar per litre, and Brut can have up to 12. The trap is Extra Dry, which is slightly sweeter than Brut, not drier. Demi-Sec, at 32 to 50 grams, is properly sweet: keep it for dessert.',
+      'If you are not sure what your guests like, buy Brut. It works as an aperitif, with salty food and for the toast.'
+    ]},
+    { h: 'How many bottles do you need?', p: [
+      'A standard 75cl bottle pours six 125ml glasses. If you only need the midnight toast, one bottle for six people is enough. If sparkling wine is also the welcome drink, plan two glasses each, so one bottle for every three guests.',
+      'A magnum holds two bottles and pours twelve glasses, and it looks wonderful on the table. For ten people having a welcome glass and a toast, that means 20 glasses: four bottles, or two magnums. Put a jug of water on the table and have alcohol-free fizz chilled as well, so everyone has something to raise.'
+    ], items: [
+      ['Magnum, Jeroboam, Nebuchadnezzar', 'Why are the biggest party bottles named after Old Testament kings? The story, and what each size holds.', 'stories/jeroboam-to-nebuchadnezzar-champagne-bottle-names/']
+    ]},
+    { h: 'A timeline for the evening', items: [
+      ['In the afternoon: chill', 'Give bottles at least three hours in the fridge. Forgotten? A bucket of ice and water does the job in about 30 minutes, and the water matters: ice alone chills much more slowly. Never leave a bottle in the freezer, where it can burst.', ''],
+      ['8pm: the welcome glass', 'Pour your best bottle now, while palates are fresh. Serve it at 8 to 10°C.', ''],
+      ['9pm: dinner or canapés', 'Stay with sparkling wine for salty and fried food, or move to a white with body or a light red for the main course.', 'food-pairing/'],
+      ['11.45pm: get ready', 'Set out the glasses, take the bottles out of the fridge and loosen the foil. Leave the wire cage on until you are about to open the bottle.', ''],
+      ['Midnight: the toast', 'Pour small glasses first so everyone has one in time, then go round again.', 'stories/why-champagne-became-the-wine-of-new-years-eve/']
+    ]},
+    { h: 'How to open the bottle safely', p: [
+      'The pressure inside is more than double that of a car tyre, so treat the cork with respect. Make sure the bottle is really cold, point it away from people and windows, and keep a thumb over the cork from the moment you loosen the cage.',
+      'Hold the bottle at an angle of about 45 degrees, grip the cork firmly and turn the bottle, not the cork. Ease it out slowly: you want a sigh, not a bang. Then tilt the glass and pour gently down the side, which keeps more of the bubbles in the wine. A tulip-shaped glass or a white wine glass shows the aromas better than a narrow flute.'
+    ], items: [
+      ['The science of Champagne bubbles', 'What really happens when the cork pops, and why a cold bottle behaves better.', 'stories/science-of-champagne-bubbles-new-years-eve-cork-pop/']
+    ]},
+    { h: 'Canapés and party food', p: [
+      'Salt, crunch and a little fat are what sparkling wine likes best. Acidity and bubbles do the work of a squeeze of lemon.'
+    ], items: [
+      ['Smoked salmon blinis', 'The classic partner for Brut Champagne or a blanc de blancs, which cut the oily fish and crème fraîche.', 'food-pairing/smoked-salmon-blinis/'],
+      ['Oysters', 'Lean, mineral wines only: Champagne, Muscadet or Chablis.', 'food-pairing/oysters/'],
+      ['Sausage rolls', 'Buttery pastry and savoury pork are excellent with English fizz.', 'food-pairing/sausage-rolls/'],
+      ['Cotechino with lentils', 'Italy\'s New Year dish: the lentils stand for coins and prosperity in the year ahead. Pour dry Lambrusco or Franciacorta.', 'food-pairing/cotechino-with-lentils/']
+    ]},
+    { h: 'Vegetarian New Year\'s Eve food and wine', p: [
+      'Most party food that suits sparkling wine happens to be meat-free already. If you are cooking for strict vegetarians, check the cheese: Parmesan and some other traditional cheeses are made with animal rennet, so look for one marked suitable for vegetarians.'
+    ], items: [
+      ['Gougères', 'Warm Burgundian cheese puffs with Crémant de Bourgogne or a crisp Chablis.', 'food-pairing/gougeres/'],
+      ['Cheese straws', 'Salty, crisp and made for sparkling wine or a cold glass of fino sherry.', 'food-pairing/cheese-straws/'],
+      ['Tomato bruschetta', 'Light, juicy and quick to make. Prosecco matches its freshness.', 'food-pairing/tomato-bruschetta/'],
+      ['Arancini', 'Golden fried rice balls with molten cheese. Bubbles cut straight through the richness.', 'food-pairing/arancini/'],
+      ['Baked camembert', 'Put it in the middle of the table with bread, and pour Chablis or a light Beaujolais.', 'food-pairing/baked-camembert/'],
+      ['Mushroom Wellington', 'A generous centrepiece for dinner. Savoury Pinot Noir echoes the mushrooms, and its acidity lifts the pastry.', 'food-pairing/mushroom-wellington/']
+    ]},
+    { h: 'Three easy Champagne cocktails', p: [
+      'Use a dry, good-value sparkling wine here rather than your best Champagne, and make sure it is very cold.'
+    ], items: [
+      ['French 75', 'Shake 30 ml gin, 15 ml lemon juice and 15 ml sugar syrup with ice, strain into a flute and top with 60 ml Champagne.', 'cocktails/french-75/'],
+      ['Kir Royale', 'Pour 10 ml crème de cassis into a flute and top slowly with Champagne. The easiest of the three for a crowd.', 'cocktails/kir-royale/'],
+      ['Champagne Cocktail', 'Soak a sugar cube in two or three dashes of Angostura bitters, drop it into a flute, add 10 ml cognac if you like and top with Champagne.', 'cocktails/champagne-cocktail/']
+    ]},
+    { h: 'An alcohol-free toast', p: [
+      'Nobody should have to raise a glass of tap water at midnight. Chill a dry alcohol-free sparkling wine and serve it in the same glasses as everyone else. Drivers, and anyone avoiding alcohol completely, should check the label for 0.0%.'
+    ], items: [
+      ['Alcohol-free Spritz', 'Bitter alcohol-free aperitif, alcohol-free sparkling wine and soda over ice, with an orange slice.', 'cocktails/alcohol-free-spritz/'],
+      ['Dry January guide', 'Taking January off? What alcohol-free means on a UK label, the styles worth buying and more mocktails.', 'dry-january/']
+    ]},
+    { h: 'New Year traditions to borrow', items: [
+      ['Spain: twelve grapes at midnight', 'One grape with each stroke of the clock, for twelve lucky months, followed by a glass of Cava. Choose small seedless grapes, and cut them up for children, who can choke on whole ones.', 'stories/twelve-grapes-of-luck-spain-new-years-eve/'],
+      ['Scotland: Hogmanay', 'The first visitor after midnight brings luck, and usually a dram. Mature claret is the old Scottish choice for New Year\'s Day lunch.', 'stories/hogmanay-auld-lang-syne-and-scotlands-love-of-claret/']
+    ]},
+    { h: 'If there is any left on New Year\'s Day', p: [
+      'A proper sparkling wine stopper and a cold fridge will keep an open bottle lively until the next day, and often a day longer. The teaspoon in the neck is a myth. Use what is left for a brunch Mimosa, or in place of white wine in a risotto.'
+    ], items: [
+      ['Mimosa', 'Orange juice and sparkling wine, for a gentle start to the year.', 'cocktails/mimosa/']
+    ]}
+  ],
+  cta: [['All cocktails', 'cocktails/'], ['Food and wine pairing', 'food-pairing/']]
 }
 ];
